@@ -1,0 +1,21 @@
+{
+    "name": "test",
+    "location": "/dataset/test/",
+    "format": "wav",
+    "sampleRate": 16000,
+    "sampleType": "int16",
+    "files": [
+        {
+            "name": "test_audio_1.wav",
+            "expectedOutput": "for i in range left parenthesis one comma five right parenthesis colon print left parenthesis i right parenthesis."
+        },
+        {
+            "name": "test_audio_2.wav",
+            "expectedOutput": "print opening parenthesis quote hello comma world exclamation point quote closing parenthesis."
+        },
+        {
+            "name": "test_audio_3.wav",
+            "expectedOutput": "def add left parenthesis x comma y right parenthesis colon new line adjust right return x plus y."
+        }
+    ]
+}

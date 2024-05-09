@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "name": "Experiment_1",
+        "description": "This is the first experiment",
+        "reason": "To test the system",
+        "parameters": {
+            "types": ["prompt"],
+            "prompts": [
+                "What is your name?"
+            ]
+        }
+    },
+    {
+        "id": 2,
+        "name": "Experiment_2",
+        "description": "Including a part of formated code in prompt as a template to match",
+        "reason": "",
+        "parameters": {
+            "types": ["prompt"],
+            "prompts": [
+                "def subtract left parenthesis a comma b right parenthesis colon"
+            ]
+        }
+    },
+    {
+        "id": 3,
+        "name": "Experiment_3",
+        "description": "Formatting punctuation marks",
+        "reason": "...",
+        "parameters": {
+            "types": [],
+            "prompts": [
+                "..."
+            ],
+            "suppress_tokens": [
+                0,
+                11,
+                30
+            ]
+        }
+    }
+]

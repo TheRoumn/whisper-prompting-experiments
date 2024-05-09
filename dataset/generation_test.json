@@ -1,0 +1,26 @@
+{
+    "name": "Test Dataset",
+    "naming_scheme": "test_dataset_",
+    "examples": [
+        {
+            "id": 1,
+            "text": "for i in range left parenthesis one comma five right parenthesis colon print left parenthesis i right parenthesis."
+        },
+        {
+            "id": 2,
+            "text": "Here's another sentence."
+        },
+        {
+            "id": 3,
+            "text": "This is a third sentence."
+        },
+        {
+            "id": 4,
+            "text": "And here's a fourth sentence."
+        },
+        {
+            "id": 5,
+            "text": "Fifth sentence coming right up."
+        }
+    ]
+}

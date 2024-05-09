@@ -1,0 +1,10 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "**/**.experiments.json"
+            ],
+            "url": "./experiments\\experiments_schema.json"
+        }
+    ]
+}
