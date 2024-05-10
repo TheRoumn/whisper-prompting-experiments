@@ -5,7 +5,9 @@
         "description": "This is the first experiment",
         "reason": "To test the system",
         "parameters": {
-            "types": ["prompt"],
+            "settingsUpdaters": [
+                "prompt"
+            ],
             "prompts": [
                 "What is your name?"
             ]
@@ -17,9 +19,12 @@
         "description": "Including a part of formated code in prompt as a template to match",
         "reason": "",
         "parameters": {
-            "types": ["prompt"],
+            "settingsUpdaters": [
+                "prompt"
+            ],
             "prompts": [
-                "def subtract left parenthesis a comma b right parenthesis colon"
+                "def subtract left parenthesis a comma b right parenthesis colon",
+                ""
             ]
         }
     },
@@ -29,7 +34,7 @@
         "description": "Formatting punctuation marks",
         "reason": "...",
         "parameters": {
-            "types": [],
+            "settingsUpdaters": [],
             "prompts": [
                 "..."
             ],

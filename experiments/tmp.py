@@ -4,7 +4,7 @@
 # %%
 # imports
 import dataset_loader as dl
-import experiment_tools
+import experiments.experiment as experiment
 
 import faster_whisper as fw
 
@@ -34,7 +34,7 @@ prompt = None
 
 # %%
 # dataset loading
-loader = dl.DatasetLoader(path_to_root + '/dataset/')
+loader = dl.DatasetLoader('/dataset/', path_to_root)
 dataset = loader.load(dataset_part)
 
 dataset_audio_files = dataset.get_filenames()

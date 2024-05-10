@@ -5,12 +5,14 @@
     "parameters": {
       "type": "object",
       "title": "Parameters",
+      "description" : "Parameters for creating and running the experiment",
       "properties": {
-        "types" : {
+        "settingsUpdaters" : {
           "type" : "array",
           "items" : {
             "enum" : [
-              "prompt"
+              "prompt",
+              "context"
             ]
           }
         },
@@ -18,7 +20,7 @@
         "prompts": {
           "type": "array",
           "title": "Prompt",
-          "description": "Prompt for the experiment",
+          "description": "Prompts for the experiment, they hold the history of iteration",
           "items" : {
             "type" : "string"
           }
@@ -30,8 +32,12 @@
           }
         }
       },
+      "required" : [
+        "settingsUpdaters"
+      ],
       "additionalProperties": false
     },
+    
     "experiment": {
       "type": "object",
       "title": "Experiment",
@@ -61,14 +67,15 @@
         "parameters": {
           "$ref": "#/$defs/parameters"
         }
-      }
-    },
-    "required": [
-      "id",
-      "name",
-      "description",
-      "parameters"
-    ]
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "parameters"
+      ],
+      "additionalProperties": false
+    }
   },
   "title": "Experiments",
   "type": "array",
