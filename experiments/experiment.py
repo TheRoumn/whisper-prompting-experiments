@@ -80,6 +80,7 @@ UPDATERS = ['SettingsUpdater',
             'PromptSettingsUpdater',
             'ContextSettingsUpdater']
 
+# THINK Move this to the experiment_loader.py file ?
 ### Settings section
 # Settings composed of the experiment parameters
 @dataclass
