@@ -1,5 +1,8 @@
 import json
 
+# [ ] to load experiment parameters and other information from the experiment JSON file. 
+# use namedtuples with default values for the parameters + JSON object as a dict and ** or * to open him out.
+
 class ExperimentSettingsLoader:
     def __init__(self, experiment_json_file_path):
         self.experiment_json_file_path = experiment_json_file_path # path to the .experiment.json file

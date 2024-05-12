@@ -8,9 +8,9 @@
             "settingsUpdaters": [
                 "prompt"
             ],
-            "prompts": [
-                "What is your name?"
-            ]
+            "prompt_settings": {
+                "prompt": "What is your name?"
+            }
         }
     },
     {
@@ -22,10 +22,9 @@
             "settingsUpdaters": [
                 "prompt"
             ],
-            "prompts": [
-                "def subtract left parenthesis a comma b right parenthesis colon",
-                ""
-            ]
+            "prompt_settings": {
+                "prompt": "def subtract left parenthesis a comma b right parenthesis colon"
+            }
         }
     },
     {
@@ -35,14 +34,16 @@
         "reason": "...",
         "parameters": {
             "settingsUpdaters": [],
-            "prompts": [
-                "..."
-            ],
-            "suppress_tokens": [
-                0,
-                11,
-                30
-            ]
+            "prompt_settings": {
+                "prompt": "..."
+            },
+            "override_settings": {
+                "suppress_tokens": [
+                    0,
+                    11,
+                    30
+                ]
+            }
         }
     }
 ]

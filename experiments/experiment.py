@@ -1,18 +1,20 @@
 
-# TODO to load experiment parameters and other information from the experiment JSON file. 
-# use namedtuples with default values for the parameters + JSON object as a dict and ** or * to open him out.
 from abc import ABC, abstractmethod
 from copy import deepcopy
 
-from typing import List, Dict, Any
+from typing import  Any
 
 import argparse
+
+from typing import List, Dict
 
 from dataset_loader import Dataset
 
 from faster_whisper import WhisperModel
 
 from dataclasses import dataclass
+
+from result_handling import ResultHandler, ResultPrinter
 
 ### Settings Updater section
 class SettingsUpdater(ABC):
@@ -29,11 +31,11 @@ class PromptSettingsUpdater(SettingsUpdater):
     def __init__(self, prompt : str) -> None:
         self.prompt = prompt
 
-    # TODO Change this back from deepcopy to normal use if you deep copy the settings in the experiment.run() method
+    # HACK Change this back from deepcopy to normal use if you deep copy the settings in the experiment.run() method
     def update_settings(self, settings : dict):
-        settings_copy = deepcopy(settings)
-        settings_copy['inital_prompt'] += " " + self.prompt
-        return settings_copy
+        # settings_copy = deepcopy(settings)
+        settings['inital_prompt'] += " " + self.prompt
+        return settings
     
     def update_self(self, **kwargs):
         # no update needed we want to keep everything the same
@@ -51,12 +53,12 @@ class ContextSettingsUpdater(SettingsUpdater):
             self._buffer.pop(0)
 
     def update_settings(self, settings : dict):
-        settings_copy = deepcopy(settings)
+        # settings_copy = deepcopy(settings)
         if self.to_front:
-            settings_copy['inital_prompt'] = " ".join(self._buffer) + " " + settings_copy['inital_prompt']
+            settings['inital_prompt'] = " ".join(self._buffer) + " " + settings['inital_prompt']
         else:
-            settings_copy['inital_prompt'] += " " + " ".join(self._buffer)
-        return settings_copy
+            settings['inital_prompt'] += " " + " ".join(self._buffer)
+        return settings
 
     def update_self(self, **kwargs):
         if 'transcript' in kwargs:
@@ -65,55 +67,79 @@ class ContextSettingsUpdater(SettingsUpdater):
             elif type(kwargs['transcript']) == str:
                 self._update_buffer(kwargs['transcript'])
             # else do nothing
-                
+
+# [ ] add Updater to combine multiple prompt updaters
+
 # dictionary to map the settings updater to the settings key from the JSON file
 SETTINGSUPDATERS = {
     'prompt' : PromptSettingsUpdater,
     'context' : ContextSettingsUpdater,
 }
 
-UPDATERS = ['SettingsUpdater', 'PromptSettingsUpdater', 'ContextSettingsUpdater']
+UPDATERS = ['SettingsUpdater',
+            'PromptSettingsUpdater',
+            'ContextSettingsUpdater']
 
 ### Settings section
-class SettingsFactory:
+# Settings composed of the experiment parameters
+@dataclass
+class ExperimentSettings:
     pass
 
-SETTINGS = ['SettingsFactory']
+# Other settings for the WhisperModel that are not used in any experiment
+class TranscribeSettings:
+    pass
+
+SETTINGS = ['ExperimentSettings',
+            'TranscribeSettings']
 
 ### Experiment section
 class ExperimentFactory:
-
-    @staticmethod
-    def get_experiment():
-        raise NotImplementedError
+    def __init__(self, args: argparse.Namespace, result_handler = None) -> None:
+        # Initialize the settings for updater creation from args
+        self.result_handler = result_handler
     
-FACTORIES = ['ExperimentFactory']
+    # SHould get the parameters dict from the JSON file
+    def get_experiment(self, JSONExperimentDict: dict[str, Any]) -> 'Experiment':
+        # prepare the updaters
+        parameters = JSONExperimentDict['parameters']
+        updaters = [ SETTINGSUPDATERS[updaterKey](**parameters[updaterKey + "_settings"]) for updaterKey in parameters["settingsUpdaters"]]
+        result_handler = self.result_handler
 
+        return Experiment(JSONExperimentDict, updaters, result_handler)
 
+    
+
+# THINK Should I add result handler as a parameter to the run method or should I add it as a parameter to the contructor
+# - constructor might be better so I dont have to keep all the result handlers outside
+# - but it depends on how i implement the result handler itself 
+# - depends on if I want to aproach it as a One for all or One for each experiment
+# - one for each experiment might be better for later parallelization?
 class Experiment:
-    def __init__(self, JSONExperimentDict: dict[str, Any], updaters : list [SettingsUpdater]) -> None:
+    def __init__(self, JSONExperimentDict: dict[str, Any], updaters : list[SettingsUpdater] = None, result_handler: ResultHandler = None) -> None:
         self.id = JSONExperimentDict.get('id')
         self.name = JSONExperimentDict.get('name')
         self.description = JSONExperimentDict.get('description')
         self.reason = JSONExperimentDict.get('reason')
-        self.updaters = updaters
+        self.updaters : 'list[SettingsUpdater]' = updaters or []
+        self.result_handler : ResultHandler = result_handler or ResultPrinter()
 
     def check(self):
         pass
 
-
+    # update the settings using the updaters
     def _update_settings(self, settings : dict[str, Any]):
         for updater in self.updaters:
             settings = updater.update_settings(settings)
         return settings
     
-
+    # update the updaters
     def _update_updaters(self, **kwargs):
         for updater in self.updaters:
             updater.update_self(**kwargs)
 
 
-    def run(self, model : WhisperModel, experiment_settings: dict[str, Any], transcribe_settings : dict[str, Any], dataset : Dataset, resultHandler):
+    def run(self, model : WhisperModel, experiment_settings: dict[str, Any], transcribe_settings : dict[str, Any], dataset : Dataset):
         settings_copy = deepcopy(experiment_settings)
 
         # Iterate over the whole dataset
@@ -123,16 +149,17 @@ class Experiment:
             settings_copy = self._update_settings(settings_copy)
             
             # Run the model
-            trancript_output, _ = model.transcribe(data.file_path, **settings_copy | transcribe_settings)
+            model_output, _ = model.transcribe(data.file_path, **settings_copy | transcribe_settings)
 
             # update updaters with all the needed information
             # use kwargs to pass the needed information
             self._update_updaters(
-                transcript=trancript_output
+                transcript=model_output
             )
 
-            # handle the result
+            self.result_handler.handle_result(model_output)
 
-EXPERIMENTS = ['Experiment']
+EXPERIMENTS = ['Experiment',
+               'ExperimentFactory']
 
-__all__ = EXPERIMENTS + FACTORIES + UPDATERS + SETTINGS
+__all__ = EXPERIMENTS + UPDATERS + SETTINGS
