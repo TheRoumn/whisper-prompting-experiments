@@ -100,16 +100,17 @@ SETTINGS = ['ExperimentSettings',
 
 ### Experiment section
 class ExperimentFactory:
-    def __init__(self, args: argparse.Namespace, result_handler = None) -> None:
+    def __init__(self, args: argparse.Namespace) -> None:
         # Initialize the settings for updater creation from args
-        self.result_handler = result_handler
+        # self.result_handler: ResultHandler = result_handler
+        pass
     
     # SHould get the parameters dict from the JSON file
-    def get_experiment(self, JSONExperimentDict: dict[str, Any]) -> 'Experiment':
+    def get_experiment(self, JSONExperimentDict: dict[str, Any], result_handler = None) -> 'Experiment':
         # prepare the updaters
         parameters = JSONExperimentDict['parameters']
         updaters = [ SETTINGSUPDATERS[updaterKey](**parameters[updaterKey + "_settings"]) for updaterKey in parameters["settingsUpdaters"]]
-        result_handler = self.result_handler
+        result_handler = result_handler or ResultPrinter()
 
         return Experiment(JSONExperimentDict, updaters, result_handler)
 
@@ -126,6 +127,8 @@ class Experiment:
         self.name = JSONExperimentDict.get('name')
         self.description = JSONExperimentDict.get('description')
         self.reason = JSONExperimentDict.get('reason')
+        self._experiment_parameters = JSONExperimentDict['parameters']
+
         self.updaters : 'list[SettingsUpdater]' = updaters or []
         self.result_handler : ResultHandler = result_handler or ResultPrinter()
 
@@ -148,8 +151,8 @@ class Experiment:
         for updater in self.updaters:
             updater.update_self(**kwargs)
 
-
-    def run(self, model : WhisperModel, transcribe_settings : dict[str, Any], dataset : Dataset):
+# TODO Change the args after the dataset as kwargs
+    def run(self, model : WhisperModel, transcribe_settings : dict[str, Any], dataset : Dataset, experiment_settings : dict[str, Any]):
         settings_copy = deepcopy(transcribe_settings)
 
         # Iterate over the whole dataset
@@ -164,11 +167,15 @@ class Experiment:
             # update updaters with all the needed information
             # use kwargs to pass the needed information
             text = " ".join([segment.text for segment in model_output])
+            
             self._update_updaters(
                 transcript=text
             )
 
-            self.result_handler.handle_result(text)
+            if self.result_handler is not None:
+                self.result_handler.handle_result(text,
+                                                  transcript=data.transcript,
+                                                  experiment_settings=experiment_settings)
 
 EXPERIMENTS = ['Experiment',
                'ExperimentFactory']

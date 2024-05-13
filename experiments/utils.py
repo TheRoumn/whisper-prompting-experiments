@@ -52,3 +52,13 @@ WhisperModelTranscribeArgs = [
 "language_detection_threshold",
 "language_detection_segments"
 ]
+
+formatting_dict_available_variables = [
+'model',
+'dataset',
+'name',
+'id',
+'date',
+'experiments'
+]
+
