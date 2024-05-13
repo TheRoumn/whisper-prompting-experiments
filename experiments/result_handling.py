@@ -23,6 +23,7 @@ class ResultPrinter(ResultHandler):
 
     def handle_result(self, result):
         self.logger.info(result)
+        print(result)
 
     def save_result(self, result):
         pass

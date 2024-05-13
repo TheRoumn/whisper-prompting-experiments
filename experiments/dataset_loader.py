@@ -38,7 +38,7 @@ class Dataset:
         self.loaded_records = { item['name'] : DatasetRecord(self.path_to_root + self.dataset_info['location'] + item['name'], self.dataset_info['sampleRate'], self.dataset_info['sampleType'], item['expectedOutput']) for item in self.dataset_info['files']}
 
     def __iter__(self):
-        return DatasetIterator(self.loaded_records.values())
+        return DatasetIterator(list(self.loaded_records.values()))
 
     def get_filenames(self):
         return [item['name'] for item in self.dataset_info['files']]

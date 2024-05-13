@@ -12,7 +12,11 @@
           "description": "Prompt to add to the current transcription as inital_prompt argument of the model",
           "type": "string"
         }
-      }
+      },
+      "required": [
+        "prompt"
+      ],
+      "additionalProperties": false
     },
     "context_settings": {
       "type": "object",
@@ -30,7 +34,12 @@
           "description": "Add the context to the front of the current transcription",
           "type": "boolean"
         }
-      }
+      },
+      "required": [
+        "keep_last",
+        "to_front"
+      ],
+      "additionalProperties": false
     },
     "override_settings": {
       "type": "object",

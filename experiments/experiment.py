@@ -6,8 +6,6 @@ from typing import  Any
 
 import argparse
 
-from typing import List, Dict
-
 from dataset_loader import Dataset
 
 from faster_whisper import WhisperModel
@@ -34,7 +32,8 @@ class PromptSettingsUpdater(SettingsUpdater):
     # HACK Change this back from deepcopy to normal use if you deep copy the settings in the experiment.run() method
     def update_settings(self, settings : dict):
         # settings_copy = deepcopy(settings)
-        settings['inital_prompt'] += " " + self.prompt
+        current_prompt = check_var if (check_var := settings.get('initial_prompt')) is not None else ""
+        settings['initial_prompt'] = current_prompt + " " + self.prompt
         return settings
     
     def update_self(self, **kwargs):
@@ -54,10 +53,11 @@ class ContextSettingsUpdater(SettingsUpdater):
 
     def update_settings(self, settings : dict):
         # settings_copy = deepcopy(settings)
+        current_prompt = check_var if (check_var := settings.get('initial_prompt')) is not None else ""
         if self.to_front:
-            settings['inital_prompt'] = " ".join(self._buffer) + " " + settings['inital_prompt']
+            settings['initial_prompt'] = " ".join(self._buffer) + " " + current_prompt
         else:
-            settings['inital_prompt'] += " " + " ".join(self._buffer)
+            settings['initial_prompt'] = current_prompt + " " + " ".join(self._buffer)
         return settings
 
     def update_self(self, **kwargs):
@@ -70,6 +70,10 @@ class ContextSettingsUpdater(SettingsUpdater):
 
 # [ ] add Updater to combine multiple prompt updaters
 
+# ! In case of creating a new updater, add it to the SETTINGSUPDATERS dictionary
+# ! Also make a new property in the experiments_schema.json file that matches the "[key]_settings" format
+# ! and has the needed parameters for the new updater as required by the __init__ method of the new updater
+# ! the ones with a default value can be optional in the JSON file
 # dictionary to map the settings updater to the settings key from the JSON file
 SETTINGSUPDATERS = {
     'prompt' : PromptSettingsUpdater,
@@ -125,8 +129,13 @@ class Experiment:
         self.updaters : 'list[SettingsUpdater]' = updaters or []
         self.result_handler : ResultHandler = result_handler or ResultPrinter()
 
-    def check(self):
-        pass
+    def __repr__(self) -> str:
+        return f"""Experiment: {self.name} 
+    - {self.id}
+    - {self.description}
+    - {self.reason}
+    - {len(self.updaters)} updaters
+    - {type(self.result_handler)} result handler"""
 
     # update the settings using the updaters
     def _update_settings(self, settings : dict[str, Any]):
@@ -140,8 +149,8 @@ class Experiment:
             updater.update_self(**kwargs)
 
 
-    def run(self, model : WhisperModel, experiment_settings: dict[str, Any], transcribe_settings : dict[str, Any], dataset : Dataset):
-        settings_copy = deepcopy(experiment_settings)
+    def run(self, model : WhisperModel, transcribe_settings : dict[str, Any], dataset : Dataset):
+        settings_copy = deepcopy(transcribe_settings)
 
         # Iterate over the whole dataset
         datasetIterator = iter(dataset)
@@ -150,15 +159,16 @@ class Experiment:
             settings_copy = self._update_settings(settings_copy)
             
             # Run the model
-            model_output, _ = model.transcribe(data.file_path, **settings_copy | transcribe_settings)
+            model_output, _ = model.transcribe(data.file_path, **settings_copy)
 
             # update updaters with all the needed information
             # use kwargs to pass the needed information
+            text = " ".join([segment.text for segment in model_output])
             self._update_updaters(
-                transcript=model_output
+                transcript=text
             )
 
-            self.result_handler.handle_result(model_output)
+            self.result_handler.handle_result(text)
 
 EXPERIMENTS = ['Experiment',
                'ExperimentFactory']
