@@ -164,3 +164,4 @@ original_templates/
 utils/whisper_models/
 **/**_env
 experiments/results
+dataset/

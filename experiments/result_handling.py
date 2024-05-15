@@ -30,6 +30,7 @@ class ResultTxtSaver(ResultHandler):
 
     def handle_result(self, result, **kwargs):
         experiment_settings = kwargs.get('experiment_settings')
+
         if experiment_settings is None:
             raise ValueError("No experiment settings provided")
         if self.result_subfolder_name is None:
@@ -37,8 +38,14 @@ class ResultTxtSaver(ResultHandler):
             if not os.path.exists(self.result_subfolder_name):
                 os.mkdir(os.path.join(self.path_to_root, self.save_path, self.folder_naming_format.format(**experiment_settings)))
 
-        with open(os.path.join(self.result_subfolder_name, self.file_naming_format.format(**experiment_settings)), 'a') as f:
+        result_file_path = os.path.join(self.result_subfolder_name, self.file_naming_format.format(**experiment_settings))
+        result_subfolder = os.path.dirname(result_file_path)
+        if not os.path.exists(result_subfolder):
+            os.mkdir(result_subfolder)
+            
+        with open(result_file_path, 'a') as f:
             f.write(result + '\n')
+            f.write(kwargs.get('expected') + '\n')
 
 
 class CombinedHandler(ResultHandler):

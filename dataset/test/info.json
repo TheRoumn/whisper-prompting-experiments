@@ -1,6 +1,6 @@
 {
     "name": "test",
-    "location": "/dataset/test/",
+    "location": "./dataset/test/",
     "format": "wav",
     "sampleRate": 16000,
     "sampleType": "int16",

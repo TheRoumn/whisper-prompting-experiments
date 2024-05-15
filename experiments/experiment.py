@@ -174,7 +174,7 @@ class Experiment:
 
             if self.result_handler is not None:
                 self.result_handler.handle_result(text,
-                                                  transcript=data.transcript,
+                                                  expected=data.transcript,
                                                   experiment_settings=experiment_settings)
 
 EXPERIMENTS = ['Experiment',
