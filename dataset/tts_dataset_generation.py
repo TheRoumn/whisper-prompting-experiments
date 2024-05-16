@@ -37,9 +37,74 @@ class PythonCodeGenerator:
 
 # TODO implement converting text to format that can be read by the model without skipping words
 class SnippetTransformer:
+    def __init__(self, max_tokens = None) -> None:
+        self.max_tokens = max_tokens
+        self.punctuation_to_words = {
+            ".": "dot",
+            ",": "comma",
+            ";": "semicolon",
+            ":": "colon",
+            "!": "exclamation mark",
+            "?": "question mark",
+            "(": "open parenthesis",
+            ")": "close parenthesis",
+            "[": "open bracket",
+            "]": "close bracket",
+            "{": "open curly",
+            "}": "close curly",
+            "<": "open angle",
+            ">": "close angle",
+            "+": "plus",
+            "-": "minus",
+            "*": "times",
+            "/": "divide",
+            "=": "equals",
+            "%": "percent",
+            "&": "and",
+            "|": "or",
+            "^": "xor",
+            "~": "not",
+            "@": "at",
+            "#": "hashtag",
+            "$": "dollar sign",
+            "_": "underscore",
+            "`": "backtick",
+            "'": "single quote",
+            "\"": "double quote",
+            "\\": "backslash",
+            "/": "forward slash",
+            # " ": "space",
+            # "\n": "newline",
+            # "\t": "tab"
+        }
+
+    def transform(self, text : str):
+        text = text.lstrip()
+        # skip comments and docstrings
+        if text.startswith("#") or text.startswith("//") or text.startswith("/*") or text.startswith("'''") or text.startswith('"""'):
+            return ""
+        found_substitution = self.punctuation_to_words.get(text)
+        if found_substitution:
+            return self.punctuation_to_words[text]
+        # replace all punctuation with their respective words if the text is not a punctuation itself
+        for key, value in self.punctuation_to_words.items():
+            text = " ".join(word for word in text.replace(key, " " + value + " ").strip().split(' ') if len(word) > 0) # TODO find a way to replace duble spaces with single spaces
+        return text
+        
 
     def __call__(self, text):
-        return text
+        if isinstance(text, str):
+            return self.transform(text)
+        elif isinstance(text, list):
+            resulting_list = [transformed for item in text if len(transformed := self.transform(item)) > 0]
+            resulting_list = resulting_list[:self.max_tokens if self.max_tokens else len(resulting_list)]
+            return resulting_list
+        else:
+            raise ValueError("Unsupported type for text")
+        
+class CodeTokenFilter:
+    pass
+
 
 class GenFileLoader:
     def __init__(self, path, path_to_root):
@@ -77,20 +142,40 @@ partition_id = {
 }
 
 def main(args, logger : logging.Logger):
-    if args.generate_json:
+    if 'json' in args.tasks:
         logger.info("Generating JSON file")
         python_generator = PythonCodeGenerator(args.base_dataset).get_generator(partition = "valid")
-        records = []
-        for item in python_generator:
-            # TODO create a record for all the filtered data add it to the list of records
-            print(item)
-
-        # TODO create the json file with the records
-
-        # TODO delete the records list to free up memory?
+        transformer = SnippetTransformer(args.max_tokens)
+        filter = None
         
-    if args.generate_dataset:
-        logger.info("Generating TTS Dataset")
+        records = []
+        for i, item in enumerate(python_generator):
+            if i >= args.start_index:
+                transformed = transformer(item['code_tokens'])
+                # if filter(transformed):
+                if filter is not None and not filter(transformed):
+                    continue
+                records.append({
+                    "id": i - args.start_index + 1,
+                    "text": transformed if isinstance(transformed, str) else " ".join(transformed)
+                })
+            if args.count is not None and i >= args.start_index + args.count:
+                break
+
+        json_data = {
+            "name": args.name,
+            "destination": args.destination,
+            "naming_scheme": args.naming_scheme,
+            "data": records
+        }
+
+        with open(os.path.join(args.path_to_root, args.destination_file), "w") as file:
+            json.dump(json_data, file, indent=4)
+
+        del json_data # free up memory
+
+    if 'dataset' in args.tasks:
+        logger.info("Generating Dataset")
         json_loader = GenFileLoader(args.gen_file, args.path_to_root)
         tts_data = json_loader.load_into_generator()
         tts_file = json_loader.get_file()
@@ -119,6 +204,8 @@ def main(args, logger : logging.Logger):
         info_dict['location'] = os.path.relpath(dirname, args.path_to_root)
         info_dict['sampleRate'] = sampling_rate
         info_dict['sampleType'] = audio.dtype.name
+
+        logger.info(f"Saving info file to {os.path.join(dirname, 'info.json')}")
         with open(os.path.join(dirname, 'info.json'), "w") as file:
             json.dump(info_dict, file, indent=4)
 
@@ -131,19 +218,30 @@ if __name__ == '__main__':
     logger.setLevel(logging.INFO)
 
     parser = argparse.ArgumentParser(description='Text to Speech Dataset Generation')
-    
-    group = parser.add_argument_group('Dataset Generation JSON')
-    group.add_argument('--generate_json', action='store_true', help='Generate a JSON file for tts data generation')
+    parser.add_argument('-t','--tasks', type=str, nargs='+', choices=['json', 'dataset'], help='The tasks to run')
+    group = parser.add_argument_group('Dataset Generation JSON', description='The following arguments are used only when the task "json" is selected')
+    # group.add_argument('--generate_json', action='store_true', help='Generate a JSON file for tts data generation')
     group.add_argument('--base_dataset', type=str, default='Nan-Do/code-search-net-python', help='Dataset to use as base for the generation of tts data')
+    group.add_argument('--start_index', type=int, default=0, help='Index from the dataset to start the generation from')
+    group.add_argument('--count', type=int, default=None, help='Number of items to generate from the dataset')
 
-    group = parser.add_argument_group('Dataset Generation from JSON via TTS')
-    group.add_argument('--generate_dataset', action='store_true', help='Generate the dataset from the tts data generation json file')
+    group.add_argument('--max_tokens', type=int, default=30, help='Maximum number of tokens to generate from code_tokens in base dataset')
+    
+    group.add_argument('--name', type=str, default='TTS Dataset', help='Name of the dataset in the generation file')
+    group.add_argument('--naming_scheme', type=str, default='tts_dataset_{id}', help='Naming scheme for the generated files')
+    group.add_argument('--destination', type=str, default='dataset/tts_dataset', help='Destination folder for the generated files')
+    group.add_argument('--destination_file', type=str, default='./dataset/tts_generation.json', help='Path to the JSON file to save the generation data')
+    
+    group = parser.add_argument_group('Dataset Generation from JSON via TTS', description='The following arguments are used only when the task "dataset" is selected')
+    # group.add_argument('--generate_dataset', action='store_true', help='Generate the dataset from the tts data generation json file')
     group.add_argument('--gen_file', type=str, default='./dataset/generation_test.json', help='Path to the JSON file holding the generation data')
     
     group = parser.add_argument_group('Helper Arguments')
-    group.add_argument('--path_to_root', type=str, default='../', help='Path to the root directory of the project')
+    group.add_argument('-r','--path_to_root', type=str, default='../', help='Path to the root directory of the project')
     
     args = parser.parse_args([] if "__file__" not in globals() else None)
+    # additional arguments processing
+    args.tasks = set(args.tasks) if args.tasks else set()
     
     main(args, logger)
 
