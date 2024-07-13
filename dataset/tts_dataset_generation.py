@@ -111,6 +111,7 @@ class GenFileLoader:
 
     def load_into_generator(self):
         path_to_file = os.path.join(self.path_to_root, self.path)
+        
         with open(path_to_file, "r") as file:
             data = json.load(file)
         return ( TTSData(os.path.join(self.path_to_root, data['destination'], str(data['naming_scheme']).format(**item) + '.wav'), item['text'], item['id']) for item in data["data"])
@@ -123,13 +124,15 @@ class GenFileLoader:
 
 class TTSAudioGenerator:
     def __init__(self):
+        import torch
         self.embeddings_dataset = load_dataset("Matthijs/cmu-arctic-xvectors", split="validation")
         self.speaker_embedding = torch.tensor(self.embeddings_dataset[7306]['xvector']).unsqueeze(0).to(torch.float32)
-        self.pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts")
+        torch.cuda.is_available()
+        self.pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts", device=torch.device("cuda" if torch.cuda.is_available() else "cpu"))
 
     def generate(self, text, name, speaker_embedding = None):
-        pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts")
-        audio = pipeline(text, forward_params={"speaker_embeddings": speaker_embedding or self.speaker_embedding})
+        # pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts", device=torch.device("cuda" if torch.cuda.is_available() else "cpu"))
+        audio = self.pipeline(text, forward_params={"speaker_embeddings": speaker_embedding or self.speaker_embedding})
         return audio["audio"], audio["sampling_rate"]
         
 
@@ -238,7 +241,7 @@ if __name__ == '__main__':
     
     group = parser.add_argument_group('Dataset Generation from JSON via TTS', description='The following arguments are used only when the task "dataset" is selected')
     # group.add_argument('--generate_dataset', action='store_true', help='Generate the dataset from the tts data generation json file')
-    group.add_argument('--gen_file', type=str, default='./dataset/tts_conala_generation.json', help='Path to the JSON file holding the generation data')
+    group.add_argument('--gen_file', type=str, default='dataset/tts_conala_generation.json', help='Path to the JSON file holding the generation data')
     
     group = parser.add_argument_group('Helper Arguments')
     group.add_argument('-r','--path_to_root', type=str, default='../', help='Path to the root directory of the project')
