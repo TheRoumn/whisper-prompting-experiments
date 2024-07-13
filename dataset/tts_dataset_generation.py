@@ -7,33 +7,27 @@ import logging
 import json, os
 from collections import namedtuple
 import numpy as np
+from sacremoses import MosesTokenizer, MosesDetokenizer
+from num2words import num2words
+import re
+
+# Run with: python tts_dataset_generation --tasks json dataset --transform
 
 TTSData = namedtuple("TTSData", ["name", "text", "id"])
 
 def dataset_contraints(dataset_item, constraints: dict = {"partition": "valid"}):
     return all(dataset_item[key] == value for key, value in constraints.items())
 
-class PythonCodeGenerator:
-    # indecies for the partition ranges extracted from the dataset
-    partition_ranges = {
-        "train": (0, 410175),
-        "test": (410175, 410175+22977),
-        "valid": (410175+22977, 410175+22977+22091)
-    }
 
-    def __init__(self, dataset):
-        self.python_dataset = load_dataset(dataset, split="train")#[410175: 410175+22977]#[np.arange(*self.partition_ranges[partition])]
+class CoNaLaDatasetGenerator:
+    def __init__(self, split = "train"):
+        self.conala_dataset = load_dataset("neulab/conala", "curated", split=split)
 
     def get_dataset(self):
-        return self.python_dataset
+        return self.conala_dataset
 
-    def get_generator(self, key = None, partition = None, **kwargs):
-        if partition is not None:
-            wanted_range = PythonCodeGenerator.partition_ranges[partition]
-            return (item[key] if key is not None else item for item in (self.python_dataset[i] for i in range(int(wanted_range[0]), int(wanted_range[1]))) if dataset_contraints(item, kwargs))
-        return (item[key] if key is not None else item for item in self.python_dataset if dataset_contraints(item, kwargs))
-
-
+    def get_generator(self, key = None):
+        return (item[key] if key is not None else item for item in self.conala_dataset)
 
 # TODO implement converting text to format that can be read by the model without skipping words
 class SnippetTransformer:
@@ -46,14 +40,14 @@ class SnippetTransformer:
             ":": "colon",
             "!": "exclamation mark",
             "?": "question mark",
-            "(": "open parenthesis",
-            ")": "close parenthesis",
-            "[": "open bracket",
-            "]": "close bracket",
-            "{": "open curly",
-            "}": "close curly",
-            "<": "open angle",
-            ">": "close angle",
+            "(": "opening parenthesis",
+            ")": "closing parenthesis",
+            "[": "opening bracket",
+            "]": "closing bracket",
+            "{": "opening curly",
+            "}": "closing curly",
+            "<": "opening angle",
+            ">": "closing angle",
             "+": "plus",
             "-": "minus",
             "*": "times",
@@ -74,9 +68,10 @@ class SnippetTransformer:
             "\\": "backslash",
             "/": "forward slash",
             # " ": "space",
-            # "\n": "newline",
+            # "\n": "new line",
             # "\t": "tab"
         }
+        self.number_pattern = re.compile(r'^[-+]?\d+(\.\d+)?$')
 
     def transform(self, text : str):
         text = text.lstrip()
@@ -89,6 +84,9 @@ class SnippetTransformer:
         # replace all punctuation with their respective words if the text is not a punctuation itself
         for key, value in self.punctuation_to_words.items():
             text = " ".join(word for word in text.replace(key, " " + value + " ").strip().split(' ') if len(word) > 0) # TODO find a way to replace duble spaces with single spaces
+        # replace numbers with words
+        # Find all numbers in the text
+        text = " ".join(num2words(word) if self.number_pattern.match(word) is not None else word for word in text.split(' ')) # TODO find a way transcribe floats to words
         return text
         
 
@@ -144,20 +142,24 @@ partition_id = {
 def main(args, logger : logging.Logger):
     if 'json' in args.tasks:
         logger.info("Generating JSON file")
-        python_generator = PythonCodeGenerator(args.base_dataset).get_generator(partition = "valid")
+        python_generator = CoNaLaDatasetGenerator().get_generator()
+        tokenizer = MosesTokenizer()
         transformer = SnippetTransformer(args.max_tokens)
         filter = None
         
         records = []
         for i, item in enumerate(python_generator):
             if i >= args.start_index:
-                transformed = transformer(item['code_tokens'])
+                snippet = item['snippet']
+                tokens = tokenizer.tokenize(snippet, escape=False)
+                if args.transform:
+                    tokens = transformer(tokens)
                 # if filter(transformed):
-                if filter is not None and not filter(transformed):
+                if filter is not None and not filter(tokens):
                     continue
                 records.append({
                     "id": i - args.start_index + 1,
-                    "text": transformed if isinstance(transformed, str) else " ".join(transformed)
+                    "text": tokens if isinstance(tokens, str) else " ".join(tokens)
                 })
             if args.count is not None and i >= args.start_index + args.count:
                 break
@@ -223,18 +225,20 @@ if __name__ == '__main__':
     # group.add_argument('--generate_json', action='store_true', help='Generate a JSON file for tts data generation')
     group.add_argument('--base_dataset', type=str, default='Nan-Do/code-search-net-python', help='Dataset to use as base for the generation of tts data')
     group.add_argument('--start_index', type=int, default=0, help='Index from the dataset to start the generation from')
-    group.add_argument('--count', type=int, default=None, help='Number of items to generate from the dataset')
+    group.add_argument('--count', type=int, default=250, help='Number of items to generate from the dataset')
 
     group.add_argument('--max_tokens', type=int, default=30, help='Maximum number of tokens to generate from code_tokens in base dataset')
+
+    group.add_argument('--transform', action='store_true', help='Transform the text to a format that can be read by the model without skipping words')
     
-    group.add_argument('--name', type=str, default='TTS Dataset', help='Name of the dataset in the generation file')
-    group.add_argument('--naming_scheme', type=str, default='tts_dataset_{id}', help='Naming scheme for the generated files')
-    group.add_argument('--destination', type=str, default='dataset/tts_dataset', help='Destination folder for the generated files')
-    group.add_argument('--destination_file', type=str, default='./dataset/tts_generation.json', help='Path to the JSON file to save the generation data')
+    group.add_argument('--name', type=str, default='TTS CoNaLa Dataset', help='Name of the dataset in the generation file')
+    group.add_argument('--naming_scheme', type=str, default='tts_conala_dataset_{id}', help='Naming scheme for the generated files')
+    group.add_argument('--destination', type=str, default='dataset/tts_conala_dataset', help='Destination folder for the generated files')
+    group.add_argument('--destination_file', type=str, default='./dataset/tts_conala_generation.json', help='Path to the JSON file to save the generation data')
     
     group = parser.add_argument_group('Dataset Generation from JSON via TTS', description='The following arguments are used only when the task "dataset" is selected')
     # group.add_argument('--generate_dataset', action='store_true', help='Generate the dataset from the tts data generation json file')
-    group.add_argument('--gen_file', type=str, default='./dataset/generation_test.json', help='Path to the JSON file holding the generation data')
+    group.add_argument('--gen_file', type=str, default='./dataset/tts_conala_generation.json', help='Path to the JSON file holding the generation data')
     
     group = parser.add_argument_group('Helper Arguments')
     group.add_argument('-r','--path_to_root', type=str, default='../', help='Path to the root directory of the project')
