@@ -3,6 +3,7 @@
 # If files get too large, consider useing the ijson library to load the json files iteratively.
 # https://github.com/ICRAR/ijson
 import json
+from os.path import join
 from collections import namedtuple
 
 # Record holding all the needed information about a dataset track.
@@ -57,7 +58,7 @@ class DatasetLoader:
     def load(self, part : str = 'generated'):
         """Load the dataset info file from the given path and returns the Dataset."""
 
-        info_file = open(self.path_to_root + self.dataset_path + part + '/info.json')
+        info_file = open(join(self.path_to_root, self.dataset_path, part, '/info.json'))
         dataset_info = json.load(info_file)
         info_file.close()
         return Dataset(dataset_info, self.path_to_root)
