@@ -163,5 +163,6 @@ cython_debug/
 original_templates/
 utils/whisper_models/
 **/**_env
-experiments/results
+experiments/results/**
+experiments/logs/**
 dataset/

@@ -58,7 +58,9 @@ class DatasetLoader:
     def load(self, part : str = 'generated'):
         """Load the dataset info file from the given path and returns the Dataset."""
 
-        info_file = open(join(self.path_to_root, self.dataset_path, part, '/info.json'))
+        file_path = join(self.path_to_root, self.dataset_path, part, 'info.json')
+        print('Loading dataset info from: ' + file_path)
+        info_file = open(file_path)
         dataset_info = json.load(info_file)
         info_file.close()
         return Dataset(dataset_info, self.path_to_root)

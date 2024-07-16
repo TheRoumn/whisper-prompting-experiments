@@ -4,7 +4,7 @@
             "fileMatch": [
                 "**/**.experiments.json"
             ],
-            "url": "./experiments\\experiments_schema.json"
+            "url": "./experiment_runner_wip/experiments_schema.json"
         }
     ]
 }

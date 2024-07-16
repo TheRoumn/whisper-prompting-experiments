@@ -20,7 +20,7 @@ def dataset_contraints(dataset_item, constraints: dict = {"partition": "valid"})
 
 
 class CoNaLaDatasetGenerator:
-    def __init__(self, split = "train"):
+    def __init__(self, split = "test"):
         self.conala_dataset = load_dataset("neulab/conala", "curated", split=split)
 
     def get_dataset(self):
@@ -134,15 +134,9 @@ class TTSAudioGenerator:
         # pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts", device=torch.device("cuda" if torch.cuda.is_available() else "cpu"))
         audio = self.pipeline(text, forward_params={"speaker_embeddings": speaker_embedding or self.speaker_embedding})
         return audio["audio"], audio["sampling_rate"]
-        
-
-partition_id = {
-    "train": 0,
-    "valid": 1,
-    "test": 2
-}
 
 def main(args, logger : logging.Logger):
+    # Creating the JSON file from the base dataset
     if 'json' in args.tasks:
         logger.info("Generating JSON file")
         python_generator = CoNaLaDatasetGenerator().get_generator()
@@ -169,6 +163,9 @@ def main(args, logger : logging.Logger):
 
         json_data = {
             "name": args.name,
+            "dataset": args.base_dataset,
+            "dataset_part": args.dataset_name,
+            "split": args.dataset_split,
             "destination": args.destination,
             "naming_scheme": args.naming_scheme,
             "data": records
@@ -178,7 +175,7 @@ def main(args, logger : logging.Logger):
             json.dump(json_data, file, indent=4)
 
         del json_data # free up memory
-
+    # Generating the dataset from the JSON file above using TTS model
     if 'dataset' in args.tasks:
         logger.info("Generating Dataset")
         json_loader = GenFileLoader(args.gen_file, args.path_to_root)
@@ -226,9 +223,11 @@ if __name__ == '__main__':
     parser.add_argument('-t','--tasks', type=str, nargs='+', choices=['json', 'dataset'], help='The tasks to run')
     group = parser.add_argument_group('Dataset Generation JSON', description='The following arguments are used only when the task "json" is selected')
     # group.add_argument('--generate_json', action='store_true', help='Generate a JSON file for tts data generation')
-    group.add_argument('--base_dataset', type=str, default='Nan-Do/code-search-net-python', help='Dataset to use as base for the generation of tts data')
+    group.add_argument('--base_dataset', type=str, default='neulab/conala', help='Dataset to use as base for the generation of tts data')
+    group.add_argument('--dataset_name', type=str, default='curated', help='Name of the dataset part to use as base for the generation of tts data from the base dataset')
+    group.add_argument('--dataset_split', type=str, default='test', help='Split of the dataset to use as base for the generation of tts data')
     group.add_argument('--start_index', type=int, default=0, help='Index from the dataset to start the generation from')
-    group.add_argument('--count', type=int, default=250, help='Number of items to generate from the dataset')
+    group.add_argument('--count', type=int, default=None, help='Number of items to generate from the dataset')
 
     group.add_argument('--max_tokens', type=int, default=30, help='Maximum number of tokens to generate from code_tokens in base dataset')
 

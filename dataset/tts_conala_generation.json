@@ -1,1011 +1,2010 @@
 {
     "name": "TTS CoNaLa Dataset",
+    "dataset": "neulab/conala",
+    "dataset_part": "curated",
+    "split": "test",
     "destination": "dataset/tts_conala_dataset",
     "naming_scheme": "tts_conala_dataset_{id}",
     "data": [
         {
             "id": 1,
-            "text": "sum opening parenthesis d times ten times times i for i comma d in enumerate opening parenthesis x opening bracket colon colon minus one closing bracket closing parenthesis closing parenthesis"
+            "text": "os dot kill opening parenthesis os dot getpid opening parenthesis closing parenthesis comma signal dot SIGUSR1 closing parenthesis"
         },
         {
             "id": 2,
-            "text": "r equals int opening parenthesis single quote single quote dot join opening parenthesis map opening parenthesis str comma x closing parenthesis closing parenthesis closing parenthesis"
+            "text": "bytes dot fromhex opening parenthesis single quote 4a4b4c single quote closing parenthesis dot decode opening parenthesis single quote utf minus eight single quote closing parenthesis"
         },
         {
             "id": 3,
-            "text": "datetime dot strptime opening parenthesis single quote two thousand and ten minus eleven minus thirteen ten colon thirty-three colon fifty-four dot two hundred and twenty-seven thousand, eight hundred and six single quote comma single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
+            "text": "all opening parenthesis x equals equals myList opening bracket zero closing bracket for x in myList closing parenthesis"
         },
         {
             "id": 4,
-            "text": "opening bracket opening parenthesis i comma sum opening parenthesis j closing parenthesis forward slash len opening parenthesis j closing parenthesis closing parenthesis for i comma j in list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing bracket"
+            "text": "print opening parenthesis single quote percent times s colon percent times s single quote percent opening parenthesis twenty comma single quote Python single quote comma twenty comma single quote Very Good single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 5,
-            "text": "zip opening parenthesis opening bracket one comma two closing bracket comma opening bracket three comma four closing bracket closing parenthesis"
+            "text": "d dot decode opening parenthesis single quote cp1251 single quote closing parenthesis dot encode opening parenthesis single quote utf8 single quote closing parenthesis"
         },
         {
             "id": 6,
-            "text": "opening bracket single quote hello opening curly zero closing curly single quote dot format opening parenthesis i closing parenthesis for i in a closing bracket"
+            "text": "res equals opening curly k colon v for k comma v in list opening parenthesis kwargs dot items opening parenthesis closing parenthesis closing parenthesis if v is not None closing curly"
         },
         {
             "id": 7,
-            "text": "re dot sub opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark backslash backslash S closing parenthesis opening parenthesis opening parenthesis backslash backslash S plus closing parenthesis opening parenthesis question mark colon backslash backslash s plus backslash backslash two closing parenthesis closing parenthesis"
+            "text": "res equals dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in kwargs dot items opening parenthesis closing parenthesis if v is not None closing parenthesis"
         },
         {
             "id": 8,
-            "text": "df dot div opening parenthesis df dot sum opening parenthesis axis equals one closing parenthesis comma axis equals zero closing parenthesis"
+            "text": "subprocess dot check underscore output opening parenthesis single quote ps minus ef or grep something or wc minus l single quote comma shell equals True closing parenthesis"
         },
         {
             "id": 9,
-            "text": "map opening parenthesis lambda t colon opening parenthesis t opening bracket one closing bracket comma t opening bracket zero closing bracket closing parenthesis comma mylist closing parenthesis"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket single quote a single quote comma single quote b single quote comma single quote c single quote closing bracket closing parenthesis"
         },
         {
             "id": 10,
-            "text": "opening bracket opening parenthesis t opening bracket one closing bracket comma t opening bracket zero closing bracket closing parenthesis for t in mylist closing bracket"
+            "text": "pd dot Series opening parenthesis list opening parenthesis set opening parenthesis s1 closing parenthesis dot intersection opening parenthesis set opening parenthesis s2 closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 11,
-            "text": "driver dot find underscore element underscore by underscore xpath opening parenthesis double quote forward slash forward slash p opening bracket at id comma single quote one single quote closing bracket forward slash following minus sibling colon colon p double quote closing parenthesis"
+            "text": "client dot send opening parenthesis single quote HTTP forward slash one dot zero two hundred OK backslash r backslash n single quote closing parenthesis"
         },
         {
             "id": 12,
-            "text": "re dot findall opening parenthesis single quote backslash backslash opening bracket opening bracket xor backslash backslash closing bracket closing bracket times backslash backslash closing bracket or backslash backslash opening parenthesis opening bracket xor backslash backslash closing parenthesis closing bracket times backslash backslash closing parenthesis"
+            "text": "then equals datetime dot datetime dot strptime opening parenthesis when comma single quote percent Y minus percent m minus percent d single quote closing parenthesis dot date opening parenthesis closing parenthesis"
         },
         {
             "id": 13,
-            "text": "print opening parenthesis list opening parenthesis itertools dot combinations opening parenthesis opening curly one comma two comma three comma four closing curly comma three closing parenthesis closing parenthesis closing parenthesis"
+            "text": "inputString dot split opening parenthesis single quote backslash n single quote closing parenthesis"
         },
         {
             "id": 14,
-            "text": "df opening bracket opening bracket single quote hour single quote comma single quote weekday single quote comma single quote weeknum single quote closing bracket closing bracket equals df dot apply opening parenthesis lambdafunc comma axis equals one closing parenthesis"
+            "text": "single quote a backslash n b backslash r backslash n c single quote dot split opening parenthesis single quote backslash n single quote closing parenthesis"
         },
         {
             "id": 15,
-            "text": "soup dot find underscore all opening parenthesis single quote a single quote comma string equals single quote Elsie single quote closing parenthesis"
+            "text": "double quote double quote double quote colon double quote double quote double quote dot join opening parenthesis str opening parenthesis x closing parenthesis for x in b closing parenthesis"
         },
         {
             "id": 16,
-            "text": "my underscore datetime dot strftime opening parenthesis single quote percent B percent d comma percent Y single quote closing parenthesis"
+            "text": "Entry dot objects dot filter opening parenthesis closing parenthesis opening bracket colon one closing bracket dot get opening parenthesis closing parenthesis"
         },
         {
             "id": 17,
-            "text": "int opening parenthesis single quote single quote dot join opening parenthesis c for c in s if c dot isdigit opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "a dot sum opening parenthesis axis equals one closing parenthesis"
         },
         {
             "id": 18,
-            "text": "dic opening bracket single quote Test single quote closing bracket dot update opening parenthesis opening curly single quote class single quote colon opening curly single quote section single quote colon five closing curly closing curly closing parenthesis"
+            "text": "warnings dot simplefilter opening parenthesis single quote always single quote closing parenthesis"
         },
         {
             "id": 19,
-            "text": "dict opening parenthesis map opening parenthesis int comma x dot split opening parenthesis single quote colon single quote closing parenthesis closing parenthesis for x in s dot split opening parenthesis single quote comma single quote closing parenthesis closing parenthesis"
+            "text": "print opening parenthesis single quote single quote dot join opening parenthesis map opening parenthesis str comma l closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 20,
-            "text": "driver dot find underscore element underscore by underscore xpath opening parenthesis double quote forward slash forward slash div opening bracket at id equals single quote a single quote closing bracket forward slash forward slash a opening bracket at class equals single quote click single quote"
+            "text": "subprocess dot call opening parenthesis opening bracket single quote python dot exe single quote comma single quote hello dot py single quote comma single quote htmlfilename dot htm single quote closing bracket closing parenthesis"
         },
         {
             "id": 21,
-            "text": "np dot where opening parenthesis opening parenthesis vals equals equals opening parenthesis zero comma one closing parenthesis closing parenthesis dot all opening parenthesis axis equals one closing parenthesis closing parenthesis"
+            "text": "time dot strptime opening parenthesis single quote thirty forward slash three forward slash nine sixteen colon thirty-one colon thirty-two dot one hundred and twenty-three single quote comma single quote percent d forward slash percent m forward slash percent y percent H colon percent M colon"
         },
         {
             "id": 22,
-            "text": "SomeModel dot objects dot filter opening parenthesis id equals id closing parenthesis dot delete opening parenthesis closing parenthesis"
+            "text": "my underscore float equals float opening parenthesis my underscore string dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 23,
-            "text": "dict opening parenthesis opening bracket opening bracket single quote two single quote comma two closing bracket comma opening bracket single quote one single quote comma one closing bracket closing bracket closing parenthesis"
+            "text": "float opening parenthesis single quote one hundred and twenty-three comma four hundred and fifty-six dot nine hundred and eight single quote dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 24,
-            "text": "dict opening parenthesis zip opening parenthesis l opening bracket colon colon two closing bracket comma l opening bracket one colon colon two closing bracket closing parenthesis closing parenthesis"
+            "text": "sys dot path dot append opening parenthesis single quote forward slash path forward slash to forward slash whatever single quote closing parenthesis"
         },
         {
             "id": 25,
-            "text": "GRAVITY equals nine dot eight"
+            "text": "re dot split opening parenthesis single quote opening parenthesis backslash backslash W plus closing parenthesis single quote comma single quote Words comma words comma words dot single quote closing parenthesis"
         },
         {
             "id": 26,
-            "text": "re dot findall opening parenthesis single quote opening parenthesis opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket A minus Z closing bracket closing parenthesis closing parenthesis single quote comma single quote 20M10000N80M single quote closing parenthesis"
+            "text": "file equals open opening parenthesis single quote Output dot txt single quote comma single quote a single quote closing parenthesis"
         },
         {
             "id": 27,
-            "text": "re dot findall opening parenthesis single quote opening parenthesis opening bracket zero minus nine closing bracket plus or opening bracket A minus Z closing bracket closing parenthesis single quote comma single quote 20M10000N80M single quote closing parenthesis"
+            "text": "urllib dot request dot urlretrieve opening parenthesis single quote http colon forward slash forward slash www dot example dot com forward slash songs forward slash mp3 dot mp3 single quote comma single quote mp3 dot mp3 single quote closing parenthesis"
         },
         {
             "id": 28,
-            "text": "re dot findall opening parenthesis single quote opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket A minus Z closing bracket closing parenthesis single quote comma single quote 20M10000N80M single quote closing parenthesis"
+            "text": "u equals urllib dot request dot urlopen opening parenthesis url closing parenthesis f equals open opening parenthesis file underscore name comma single quote wb single quote closing parenthesis meta equals u dot info opening parenthesis closing parenthesis file underscore size equals int opening parenthesis meta dot getheaders"
         },
         {
             "id": 29,
-            "text": "re dot compile opening parenthesis single quote backslash backslash w plus single quote closing parenthesis dot findall opening parenthesis single quote Hello world comma my name is dot dot dot James the 2nd exclamation mark single quote closing parenthesis"
+            "text": "response equals urllib dot request dot urlopen opening parenthesis single quote http colon forward slash forward slash www dot example dot com forward slash single quote closing parenthesis html equals response dot read opening parenthesis closing parenthesis"
         },
         {
             "id": 30,
-            "text": "datetime dot datetime dot strptime opening parenthesis single quote three colon fifty-five single quote comma single quote percent H colon percent M single quote closing parenthesis dot time opening parenthesis closing parenthesis"
+            "text": "r equals requests dot get opening parenthesis url closing parenthesis"
         },
         {
             "id": 31,
-            "text": "requests dot get opening parenthesis single quote https colon forward slash forward slash www dot reporo dot com forward slash single quote comma verify equals False closing parenthesis"
+            "text": "response equals requests dot get opening parenthesis url comma stream equals True closing parenthesis with open opening parenthesis single quote 10MB single quote comma single quote wb single quote closing parenthesis as handle colon for data in tqdm opening parenthesis response dot iter"
         },
         {
             "id": 32,
-            "text": "a opening bracket a exclamation mark equals zero closing bracket"
+            "text": "parser dot add underscore argument opening parenthesis single quote minus minus version single quote comma action equals single quote version single quote comma version equals single quote percent opening parenthesis prog closing parenthesis s two dot zero single quote closing parenthesis"
         },
         {
             "id": 33,
-            "text": "new underscore dict equals opening curly k colon v for k comma v in zip opening parenthesis keys comma values closing parenthesis closing curly"
+            "text": "opening curly i colon d opening bracket i closing bracket for i in d if i exclamation mark equals single quote c single quote closing curly"
         },
         {
             "id": 34,
-            "text": "dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in zip opening parenthesis keys comma values closing parenthesis closing parenthesis"
+            "text": "pd dot merge opening parenthesis split underscore df comma csv underscore df comma on equals opening bracket single quote key single quote closing bracket comma suffixes equals opening parenthesis single quote underscore left single quote comma single quote underscore right single quote"
         },
         {
             "id": 35,
-            "text": "dict opening parenthesis opening bracket opening parenthesis k comma v closing parenthesis for k comma v in zip opening parenthesis keys comma values closing parenthesis closing bracket closing parenthesis"
+            "text": "s dot split opening parenthesis single quote single quote comma four closing parenthesis"
         },
         {
             "id": 36,
-            "text": "m equals re dot search opening parenthesis single quote backslash backslash opening bracket opening parenthesis backslash backslash w plus closing parenthesis backslash backslash closing bracket single quote comma s closing parenthesis"
+            "text": "input opening parenthesis single quote Enter your input colon single quote closing parenthesis"
         },
         {
             "id": 37,
-            "text": "s dot setsockopt opening parenthesis SOL underscore SOCKET comma SO underscore REUSEADDR comma one closing parenthesis"
+            "text": "app dot run opening parenthesis debug equals True closing parenthesis"
         },
         {
             "id": 38,
-            "text": "list3 equals opening bracket opening parenthesis a plus b closing parenthesis for a comma b in zip opening parenthesis list1 comma list2 closing parenthesis closing bracket"
+            "text": "pickle dot dump opening parenthesis mylist comma open opening parenthesis single quote save dot txt single quote comma single quote wb single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 39,
-            "text": "opening bracket ord opening parenthesis c closing parenthesis for c in s dot decode opening parenthesis single quote hex single quote closing parenthesis closing bracket"
+            "text": "scipy dot tensordot opening parenthesis P comma T comma axes equals opening bracket one comma one closing bracket closing parenthesis dot swapaxes opening parenthesis zero comma one closing parenthesis"
         },
         {
             "id": 40,
-            "text": "print opening parenthesis sorted opening parenthesis student underscore tuples comma key equals lambda t colon opening parenthesis minus t opening bracket two closing bracket comma t opening bracket zero closing bracket closing parenthesis closing parenthesis closing parenthesis"
+            "text": "numpy dot zeros opening parenthesis opening parenthesis three comma three comma three closing parenthesis closing parenthesis"
         },
         {
             "id": 41,
-            "text": "opening bracket y for x in range opening parenthesis three closing parenthesis for y in opening bracket x comma x closing bracket closing bracket"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis content dot split opening parenthesis single quote single quote closing parenthesis opening bracket colon minus one closing bracket closing parenthesis"
         },
         {
             "id": 42,
-            "text": "txt equals open opening parenthesis single quote file dot txt single quote closing parenthesis dot read opening parenthesis closing parenthesis"
+            "text": "x equals np dot asarray opening parenthesis x closing parenthesis dot reshape opening parenthesis one comma minus one closing parenthesis opening bracket opening parenthesis zero closing parenthesis comma colon closing bracket"
         },
         {
             "id": 43,
-            "text": "myList opening bracket colon closing bracket equals opening bracket opening parenthesis x forward slash myInt closing parenthesis for x in myList closing bracket"
+            "text": "sum opening parenthesis sum opening parenthesis i closing parenthesis if isinstance opening parenthesis i comma list closing parenthesis else i for i in L closing parenthesis"
         },
         {
             "id": 44,
-            "text": "double quote double quote double quote Name colon opening curly zero opening bracket person dot name closing bracket closing curly double quote double quote double quote dot format opening parenthesis opening curly single quote person dot name single quote colon single quote Joe single quote closing curly closing parenthesis"
+            "text": "struct dot unpack opening parenthesis single quote exclamation mark f single quote comma single quote 470FC614 single quote dot decode opening parenthesis single quote hex single quote closing parenthesis closing parenthesis opening bracket zero closing bracket"
         },
         {
             "id": 45,
-            "text": "df dot replace opening parenthesis single quote single quote comma single quote underscore single quote comma regex equals True closing parenthesis"
+            "text": "my underscore dict dot update opening parenthesis opening parenthesis x comma y times two closing parenthesis for x comma y in list opening parenthesis my underscore dict dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 46,
-            "text": "datetime dot datetime dot combine opening parenthesis my underscore date comma datetime dot time dot min closing parenthesis"
+            "text": "subprocess dot call opening parenthesis single quote sleep dot sh single quote comma shell equals True closing parenthesis"
         },
         {
             "id": 47,
-            "text": "tst2 equals str opening parenthesis tst closing parenthesis"
+            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis l closing parenthesis"
         },
         {
             "id": 48,
-            "text": "time dot ctime opening parenthesis os dot path dot getmtime opening parenthesis file closing parenthesis closing parenthesis"
+            "text": "myList equals single quote comma single quote dot join opening parenthesis map opening parenthesis str comma myList closing parenthesis closing parenthesis"
         },
         {
             "id": 49,
-            "text": "time dot ctime opening parenthesis os dot path dot getctime opening parenthesis file closing parenthesis closing parenthesis"
+            "text": "list opening parenthesis reversed opening parenthesis list opening parenthesis range opening parenthesis ten closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 50,
-            "text": "t equals os dot path dot getmtime opening parenthesis filename closing parenthesis"
+            "text": "print opening parenthesis single quote lamp comma bag comma mirror single quote dot replace opening parenthesis single quote bag comma single quote comma single quote single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 51,
-            "text": "os dot path dot getmtime opening parenthesis path closing parenthesis"
+            "text": "double quote double quote double quote dot double quote double quote double quote dot join opening parenthesis s dot split opening parenthesis single quote dot single quote closing parenthesis opening bracket colon colon minus one closing bracket closing parenthesis"
         },
         {
             "id": 52,
-            "text": "print opening parenthesis opening parenthesis single quote last modified colon percent s single quote percent time dot ctime opening parenthesis os dot path dot getmtime opening parenthesis file closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "datetime dot datetime dot fromtimestamp opening parenthesis s closing parenthesis dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
         },
         {
             "id": 53,
-            "text": "print opening parenthesis opening parenthesis single quote created colon percent s single quote percent time dot ctime opening parenthesis os dot path dot getctime opening parenthesis file closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "time dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S single quote comma time dot gmtime opening parenthesis one trillion, two hundred and thirty-six billion, four hundred and seventy-two million, fifty-one thousand, eight hundred and seven forward slash one thousand dot zero closing parenthesis closing parenthesis"
         },
         {
             "id": 54,
-            "text": "return os dot path dot getctime opening parenthesis path underscore to underscore file closing parenthesis"
+            "text": "opening parenthesis datetime dot datetime dot now opening parenthesis closing parenthesis minus datetime dot timedelta opening parenthesis days equals seven closing parenthesis closing parenthesis dot date opening parenthesis closing parenthesis"
         },
         {
             "id": 55,
-            "text": "os dot system opening parenthesis single quote TASKKILL forward slash F forward slash IM firefox dot exe single quote closing parenthesis"
+            "text": "print opening parenthesis sum opening parenthesis row opening bracket column closing bracket for row in data closing parenthesis closing parenthesis"
         },
         {
             "id": 56,
-            "text": "return opening parenthesis x dot group opening parenthesis zero closing parenthesis for x in re dot finditer opening parenthesis double quote opening bracket A minus Za minus z single quote closing bracket plus double quote comma string closing parenthesis closing parenthesis"
+            "text": "opening bracket sum opening parenthesis row opening bracket i closing bracket for row in array closing parenthesis for i in range opening parenthesis len opening parenthesis array opening bracket zero closing bracket closing parenthesis closing parenthesis closing bracket"
         },
         {
             "id": 57,
-            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis opening bracket single quote percent dot 2f single quote closing bracket times len opening parenthesis x closing parenthesis closing parenthesis"
+            "text": "base64 dot b64encode opening parenthesis bytes opening parenthesis single quote your string single quote comma single quote utf minus eight single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 58,
-            "text": "print opening parenthesis re dot match opening parenthesis single quote opening parenthesis backslash backslash d plus opening parenthesis backslash backslash dot backslash backslash d plus closing parenthesis question mark closing parenthesis single quote comma single quote three thousand, four hundred and thirty-four dot thirty-five thousand, three hundred and fifty-three single quote closing parenthesis dot group opening parenthesis one"
+            "text": "dict opening parenthesis opening parenthesis k comma opening bracket d opening bracket k closing bracket for d in dicts closing bracket closing parenthesis for k in dicts opening bracket zero closing bracket closing parenthesis"
         },
         {
             "id": 59,
-            "text": "df opening bracket single quote name single quote closing bracket dot str dot replace opening parenthesis single quote backslash backslash opening parenthesis dot times backslash backslash closing parenthesis single quote comma single quote single quote closing parenthesis"
+            "text": "opening curly k colon opening bracket d opening bracket k closing bracket for d in dicts closing bracket for k in dicts opening bracket zero closing bracket closing curly"
         },
         {
             "id": 60,
-            "text": "result equals opening bracket x for x in list underscore a if x opening bracket zero closing bracket in list underscore b closing bracket"
+            "text": "request dot args opening bracket single quote myParam single quote closing bracket"
         },
         {
             "id": 61,
-            "text": "print opening parenthesis opening bracket single quote single quote dot join opening parenthesis a closing parenthesis for a in combinations opening parenthesis opening bracket single quote hel single quote comma single quote lo single quote comma single quote bye single quote closing bracket comma two closing parenthesis closing bracket"
+            "text": "opening bracket k for k comma v in list opening parenthesis Counter opening parenthesis mylist closing parenthesis dot items opening parenthesis closing parenthesis closing parenthesis if v closing angle one closing bracket"
         },
         {
             "id": 62,
-            "text": "opening bracket x for x in li if single quote ar single quote in x opening bracket two closing bracket closing bracket"
+            "text": "sys dot path dot insert opening parenthesis one comma os dot path dot join opening parenthesis os dot path dot dirname opening parenthesis underscore underscore file underscore underscore closing parenthesis comma single quote apps single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 63,
-            "text": "unsorted underscore list dot sort opening parenthesis key equals lambda x colon x opening bracket three closing bracket closing parenthesis"
+            "text": "sys dot path dot append opening parenthesis os dot path dot join opening parenthesis os dot path dot dirname opening parenthesis underscore underscore file underscore underscore closing parenthesis comma single quote subdir single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 64,
-            "text": "logging dot info opening parenthesis single quote test single quote closing parenthesis"
+            "text": "db dot execute opening parenthesis double quote INSERT INTO present VALUES opening parenthesis single quote test2 single quote comma question mark comma ten closing parenthesis double quote comma opening parenthesis None comma closing parenthesis closing parenthesis"
         },
         {
             "id": 65,
-            "text": "fig dot add underscore subplot opening parenthesis one comma one comma one closing parenthesis"
+            "text": "opening bracket image for menuitem in list underscore of underscore menuitems for image in menuitem closing bracket"
         },
         {
             "id": 66,
-            "text": "sorted opening parenthesis list opening parenthesis x dot items opening parenthesis closing parenthesis closing parenthesis comma key equals operator dot itemgetter opening parenthesis one closing parenthesis closing parenthesis"
+            "text": "a dot extend opening parenthesis b closing parenthesis"
         },
         {
             "id": 67,
-            "text": "sorted opening parenthesis dict1 comma key equals dict1 dot get closing parenthesis"
+            "text": "a dot extend opening parenthesis list opening parenthesis b closing parenthesis closing parenthesis"
         },
         {
             "id": 68,
-            "text": "sorted opening parenthesis d comma key equals d dot get comma reverse equals True closing parenthesis"
+            "text": "np dot savetxt opening parenthesis single quote c colon backslash backslash data backslash backslash np dot txt single quote comma df dot values comma fmt equals single quote percent d single quote closing parenthesis"
         },
         {
             "id": 69,
-            "text": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals opening parenthesis lambda x colon x opening bracket one closing bracket closing parenthesis closing parenthesis"
+            "text": "df dot to underscore csv opening parenthesis single quote c colon backslash backslash data backslash backslash pandas dot txt single quote comma header equals None comma index equals None comma sep equals single quote single quote comma mode equals"
         },
         {
             "id": 70,
-            "text": "np dot einsum opening parenthesis single quote ijk comma ikl minus closing angle ijl single quote comma A comma B closing parenthesis"
+            "text": "print opening parenthesis x dot rpartition opening parenthesis single quote minus single quote closing parenthesis opening bracket zero closing bracket closing parenthesis"
         },
         {
             "id": 71,
-            "text": "print opening parenthesis single quote I have colon opening curly zero dot price closing curly single quote dot format opening parenthesis card closing parenthesis closing parenthesis"
+            "text": "print opening parenthesis x dot rsplit opening parenthesis single quote minus single quote comma one closing parenthesis opening bracket zero closing bracket closing parenthesis"
         },
         {
             "id": 72,
-            "text": "f dot write opening parenthesis single quote Data for Class A backslash n single quote closing parenthesis"
+            "text": "ftp dot storlines opening parenthesis single quote STOR single quote plus filename comma open opening parenthesis filename comma single quote r single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 73,
-            "text": "a equals a opening bracket minus one colon closing bracket plus a opening bracket colon minus one closing bracket"
+            "text": "browser dot execute underscore script opening parenthesis double quote document dot getElementById opening parenthesis single quote XYZ single quote closing parenthesis dot value plus equals single quote one single quote double quote closing parenthesis"
         },
         {
             "id": 74,
-            "text": "datetimevariable dot strftime opening parenthesis single quote percent Y minus percent m minus percent d single quote closing parenthesis"
+            "text": "np dot maximum opening parenthesis opening bracket two comma three comma four closing bracket comma opening bracket one comma five comma two closing bracket closing parenthesis"
         },
         {
             "id": 75,
-            "text": "mixed dot replace opening parenthesis single quote backslash r backslash n single quote comma single quote backslash n single quote closing parenthesis dot replace opening parenthesis single quote backslash r single quote comma single quote backslash n single quote closing parenthesis"
+            "text": "print opening parenthesis l opening bracket three colon closing bracket plus l opening bracket colon three closing bracket closing parenthesis"
         },
         {
             "id": 76,
-            "text": "os dot path dot expanduser opening parenthesis single quote not user single quote closing parenthesis"
+            "text": "for fn in os dot listdir opening parenthesis single quote dot single quote closing parenthesis colon if os dot path dot isfile opening parenthesis fn closing parenthesis colon pass"
         },
         {
             "id": 77,
-            "text": "T equals opening bracket L opening bracket i closing bracket for i in Idx closing bracket"
+            "text": "for opening parenthesis root comma dirs comma filenames closing parenthesis in os dot walk opening parenthesis source closing parenthesis colon for f in filenames colon pass"
         },
         {
             "id": 78,
-            "text": "words equals open opening parenthesis single quote myfile single quote closing parenthesis dot read opening parenthesis closing parenthesis dot split opening parenthesis closing parenthesis"
+            "text": "opening bracket int opening parenthesis one thousand times random dot random opening parenthesis closing parenthesis closing parenthesis for i in range opening parenthesis ten thousand closing parenthesis closing bracket"
         },
         {
             "id": 79,
-            "text": "opening bracket opening bracket sum opening parenthesis opening bracket x opening bracket one closing bracket for x in i closing bracket closing parenthesis closing bracket for i in data closing bracket"
+            "text": "datetime dot datetime dot now opening parenthesis closing parenthesis dot strftime opening parenthesis single quote percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
         },
         {
             "id": 80,
-            "text": "opening bracket sum opening parenthesis opening bracket x opening bracket one closing bracket for x in i closing bracket closing parenthesis for i in data closing bracket"
+            "text": "db dot GqlQuery opening parenthesis single quote SELECT times FROM Schedule WHERE station equals dollar sign one single quote comma foo dot key opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 81,
-            "text": "Article dot objects dot annotate opening parenthesis like underscore count equals Count opening parenthesis single quote likes single quote closing parenthesis closing parenthesis dot order underscore by opening parenthesis single quote minus like underscore count single quote closing parenthesis"
+            "text": "df dot b dot str dot contains opening parenthesis single quote xor f single quote closing parenthesis"
         },
         {
             "id": 82,
-            "text": "today equals datetime dot datetime dot utcnow opening parenthesis closing parenthesis dot date opening parenthesis closing parenthesis"
+            "text": "print opening parenthesis single quote backslash n single quote dot join opening parenthesis single quote backslash t single quote dot join opening parenthesis str opening parenthesis col closing parenthesis for col in row closing parenthesis for row in tab closing parenthesis closing parenthesis"
         },
         {
             "id": 83,
-            "text": "opening bracket opening parenthesis a times b closing parenthesis for a comma b in zip opening parenthesis lista comma listb closing parenthesis closing bracket"
+            "text": "df dot set underscore index opening parenthesis list opening parenthesis single quote BC single quote closing parenthesis closing parenthesis dot drop opening parenthesis tuples comma errors equals single quote ignore single quote closing parenthesis dot reset underscore index opening parenthesis closing parenthesis"
         },
         {
             "id": 84,
-            "text": "re dot findall opening parenthesis single quote opening parenthesis question mark colon colon or semicolon or equals closing parenthesis opening parenthesis question mark colon minus closing parenthesis question mark opening parenthesis question mark colon backslash backslash closing parenthesis or backslash backslash opening parenthesis or D"
+            "text": "double quote double quote double quote opening parenthesis opening curly colon d closing curly goals comma dollar sign opening curly colon d closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self dot goals comma self dot penalties closing parenthesis"
         },
         {
             "id": 85,
-            "text": "re dot match opening parenthesis single quote opening bracket colon semicolon closing bracket opening bracket closing parenthesis opening parenthesis closing bracket opening parenthesis question mark exclamation mark opening bracket closing parenthesis opening parenthesis closing bracket closing parenthesis single quote comma str closing parenthesis"
+            "text": "double quote double quote double quote opening parenthesis opening curly closing curly goals comma dollar sign opening curly closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self dot goals comma self dot penalties closing parenthesis"
         },
         {
             "id": 86,
-            "text": "json underscore string equals json dot dumps opening parenthesis opening bracket ob dot underscore underscore dict underscore underscore for ob in list underscore name closing bracket closing parenthesis"
+            "text": "double quote double quote double quote opening parenthesis opening curly zero dot goals closing curly goals comma dollar sign opening curly zero dot penalties closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self closing parenthesis"
         },
         {
             "id": 87,
-            "text": "listofzeros equals opening bracket zero closing bracket times n"
+            "text": "opening bracket int opening parenthesis single quote single quote dot join opening parenthesis str opening parenthesis d closing parenthesis for d in x closing parenthesis closing parenthesis for x in L closing bracket"
         },
         {
             "id": 88,
-            "text": "stringnamehere dot decode opening parenthesis single quote utf minus eight single quote comma single quote ignore single quote closing parenthesis"
+            "text": "opening bracket single quote single quote dot join opening parenthesis str opening parenthesis d closing parenthesis for d in x closing parenthesis for x in L closing bracket"
         },
         {
             "id": 89,
-            "text": "re dot findall opening parenthesis single quote opening parenthesis opening parenthesis question mark colon A or B or C closing parenthesis D closing parenthesis single quote comma single quote BDE single quote closing parenthesis"
+            "text": "L equals opening bracket int opening parenthesis single quote single quote dot join opening parenthesis opening bracket str opening parenthesis y closing parenthesis for y in x closing bracket closing parenthesis closing parenthesis for x in L closing bracket"
         },
         {
             "id": 90,
-            "text": "dic dot setdefault opening parenthesis key comma opening bracket closing bracket closing parenthesis dot append opening parenthesis value closing parenthesis"
+            "text": "myfile dot write opening parenthesis single quote backslash n single quote dot join opening parenthesis lines closing parenthesis closing parenthesis"
         },
         {
             "id": 91,
-            "text": "a opening bracket np dot argmin opening parenthesis a opening bracket colon comma opening parenthesis one closing parenthesis closing bracket closing parenthesis closing bracket"
+            "text": "opening bracket x for x in opening bracket single quote AAT single quote comma single quote XAC single quote comma single quote ANT single quote comma single quote TTA single quote closing bracket if single quote X single quote not in x and"
         },
         {
             "id": 92,
-            "text": "a dot update opening parenthesis b closing parenthesis"
+            "text": "text equals re dot sub opening parenthesis single quote backslash backslash b opening parenthesis backslash backslash w plus closing parenthesis opening parenthesis backslash backslash one backslash backslash b closing parenthesis plus single quote comma single quote backslash backslash one single quote"
         },
         {
             "id": 93,
-            "text": "opening bracket opening curly k colon v for k comma v in d dot items opening parenthesis closing parenthesis if k exclamation mark equals single quote mykey1 single quote closing curly for d in mylist closing bracket"
+            "text": "df dot astype opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis"
         },
         {
             "id": 94,
-            "text": "opening bracket dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in d dot items opening parenthesis closing parenthesis if k exclamation mark equals single quote mykey1 single quote closing parenthesis for d in mylist closing bracket"
+            "text": "re dot search opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark Distillr closing parenthesis backslash backslash backslash backslash AcroTray backslash backslash dot exe single quote comma single quote C colon backslash backslash SomeDir backslash backslash AcroTray dot exe single quote closing parenthesis"
         },
         {
             "id": 95,
-            "text": "numpy dot random dot random opening parenthesis opening parenthesis three comma three closing parenthesis closing parenthesis"
+            "text": "double quote double quote double quote QH QD JC KD JS double quote double quote double quote dot split opening parenthesis closing parenthesis"
         },
         {
             "id": 96,
-            "text": "df opening bracket single quote C single quote closing bracket equals df opening bracket single quote A single quote closing bracket plus df opening bracket single quote B single quote closing bracket"
+            "text": "print opening parenthesis re dot search opening parenthesis single quote closing angle dot times opening angle single quote comma line closing parenthesis dot group opening parenthesis zero closing parenthesis closing parenthesis"
         },
         {
             "id": 97,
-            "text": "opening bracket value for key comma value in list opening parenthesis programs dot items opening parenthesis closing parenthesis closing parenthesis if single quote new york single quote in key dot lower opening parenthesis closing parenthesis closing bracket"
+            "text": "open opening parenthesis filename comma single quote w single quote closing parenthesis dot close opening parenthesis closing parenthesis"
         },
         {
             "id": 98,
-            "text": "sys dot path dot append opening parenthesis single quote forward slash path forward slash to forward slash main underscore folder single quote closing parenthesis"
+            "text": "datetime dot datetime dot strptime opening parenthesis string underscore date comma single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
         },
         {
             "id": 99,
-            "text": "re dot findall opening parenthesis single quote backslash backslash d plus opening parenthesis question mark equals opening bracket xor opening bracket closing bracket plus dollar sign closing parenthesis single quote comma s closing parenthesis"
+            "text": "opening bracket index for index comma item in enumerate opening parenthesis thelist closing parenthesis if item opening bracket zero closing bracket equals equals single quote three hundred and thirty-two single quote closing bracket"
         },
         {
             "id": 100,
-            "text": "pickle dot load opening parenthesis open opening parenthesis single quote afile single quote comma single quote rb single quote closing parenthesis closing parenthesis"
+            "text": "re dot sub opening parenthesis single quote opening bracket xor backslash backslash sa minus zA minus Z0 minus nine closing bracket single quote comma single quote single quote comma text closing parenthesis dot lower opening parenthesis closing parenthesis dot strip opening parenthesis closing parenthesis"
         },
         {
             "id": 101,
-            "text": "driver dot find underscore element underscore by underscore xpath opening parenthesis single quote xpath single quote closing parenthesis dot click opening parenthesis closing parenthesis"
+            "text": "re dot sub opening parenthesis single quote opening parenthesis question mark exclamation mark backslash backslash s closing parenthesis opening bracket backslash backslash W underscore closing bracket single quote comma single quote single quote comma text closing parenthesis dot lower opening parenthesis closing parenthesis dot strip opening parenthesis closing parenthesis"
         },
         {
             "id": 102,
-            "text": "ex dot groupby opening parenthesis level equals single quote A single quote closing parenthesis dot agg opening parenthesis lambda x colon x dot index dot get underscore level underscore values opening parenthesis one closing parenthesis dot nunique opening parenthesis closing parenthesis closing parenthesis"
+            "text": "plt dot plot opening parenthesis x comma y comma label equals single quote H backslash u2082O single quote closing parenthesis"
         },
         {
             "id": 103,
-            "text": "pd dot concat opening parenthesis map opening parenthesis pd dot DataFrame comma iter opening parenthesis d dot values opening parenthesis closing parenthesis closing parenthesis closing parenthesis comma keys equals list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis closing parenthesis dot stack opening parenthesis closing parenthesis dot unstack opening parenthesis zero closing parenthesis"
+            "text": "plt dot plot opening parenthesis x comma y comma label equals single quote dollar sign H underscore 2O dollar sign single quote closing parenthesis"
         },
         {
             "id": 104,
-            "text": "sum opening parenthesis one for i comma j in zip opening parenthesis a comma b closing parenthesis if i exclamation mark equals j closing parenthesis"
+            "text": "opening bracket x for x in mylist if len opening parenthesis x closing parenthesis equals equals three closing bracket"
         },
         {
             "id": 105,
-            "text": "d equals opening curly opening parenthesis a dot lower opening parenthesis closing parenthesis comma b closing parenthesis colon v for opening parenthesis a comma b closing parenthesis comma v in list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing curly"
+            "text": "lst equals opening bracket Object opening parenthesis closing parenthesis for underscore in range opening parenthesis one hundred closing parenthesis closing bracket"
         },
         {
             "id": 106,
-            "text": "list underscore dot sort opening parenthesis key equals lambda x colon opening bracket x opening bracket zero closing bracket comma len opening parenthesis x opening bracket one closing bracket closing parenthesis comma x opening bracket one closing bracket closing bracket closing parenthesis"
+            "text": "lst equals opening bracket Object opening parenthesis closing parenthesis for i in range opening parenthesis one hundred closing parenthesis closing bracket"
         },
         {
             "id": 107,
-            "text": "s dot strip opening parenthesis closing parenthesis"
+            "text": "self dot driver dot find underscore element underscore by underscore css underscore selector opening parenthesis single quote dot someclass a single quote closing parenthesis dot get underscore attribute opening parenthesis single quote href single quote closing parenthesis"
         },
         {
             "id": 108,
-            "text": "s equals s dot lstrip opening parenthesis closing parenthesis"
+            "text": "df1 dot merge opening parenthesis df2 comma on equals single quote Date underscore Time single quote closing parenthesis"
         },
         {
             "id": 109,
-            "text": "s equals s dot rstrip opening parenthesis closing parenthesis"
+            "text": "single quote first string is colon percent s comma second one is colon percent s single quote percent opening parenthesis str1 comma single quote geo dot tif single quote closing parenthesis"
         },
         {
             "id": 110,
-            "text": "s equals s dot strip opening parenthesis single quote backslash t backslash n backslash r single quote closing parenthesis"
+            "text": "opening bracket x dot strip opening parenthesis closing parenthesis for x in single quote two dot MATCHES dollar sign dollar sign TEXT dollar sign dollar sign STRING single quote dot split opening parenthesis single quote dollar sign dollar sign TEXT dollar sign dollar sign single quote closing parenthesis closing bracket"
         },
         {
             "id": 111,
-            "text": "print opening parenthesis re dot sub opening parenthesis single quote opening bracket backslash backslash s plus closing bracket single quote comma single quote single quote comma s closing parenthesis closing parenthesis"
+            "text": "if opening parenthesis not os dot path dot exists opening parenthesis directory closing parenthesis closing parenthesis colon os dot makedirs opening parenthesis directory closing parenthesis"
         },
         {
             "id": 112,
-            "text": "Task dot objects dot exclude opening parenthesis prerequisites underscore underscore status underscore underscore in equals opening bracket single quote A single quote comma single quote P single quote comma single quote F single quote closing bracket closing parenthesis"
+            "text": "try colon os dot makedirs opening parenthesis path closing parenthesis except OSError colon if opening parenthesis not os dot path dot isdir opening parenthesis path closing parenthesis closing parenthesis colon raise"
         },
         {
             "id": 113,
-            "text": "root dot configure opening parenthesis background equals single quote black single quote closing parenthesis"
+            "text": "distutils dot dir underscore util dot mkpath opening parenthesis path closing parenthesis"
         },
         {
             "id": 114,
-            "text": "numpy dot array opening parenthesis opening bracket opening parenthesis key comma val closing parenthesis for key comma val in result dot items opening parenthesis closing parenthesis closing bracket comma dtype closing parenthesis"
+            "text": "try colon os dot makedirs opening parenthesis path closing parenthesis except OSError as exception colon if opening parenthesis exception dot errno exclamation mark equals errno dot EEXIST closing parenthesis colon raise"
         },
         {
             "id": 115,
-            "text": "pd dot concat opening parenthesis opening bracket df underscore one comma df underscore two dot sort underscore values opening parenthesis single quote y single quote closing parenthesis closing bracket closing parenthesis"
+            "text": "re dot sub opening parenthesis single quote backslash backslash bH3 backslash backslash b single quote comma single quote H1 single quote comma text closing parenthesis"
         },
         {
             "id": 116,
-            "text": "re dot sub opening parenthesis single quote opening parenthesis dot times closing parenthesis opening angle forward slash div closing angle single quote comma single quote backslash backslash one opening angle forward slash bad closing angle single quote comma s closing parenthesis"
+            "text": "re dot sub opening parenthesis single quote backslash backslash D single quote comma single quote single quote comma single quote aas30dsa20 single quote closing parenthesis"
         },
         {
             "id": 117,
-            "text": "print opening parenthesis max opening parenthesis d comma key equals lambda x colon opening parenthesis d opening bracket x closing bracket opening bracket single quote salary single quote closing bracket comma d opening bracket x closing bracket opening bracket single quote bonus single quote"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket x for x in single quote aas30dsa20 single quote if x dot isdigit opening parenthesis closing parenthesis closing bracket closing parenthesis"
         },
         {
             "id": 118,
-            "text": "Book dot objects dot filter opening parenthesis author underscore underscore id equals one closing parenthesis dot filter opening parenthesis author underscore underscore id equals two closing parenthesis"
+            "text": "print opening parenthesis soup dot find opening parenthesis single quote name single quote closing parenthesis dot string closing parenthesis"
         },
         {
             "id": 119,
-            "text": "re dot compile opening parenthesis single quote XYZ single quote comma re dot IGNORECASE closing parenthesis dot split opening parenthesis single quote fooxyzbar single quote closing parenthesis"
+            "text": "records equals dict opening parenthesis opening parenthesis record opening bracket single quote underscore id single quote closing bracket comma record closing parenthesis for record in cursor closing parenthesis"
         },
         {
             "id": 120,
-            "text": "opening bracket sum opening parenthesis map opening parenthesis int comma s closing parenthesis closing parenthesis for s in example dot split opening parenthesis closing parenthesis closing bracket"
+            "text": "np dot concatenate opening parenthesis opening parenthesis A comma B closing parenthesis closing parenthesis"
         },
         {
             "id": 121,
-            "text": "opening bracket i for i in y if y opening bracket i closing bracket equals equals one closing bracket"
+            "text": "np dot vstack opening parenthesis opening parenthesis A comma B closing parenthesis closing parenthesis"
         },
         {
             "id": 122,
-            "text": "c dot decode opening parenthesis single quote unicode underscore escape single quote closing parenthesis"
+            "text": "os dot stat opening parenthesis filepath closing parenthesis dot st underscore size"
         },
         {
             "id": 123,
-            "text": "pd dot melt opening parenthesis x comma id underscore vars equals opening bracket single quote farm single quote comma single quote fruit single quote closing bracket comma var underscore name equals single quote year single quote comma value underscore name equals"
+            "text": "l dot count opening parenthesis single quote a single quote closing parenthesis"
         },
         {
             "id": 124,
-            "text": "default underscore data opening bracket single quote item3 single quote closing bracket equals three"
+            "text": "Counter opening parenthesis l closing parenthesis"
         },
         {
             "id": 125,
-            "text": "default underscore data dot update opening parenthesis opening curly single quote item3 single quote colon three comma closing curly closing parenthesis"
+            "text": "opening bracket opening bracket x comma l dot count opening parenthesis x closing parenthesis closing bracket for x in set opening parenthesis l closing parenthesis closing bracket"
         },
         {
             "id": 126,
-            "text": "default underscore data dot update opening parenthesis opening curly single quote item4 single quote colon four comma single quote item5 single quote colon five comma closing curly closing parenthesis"
+            "text": "dict opening parenthesis opening parenthesis opening parenthesis x comma l dot count opening parenthesis x closing parenthesis closing parenthesis for x in set opening parenthesis l closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 127,
-            "text": "l opening bracket colon three closing bracket plus l opening bracket minus three colon closing bracket"
+            "text": "l dot count opening parenthesis single quote b single quote closing parenthesis"
         },
         {
             "id": 128,
-            "text": "df equals df dot reset underscore index opening parenthesis drop equals True closing parenthesis"
+            "text": "shutil dot copy opening parenthesis srcfile comma dstdir closing parenthesis"
         },
         {
             "id": 129,
-            "text": "opening bracket a opening bracket x closing bracket dot append opening parenthesis b opening bracket x closing bracket closing parenthesis for x in range opening parenthesis three closing parenthesis closing bracket"
+            "text": "max opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
         },
         {
             "id": 130,
-            "text": "os dot path dot realpath opening parenthesis path closing parenthesis"
+            "text": "opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
         },
         {
             "id": 131,
-            "text": "set opening parenthesis L opening bracket zero closing bracket dot f dot items opening parenthesis closing parenthesis closing parenthesis dot issubset opening parenthesis set opening parenthesis a3 dot f dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "max opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
         },
         {
             "id": 132,
-            "text": "zip opening parenthesis times np dot where opening parenthesis a equals equals one closing parenthesis closing parenthesis"
+            "text": "file dot seek opening parenthesis zero closing parenthesis"
         },
         {
             "id": 133,
-            "text": "np dot where opening parenthesis a equals equals one closing parenthesis"
+            "text": "df opening bracket single quote c single quote closing bracket equals np dot where opening parenthesis df opening bracket single quote a single quote closing bracket dot isnull comma df opening bracket single quote b single quote closing bracket comma df opening bracket single quote a single quote closing bracket"
         },
         {
             "id": 134,
-            "text": "df dot columns equals df dot columns dot get underscore level underscore values opening parenthesis zero closing parenthesis"
+            "text": "del d opening bracket single quote ele single quote closing bracket"
         },
         {
             "id": 135,
-            "text": "x equals scipy dot matrix opening parenthesis opening bracket one comma two comma three closing bracket closing parenthesis dot transpose opening parenthesis closing parenthesis"
+            "text": "MyModel dot objects dot update opening parenthesis timestamp equals F opening parenthesis single quote timestamp single quote closing parenthesis plus timedelta opening parenthesis days equals thirty-six thousand, five hundred and twenty-four dot twenty-five closing parenthesis closing parenthesis"
         },
         {
             "id": 136,
-            "text": "text equals re dot sub opening parenthesis single quote opening parenthesis backslash backslash bget backslash backslash b closing parenthesis single quote comma single quote backslash backslash one at single quote comma text closing parenthesis"
+            "text": "opening bracket single quote it single quote closing bracket plus opening bracket single quote was single quote closing bracket plus opening bracket single quote annoying single quote closing bracket"
         },
         {
             "id": 137,
-            "text": "np dot array opening parenthesis opening bracket np dot arange opening parenthesis three closing parenthesis comma np dot arange opening parenthesis two comma minus one comma minus one closing parenthesis comma np dot ones opening parenthesis opening parenthesis three comma closing parenthesis closing parenthesis closing bracket closing parenthesis dot min opening parenthesis axis equals"
+            "text": "str opening parenthesis int opening parenthesis x closing parenthesis plus one closing parenthesis dot zfill opening parenthesis len opening parenthesis x closing parenthesis closing parenthesis"
         },
         {
             "id": 138,
-            "text": "df opening bracket single quote new underscore col single quote closing bracket equals list opening parenthesis range opening parenthesis one comma len opening parenthesis df closing parenthesis plus one closing parenthesis closing parenthesis"
+            "text": "all opening parenthesis df dot index opening bracket colon minus one closing bracket opening angle equals df dot index opening bracket one colon closing bracket closing parenthesis"
         },
         {
             "id": 139,
-            "text": "os dot environ opening bracket single quote DEBUSSY single quote closing bracket equals single quote one single quote"
+            "text": "list opening parenthesis t closing parenthesis"
         },
         {
             "id": 140,
-            "text": "print opening parenthesis os dot environ opening bracket single quote DEBUSSY single quote closing bracket closing parenthesis"
+            "text": "tuple opening parenthesis l closing parenthesis"
         },
         {
             "id": 141,
-            "text": "os dot environ opening bracket single quote DEBUSSY single quote closing bracket equals single quote one single quote"
+            "text": "level1 equals map opening parenthesis list comma level1 closing parenthesis"
         },
         {
             "id": 142,
-            "text": "b dot update opening parenthesis d closing parenthesis"
+            "text": "pprint dot pprint opening parenthesis dataobject comma logFile closing parenthesis"
         },
         {
             "id": 143,
-            "text": "df opening bracket single quote b single quote closing bracket"
+            "text": "df dot loc opening bracket df opening bracket single quote BoolCol single quote closing bracket closing bracket"
         },
         {
             "id": 144,
-            "text": "ebar equals plt dot errorbar opening parenthesis x comma y comma yerr equals err comma ecolor equals single quote y single quote closing parenthesis"
+            "text": "df dot iloc opening bracket np dot flatnonzero opening parenthesis df opening bracket single quote BoolCol single quote closing bracket closing parenthesis closing bracket"
         },
         {
             "id": 145,
-            "text": "results plus equals opening bracket each for each in os dot listdir opening parenthesis folder closing parenthesis if each dot endswith opening parenthesis single quote dot c single quote closing parenthesis closing bracket"
+            "text": "df opening bracket df opening bracket single quote BoolCol single quote closing bracket equals equals True closing bracket dot index dot tolist opening parenthesis closing parenthesis"
         },
         {
             "id": 146,
-            "text": "print opening parenthesis single quote backslash xc2 backslash xa3 single quote dot decode opening parenthesis single quote utf8 single quote closing parenthesis plus single quote one single quote closing parenthesis"
+            "text": "df opening bracket df opening bracket single quote BoolCol single quote closing bracket closing bracket dot index dot tolist opening parenthesis closing parenthesis"
         },
         {
             "id": 147,
-            "text": "re dot sub opening parenthesis single quote opening parenthesis question mark opening angle equals opening bracket a minus z closing bracket closing parenthesis opening parenthesis opening bracket A minus Z closing bracket closing parenthesis single quote comma single quote minus backslash backslash one single quote comma s closing parenthesis dot lower opening parenthesis closing parenthesis"
+            "text": "os dot chdir opening parenthesis owd closing parenthesis"
         },
         {
             "id": 148,
-            "text": "os dot system opening parenthesis single quote ulimit minus s unlimited semicolon some underscore executable single quote closing parenthesis"
+            "text": "c dot execute opening parenthesis double quote INSERT INTO test VALUES opening parenthesis question mark comma single quote bar single quote closing parenthesis double quote comma opening parenthesis testfield comma closing parenthesis closing parenthesis"
         },
         {
             "id": 149,
-            "text": "double quote double quote double quote opening curly zero colon dot 3g closing curly double quote double quote double quote dot format opening parenthesis num closing parenthesis"
+            "text": "double quote double quote double quote backslash backslash x89 backslash backslash n double quote double quote double quote dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
         },
         {
             "id": 150,
-            "text": "numpy dot append opening parenthesis a comma a opening bracket zero closing bracket closing parenthesis"
+            "text": "raw underscore string dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
         },
         {
             "id": 151,
-            "text": "df dot ix opening bracket colon comma opening parenthesis df dot loc opening bracket zero closing bracket equals equals thirty-eight dot fifteen closing parenthesis closing bracket dot columns"
+            "text": "raw underscore byte underscore string dot decode opening parenthesis single quote unicode underscore escape single quote closing parenthesis"
         },
         {
             "id": 152,
-            "text": "df2 opening bracket single quote revenue single quote closing bracket equals df2 dot CET dot map opening parenthesis df1 dot set underscore index opening parenthesis single quote date single quote closing parenthesis opening bracket single quote revenue single quote closing bracket closing parenthesis"
+            "text": "opening bracket m dot group opening parenthesis zero closing parenthesis for m in re dot finditer opening parenthesis single quote opening parenthesis backslash backslash d closing parenthesis backslash backslash one times single quote comma s closing parenthesis closing bracket"
         },
         {
             "id": 153,
-            "text": "json underscore data equals json dot loads opening parenthesis json underscore string closing parenthesis"
+            "text": "plt dot scatter opening parenthesis np dot random dot randn opening parenthesis one hundred closing parenthesis comma np dot random dot randn opening parenthesis one hundred closing parenthesis comma facecolors equals single quote none single quote closing parenthesis"
         },
         {
             "id": 154,
-            "text": "math dot cos opening parenthesis math dot radians opening parenthesis one closing parenthesis closing parenthesis"
+            "text": "plt dot plot opening parenthesis np dot random dot randn opening parenthesis one hundred closing parenthesis comma np dot random dot randn opening parenthesis one hundred closing parenthesis comma single quote o single quote comma mfc equals single quote none single quote closing parenthesis"
         },
         {
             "id": 155,
-            "text": "sum opening parenthesis isinstance opening parenthesis x comma int closing parenthesis for x in a closing parenthesis"
+            "text": "soup dot find opening parenthesis single quote div single quote comma id equals single quote main minus content single quote closing parenthesis dot decompose opening parenthesis closing parenthesis"
         },
         {
             "id": 156,
-            "text": "single quote used backslash u200b single quote dot replace opening parenthesis single quote backslash u200b single quote comma single quote times single quote closing parenthesis"
+            "text": "df opening bracket df opening bracket single quote ids single quote closing bracket dot str dot contains opening parenthesis single quote ball single quote closing parenthesis closing bracket"
         },
         {
             "id": 157,
-            "text": "threading dot Thread opening parenthesis target equals SudsMove closing parenthesis dot start opening parenthesis closing parenthesis"
+            "text": "df dot reset underscore index opening parenthesis level equals zero comma inplace equals True closing parenthesis"
         },
         {
             "id": 158,
-            "text": "sum opening parenthesis i times i for i in l closing parenthesis"
+            "text": "df opening bracket single quote index1 single quote closing bracket equals df dot index"
         },
         {
             "id": 159,
-            "text": "sum opening parenthesis map opening parenthesis lambda x colon x times x comma l closing parenthesis closing parenthesis"
+            "text": "df dot reset underscore index opening parenthesis level equals opening bracket single quote tick single quote comma single quote obs single quote closing bracket closing parenthesis"
         },
         {
             "id": 160,
-            "text": "d equals dict opening parenthesis opening parenthesis opening parenthesis key comma value closing parenthesis for opening parenthesis key comma value closing parenthesis in iterable closing parenthesis closing parenthesis"
+            "text": "opening bracket x opening bracket colon colon minus one closing bracket for x in b closing bracket"
         },
         {
             "id": 161,
-            "text": "d equals opening curly key colon value for opening parenthesis key comma value closing parenthesis in iterable closing curly"
+            "text": "np dot array opening parenthesis opening bracket zip opening parenthesis x comma y closing parenthesis for x comma y in zip opening parenthesis a comma b closing parenthesis closing bracket closing parenthesis"
         },
         {
             "id": 162,
-            "text": "d equals opening curly k colon v for opening parenthesis k comma v closing parenthesis in iterable closing curly"
+            "text": "np dot array opening parenthesis zip opening parenthesis a dot ravel opening parenthesis closing parenthesis comma b dot ravel opening parenthesis closing parenthesis closing parenthesis comma dtype equals single quote i4 comma i4 single quote closing parenthesis dot reshape opening parenthesis a dot shape closing parenthesis"
         },
         {
             "id": 163,
-            "text": "df dot round opening parenthesis opening curly single quote Alabama underscore exp single quote colon two comma single quote Credit underscore exp single quote colon three closing curly closing parenthesis"
+            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis opening bracket str opening parenthesis i closing parenthesis for i in list underscore of underscore ints closing bracket closing parenthesis"
         },
         {
             "id": 164,
-            "text": "p dot setopt opening parenthesis pycurl dot WRITEFUNCTION comma lambda x colon None closing parenthesis"
+            "text": "requests dot post opening parenthesis url comma data equals DATA comma headers equals HEADERS underscore DICT comma auth equals opening parenthesis username comma password closing parenthesis closing parenthesis"
         },
         {
             "id": 165,
-            "text": "print opening parenthesis random dot choice opening parenthesis words closing parenthesis closing parenthesis"
+            "text": "single quote abcd closing curly def closing curly single quote dot rfind opening parenthesis single quote closing curly single quote closing parenthesis"
         },
         {
             "id": 166,
-            "text": "max opening parenthesis d comma key equals lambda x colon d opening bracket x closing bracket opening bracket single quote count single quote closing bracket closing parenthesis"
+            "text": "print opening parenthesis opening bracket item for item in opening bracket one comma two comma three closing bracket closing bracket closing parenthesis"
         },
         {
             "id": 167,
-            "text": "opening bracket opening parenthesis int opening parenthesis x closing parenthesis if x else zero closing parenthesis for x in data dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket"
+            "text": "opening bracket opening parenthesis x opening bracket single quote x single quote closing bracket comma x opening bracket single quote y single quote closing bracket closing parenthesis for x in d closing bracket"
         },
         {
             "id": 168,
-            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis x or single quote zero single quote for x in s dot split opening parenthesis single quote comma single quote closing parenthesis closing parenthesis"
+            "text": "print opening parenthesis os dot path dot splitext opening parenthesis os dot path dot basename opening parenthesis single quote hemanth dot txt single quote closing parenthesis closing parenthesis opening bracket zero closing bracket closing parenthesis"
         },
         {
             "id": 169,
-            "text": "re dot compile opening parenthesis single quote dollar sign xor single quote closing parenthesis"
+            "text": "dict opening parenthesis x opening bracket i colon i plus two closing bracket for i in range opening parenthesis zero comma len opening parenthesis x closing parenthesis comma two closing parenthesis closing parenthesis"
         },
         {
             "id": 170,
-            "text": "re dot compile opening parenthesis single quote dot backslash backslash A or dot backslash backslash A times or dot backslash backslash A plus single quote closing parenthesis"
+            "text": "values equals sum opening parenthesis opening bracket opening bracket single quote A single quote comma single quote B single quote comma single quote C single quote closing bracket comma opening bracket single quote D single quote comma single quote E single quote comma single quote F"
         },
         {
             "id": 171,
-            "text": "re dot compile opening parenthesis single quote a xor single quote closing parenthesis"
+            "text": "df equals df opening bracket opening parenthesis df opening bracket single quote closing underscore price single quote closing bracket closing angle equals ninety-nine closing parenthesis and opening parenthesis df opening bracket single quote closing underscore price single quote closing bracket opening angle equals one hundred and one"
         },
         {
             "id": 172,
-            "text": "df dot columns opening bracket df dot max opening parenthesis closing parenthesis closing angle zero closing bracket"
+            "text": "df dot replace opening parenthesis opening curly single quote backslash n single quote colon single quote opening angle br closing angle single quote closing curly comma regex equals True closing parenthesis"
         },
         {
             "id": 173,
-            "text": "yourdatetime dot date opening parenthesis closing parenthesis equals equals datetime dot today opening parenthesis closing parenthesis dot date opening parenthesis closing parenthesis"
+            "text": "df dot replace opening parenthesis opening curly single quote backslash n single quote colon single quote opening angle br closing angle single quote closing curly comma regex equals True closing parenthesis"
         },
         {
             "id": 174,
-            "text": "print opening parenthesis single quote backslash x1b opening bracket 1m single quote plus single quote Hello single quote closing parenthesis"
+            "text": "opening bracket opening parenthesis x plus y closing parenthesis for x comma y in zip opening parenthesis word comma word opening bracket one colon closing bracket closing parenthesis closing bracket"
         },
         {
             "id": 175,
-            "text": "re dot sub opening parenthesis single quote dot opening curly twenty closing curly opening parenthesis dot mkv closing parenthesis single quote comma single quote backslash backslash one single quote comma single quote unique12345678901234567890 dot mkv single quote closing parenthesis"
+            "text": "list opening parenthesis map opening parenthesis lambda x comma y colon x plus y comma word opening bracket colon minus one closing bracket comma word opening bracket one colon closing bracket closing parenthesis closing parenthesis"
         },
         {
             "id": 176,
-            "text": "opening bracket single quote a single quote comma single quote c single quote comma single quote b single quote comma single quote obj single quote closing bracket"
+            "text": "print opening parenthesis re dot findall opening parenthesis single quote opening parenthesis https question mark colon forward slash forward slash opening bracket xor backslash backslash s closing bracket plus closing parenthesis single quote comma myString closing parenthesis closing parenthesis"
         },
         {
             "id": 177,
-            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis mystring dot split opening parenthesis closing parenthesis closing parenthesis"
+            "text": "print opening parenthesis re dot search opening parenthesis single quote opening parenthesis question mark P opening angle url closing angle https question mark colon forward slash forward slash opening bracket xor backslash backslash s closing bracket plus closing parenthesis single quote comma myString closing parenthesis dot group opening parenthesis"
         },
         {
             "id": 178,
-            "text": "print opening parenthesis single quote opening curly colon dot 100f closing curly single quote dot format opening parenthesis two dot 345e minus sixty-seven closing parenthesis closing parenthesis"
+            "text": "re dot sub opening parenthesis single quote opening bracket xor A minus Za minus z0 minus nine closing bracket plus single quote comma single quote single quote comma mystring closing parenthesis"
         },
         {
             "id": 179,
-            "text": "opening parenthesis single quote key1 single quote in dict closing parenthesis"
+            "text": "pd dot date underscore range opening parenthesis single quote two thousand and sixteen minus one minus one single quote comma freq equals single quote WOM minus 2FRI single quote comma periods equals thirteen closing parenthesis"
         },
         {
             "id": 180,
-            "text": "opening parenthesis single quote a single quote in d closing parenthesis"
+            "text": "matrix equals opening bracket opening bracket a comma b closing bracket comma opening bracket c comma d closing bracket comma opening bracket e comma f closing bracket closing bracket"
         },
         {
             "id": 181,
-            "text": "opening parenthesis single quote c single quote in d closing parenthesis"
+            "text": "mystring dot replace opening parenthesis single quote single quote comma single quote underscore single quote closing parenthesis"
         },
         {
             "id": 182,
-            "text": "if opening parenthesis single quote key1 single quote in dict closing parenthesis colon pass"
+            "text": "os dot path dot abspath opening parenthesis single quote mydir forward slash myfile dot txt single quote closing parenthesis"
         },
         {
             "id": 183,
-            "text": "if opening parenthesis key in d closing parenthesis colon pass"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis my underscore string dot split opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 184,
-            "text": "Blog dot objects dot filter opening parenthesis pk underscore underscore in equals opening bracket one comma four comma seven closing bracket closing parenthesis"
+            "text": "os dot path dot splitext opening parenthesis filename closing parenthesis opening bracket zero closing bracket"
         },
         {
             "id": 185,
-            "text": "f equals open opening parenthesis single quote test forward slash test dot pdf single quote comma single quote rb single quote closing parenthesis"
+            "text": "opening bracket sum opening parenthesis l opening bracket colon i closing bracket closing parenthesis for i comma underscore in enumerate opening parenthesis l closing parenthesis closing bracket"
         },
         {
             "id": 186,
-            "text": "format opening parenthesis twelve million, three hundred and forty-five thousand, six hundred and seventy-eight dot forty-six comma single quote comma single quote closing parenthesis dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis dot replace opening parenthesis single quote dot single quote comma single quote comma single quote closing parenthesis"
+            "text": "double quote double quote double quote Docs forward slash src forward slash Scripts forward slash temp double quote double quote double quote dot replace opening parenthesis single quote forward slash single quote comma single quote forward slash backslash x00 forward slash single quote closing parenthesis dot split opening parenthesis single quote backslash"
         },
         {
             "id": 187,
-            "text": "pd dot merge opening parenthesis frame underscore one comma frame underscore two comma left underscore on equals single quote county underscore ID single quote comma right underscore on equals single quote countyid single quote closing parenthesis"
+            "text": "np dot random dot shuffle opening parenthesis np dot transpose opening parenthesis r closing parenthesis closing parenthesis"
         },
         {
             "id": 188,
-            "text": "np dot isnan opening parenthesis a closing parenthesis dot sum opening parenthesis closing parenthesis forward slash np dot prod opening parenthesis a dot shape closing parenthesis"
+            "text": "df opening bracket single quote D single quote closing bracket equals df opening bracket single quote B single quote closing bracket"
         },
         {
             "id": 189,
-            "text": "sorted opening parenthesis iter opening parenthesis cityPopulation dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket opening bracket two closing bracket comma reverse equals True closing parenthesis"
+            "text": "list opening parenthesis data opening bracket single quote A single quote closing bracket opening bracket single quote B single quote closing bracket dot values opening parenthesis closing parenthesis closing parenthesis opening bracket zero closing bracket opening bracket single quote maindata single quote closing bracket opening bracket zero closing bracket opening bracket single quote"
         },
         {
             "id": 190,
-            "text": "sorted opening parenthesis list opening parenthesis u dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda v colon v opening bracket one closing bracket closing parenthesis"
+            "text": "all opening parenthesis predicate opening parenthesis x closing parenthesis for x in string closing parenthesis"
         },
         {
             "id": 191,
-            "text": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket comma reverse equals True closing parenthesis"
+            "text": "os dot statvfs opening parenthesis single quote forward slash single quote closing parenthesis dot f underscore files minus os dot statvfs opening parenthesis single quote forward slash single quote closing parenthesis dot f underscore ffree"
         },
         {
             "id": 192,
-            "text": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket closing parenthesis"
+            "text": "cursor dot fetchone opening parenthesis closing parenthesis opening bracket zero closing bracket"
         },
         {
             "id": 193,
-            "text": "f equals open opening parenthesis os dot path dot join opening parenthesis underscore underscore location underscore underscore comma single quote bundled minus resource dot jpg single quote closing parenthesis closing parenthesis"
+            "text": "user underscore list equals opening bracket int opening parenthesis number closing parenthesis for number in user underscore input dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket"
         },
         {
             "id": 194,
-            "text": "f equals open opening parenthesis single quote words dot txt single quote comma single quote rU single quote closing parenthesis"
+            "text": "opening bracket int opening parenthesis s closing parenthesis for s in user dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket"
         },
         {
             "id": 195,
-            "text": "opening curly k colon opening parenthesis float opening parenthesis d2 opening bracket k closing bracket closing parenthesis forward slash d1 opening bracket k closing bracket closing parenthesis for k in d2 closing curly"
+            "text": "sorted opening parenthesis list comma key equals lambda x colon opening parenthesis x opening bracket zero closing bracket comma minus x opening bracket one closing bracket closing parenthesis closing parenthesis"
         },
         {
             "id": 196,
-            "text": "opening curly k colon opening parenthesis d2 opening bracket k closing bracket forward slash d1 opening bracket k closing bracket closing parenthesis for k in list opening parenthesis d1 dot keys opening parenthesis closing parenthesis closing parenthesis and d2 closing curly"
+            "text": "ut dot sort opening parenthesis key equals cmpfun comma reverse equals True closing parenthesis"
         },
         {
             "id": 197,
-            "text": "dict opening parenthesis opening parenthesis k comma float opening parenthesis d2 opening bracket k closing bracket closing parenthesis forward slash d1 opening bracket k closing bracket closing parenthesis for k in d2 closing parenthesis"
+            "text": "ut dot sort opening parenthesis key equals lambda x colon x dot count comma reverse equals True closing parenthesis"
         },
         {
             "id": 198,
-            "text": "df dot to underscore csv opening parenthesis filename comma date underscore format equals single quote percent Y percent m percent d single quote closing parenthesis"
+            "text": "ut dot sort opening parenthesis key equals lambda x colon x dot count comma reverse equals True closing parenthesis"
         },
         {
             "id": 199,
-            "text": "my underscore dict dot pop opening parenthesis single quote key single quote comma None closing parenthesis"
+            "text": "driver dot find underscore element underscore by underscore partial underscore link underscore text opening parenthesis single quote Send single quote closing parenthesis dot click opening parenthesis closing parenthesis"
         },
         {
             "id": 200,
-            "text": "b equals np dot where opening parenthesis np dot isnan opening parenthesis a closing parenthesis comma zero comma a closing parenthesis"
+            "text": "driver dot findElement opening parenthesis By dot linkText opening parenthesis single quote Send InMail single quote closing parenthesis closing parenthesis dot click opening parenthesis closing parenthesis"
         },
         {
             "id": 201,
-            "text": "subprocess dot call opening parenthesis single quote start command minus flags arguments single quote comma shell equals True closing parenthesis"
+            "text": "driver dot find underscore element underscore by underscore link underscore text opening parenthesis single quote Send InMail single quote closing parenthesis dot click opening parenthesis closing parenthesis"
         },
         {
             "id": 202,
-            "text": "subprocess dot call opening parenthesis single quote command minus flags arguments and single quote comma shell equals True closing parenthesis"
+            "text": "single quote ME single quote plus str opening parenthesis i closing parenthesis"
         },
         {
             "id": 203,
-            "text": "f equals urllib dot request dot urlopen opening parenthesis url comma urllib dot parse dot unquote opening parenthesis urllib dot parse dot urlencode opening parenthesis params closing parenthesis closing parenthesis closing parenthesis"
+            "text": "df dot sort underscore values opening parenthesis opening bracket single quote System underscore num single quote comma single quote Dis single quote closing bracket closing parenthesis"
         },
         {
             "id": 204,
-            "text": "double quote double quote double quote xyz double quote double quote double quote dot rstrip opening parenthesis closing parenthesis"
+            "text": "open opening parenthesis single quote outfile single quote comma single quote w single quote closing parenthesis dot write opening parenthesis single quote test firstline backslash n single quote plus open opening parenthesis single quote infile single quote closing parenthesis dot read opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 205,
-            "text": "urllib dot parse dot quote opening parenthesis s dot encode opening parenthesis single quote utf minus eight single quote closing parenthesis closing parenthesis"
+            "text": "l dot sort opening parenthesis key equals lambda t colon len opening parenthesis t opening bracket one closing bracket closing parenthesis comma reverse equals True closing parenthesis"
         },
         {
             "id": 206,
-            "text": "urllib dot parse dot quote underscore plus opening parenthesis single quote a b single quote closing parenthesis"
+            "text": "re dot findall opening parenthesis single quote backslash backslash b opening parenthesis backslash backslash w plus closing parenthesis d backslash backslash b single quote comma s closing parenthesis"
         },
         {
             "id": 207,
-            "text": "np dot array opening parenthesis map opening parenthesis int comma single quote one hundred thousand, one hundred and ten single quote closing parenthesis closing parenthesis"
+            "text": "bool opening parenthesis re dot search opening parenthesis single quote ba opening bracket rzd closing bracket single quote comma single quote foobarrrr single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 208,
-            "text": "print opening parenthesis np dot array opening parenthesis list opening parenthesis mystr closing parenthesis comma dtype equals int closing parenthesis closing parenthesis"
+            "text": "list opening parenthesis set opening parenthesis t closing parenthesis closing parenthesis"
         },
         {
             "id": 209,
-            "text": "img equals cv2 dot imread opening parenthesis single quote messi5 dot jpg single quote comma zero closing parenthesis"
+            "text": "list opening parenthesis set opening parenthesis source underscore list closing parenthesis closing parenthesis"
         },
         {
             "id": 210,
-            "text": "lst dot sort opening parenthesis key equals lambda x colon x opening bracket two closing bracket comma reverse equals True closing parenthesis"
+            "text": "list opening parenthesis OrderedDict dot fromkeys opening parenthesis single quote abracadabra single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 211,
-            "text": "indices equals opening bracket i for i comma x in enumerate opening parenthesis my underscore list closing parenthesis if x equals equals single quote whatever single quote closing bracket"
+            "text": "numpy dot array opening parenthesis a closing parenthesis dot reshape opening parenthesis minus one closing parenthesis dot tolist opening parenthesis closing parenthesis"
         },
         {
             "id": 212,
-            "text": "subprocess dot call opening parenthesis single quote grep minus r PASSED times dot log or sort minus u or wc minus l single quote comma shell equals True closing parenthesis"
+            "text": "numpy dot array opening parenthesis a closing parenthesis opening bracket zero closing bracket dot tolist opening parenthesis closing parenthesis"
         },
         {
             "id": 213,
-            "text": "len opening parenthesis my underscore text closing parenthesis minus len opening parenthesis my underscore text dot rstrip opening parenthesis single quote question mark single quote closing parenthesis closing parenthesis"
+            "text": "print opening parenthesis soup dot find opening parenthesis text equals single quote Address colon single quote closing parenthesis dot findNext opening parenthesis single quote td single quote closing parenthesis dot contents opening bracket zero closing bracket closing parenthesis"
         },
         {
             "id": 214,
-            "text": "df opening bracket df dot columns opening bracket one colon closing bracket closing bracket dot replace opening parenthesis single quote opening bracket backslash backslash dollar sign comma closing bracket single quote comma single quote single quote comma regex equals True closing parenthesis dot astype opening parenthesis float closing parenthesis"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket opening parenthesis single quote percent d at percent d single quote percent t closing parenthesis for t in l closing bracket closing parenthesis"
         },
         {
             "id": 215,
-            "text": "df1 dot merge opening parenthesis df2 comma how equals single quote left single quote comma on equals single quote word single quote closing parenthesis"
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket opening parenthesis single quote percent d at percent d single quote percent opening parenthesis t opening bracket zero closing bracket comma t opening bracket one closing bracket closing parenthesis closing parenthesis"
         },
         {
             "id": 216,
-            "text": "print opening parenthesis single quote single quote dot join opening parenthesis single quote single quote dot join opening parenthesis i closing parenthesis for i in zip opening parenthesis a2 comma a1 closing parenthesis closing parenthesis plus a opening bracket minus one closing bracket if len opening parenthesis a closing parenthesis"
+            "text": "driver dot execute underscore script opening parenthesis single quote return document dot documentElement dot outerHTML semicolon single quote closing parenthesis"
         },
         {
             "id": 217,
-            "text": "root dot attributes opening parenthesis single quote minus topmost single quote comma True closing parenthesis"
+            "text": "opening bracket i for i in teststr if re dot search opening parenthesis single quote backslash backslash d plus opening bracket xX closing bracket single quote comma i closing parenthesis closing bracket"
         },
         {
             "id": 218,
-            "text": "root dot lift opening parenthesis closing parenthesis"
+            "text": "df opening bracket single quote A single quote closing bracket opening bracket opening parenthesis df opening bracket single quote B single quote closing bracket closing angle fifty closing parenthesis and opening parenthesis df opening bracket single quote C single quote closing bracket equals equals nine hundred closing parenthesis closing bracket"
         },
         {
             "id": 219,
-            "text": "hex opening parenthesis int opening parenthesis single quote single quote dot join opening parenthesis opening bracket str opening parenthesis int opening parenthesis b closing parenthesis closing parenthesis for b in walls closing bracket closing parenthesis comma two closing parenthesis closing parenthesis"
+            "text": "sorted opening parenthesis o dot items opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 220,
-            "text": "hex opening parenthesis sum opening parenthesis b opening angle opening angle i for i comma b in enumerate opening parenthesis reversed opening parenthesis walls closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "sorted opening parenthesis d closing parenthesis"
         },
         {
             "id": 221,
-            "text": "print opening parenthesis opening parenthesis single quote Total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis"
+            "text": "sorted opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 222,
-            "text": "print opening parenthesis single quote Total score for opening curly closing curly is opening curly closing curly single quote dot format opening parenthesis name comma score closing parenthesis closing parenthesis"
+            "text": "int opening parenthesis single quote one single quote closing parenthesis"
         },
         {
             "id": 223,
-            "text": "print opening parenthesis single quote Total score for percent s is percent s single quote percent opening parenthesis name comma score closing parenthesis closing parenthesis"
+            "text": "int opening parenthesis closing parenthesis"
         },
         {
             "id": 224,
-            "text": "print opening parenthesis opening parenthesis single quote Total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis"
+            "text": "T2 equals opening bracket map opening parenthesis int comma x closing parenthesis for x in T1 closing bracket"
         },
         {
             "id": 225,
-            "text": "url opening parenthesis single quote xor dollar sign single quote comma TemplateView dot as underscore view opening parenthesis template underscore name equals single quote your underscore template dot html single quote closing parenthesis closing parenthesis"
+            "text": "subprocess dot call opening parenthesis opening bracket single quote dot forward slash test dot sh single quote closing bracket closing parenthesis"
         },
         {
             "id": 226,
-            "text": "df opening bracket df opening bracket single quote A single quote closing bracket dot isin opening parenthesis opening bracket three comma six closing bracket closing parenthesis closing bracket"
+            "text": "subprocess dot call opening parenthesis opening bracket single quote notepad single quote closing bracket closing parenthesis"
         },
         {
             "id": 227,
-            "text": "instance dot underscore underscore class underscore underscore dot underscore underscore name underscore underscore"
+            "text": "opening bracket val for pair in zip opening parenthesis l1 comma l2 closing parenthesis for val in pair closing bracket"
         },
         {
             "id": 228,
-            "text": "system opening parenthesis single quote forward slash path forward slash to forward slash my forward slash venv forward slash bin forward slash python myscript dot py single quote closing parenthesis"
+            "text": "encoded equals base64 dot b64encode opening parenthesis single quote data to be encoded single quote closing parenthesis"
         },
         {
             "id": 229,
-            "text": "Employees dot objects dot values underscore list opening parenthesis single quote eng underscore name single quote comma flat equals True closing parenthesis"
+            "text": "encoded equals single quote data to be encoded single quote dot encode opening parenthesis single quote ascii single quote closing parenthesis"
         },
         {
             "id": 230,
-            "text": "re dot findall opening parenthesis single quote backslash backslash d or backslash backslash d comma backslash backslash d backslash backslash closing parenthesis single quote comma single quote six comma seven closing parenthesis single quote closing parenthesis"
+            "text": "lol equals list opening parenthesis csv dot reader opening parenthesis open opening parenthesis single quote text dot txt single quote comma single quote rb single quote closing parenthesis comma delimiter equals single quote backslash t single quote closing parenthesis closing parenthesis"
         },
         {
             "id": 231,
-            "text": "input opening parenthesis single quote Press Enter to continue dot dot dot single quote closing parenthesis"
+            "text": "getattr opening parenthesis my underscore object comma my underscore str closing parenthesis"
         },
         {
             "id": 232,
-            "text": "double quote double quote double quote ABC double quote double quote double quote dot encode opening parenthesis single quote hex single quote closing parenthesis"
+            "text": "print opening parenthesis dict opening parenthesis zip opening parenthesis LD opening bracket zero closing bracket comma zip opening parenthesis times opening bracket list opening parenthesis d dot values opening parenthesis closing parenthesis closing parenthesis for d in LD closing bracket closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 233,
-            "text": "db dot Doc dot update opening parenthesis opening curly single quote underscore id single quote colon b opening bracket single quote underscore id single quote closing bracket closing curly comma opening curly single quote dollar sign set single quote colon opening curly single quote geolocCountry single quote colon myGeolocCountry closing curly"
+            "text": "sum opening parenthesis opening bracket pair opening bracket zero closing bracket for pair in list underscore of underscore pairs closing bracket closing parenthesis"
         },
         {
             "id": 234,
-            "text": "re dot sub opening parenthesis single quote l plus single quote comma single quote l single quote comma single quote lollll single quote closing parenthesis"
+            "text": "d equals ast dot literal underscore eval opening parenthesis double quote opening curly single quote code1 single quote colon one comma single quote code2 single quote colon one closing curly double quote closing parenthesis"
         },
         {
             "id": 235,
-            "text": "rows equals soup dot findAll opening parenthesis single quote tr single quote closing parenthesis opening bracket four colon colon five closing bracket"
+            "text": "opening bracket word for word in mystring dot split opening parenthesis closing parenthesis if word dot startswith opening parenthesis single quote dollar sign single quote closing parenthesis closing bracket"
         },
         {
             "id": 236,
-            "text": "plt dot gca opening parenthesis closing parenthesis dot invert underscore xaxis opening parenthesis closing parenthesis"
+            "text": "text equals re dot sub opening parenthesis single quote xor https question mark colon backslash backslash forward slash backslash backslash forward slash dot times opening bracket backslash backslash r backslash backslash n closing bracket times single quote comma single quote single quote"
         },
         {
             "id": 237,
-            "text": "plt dot gca opening parenthesis closing parenthesis dot invert underscore yaxis opening parenthesis closing parenthesis"
+            "text": "np dot where opening parenthesis np dot in1d opening parenthesis A comma opening bracket one comma three comma four closing bracket closing parenthesis dot reshape opening parenthesis A dot shape closing parenthesis comma A comma zero closing parenthesis"
         },
         {
             "id": 238,
-            "text": "pd dot concat opening parenthesis opening bracket GOOG comma AAPL closing bracket comma keys equals opening bracket single quote GOOG single quote comma single quote AAPL single quote closing bracket comma axis equals one closing parenthesis"
+            "text": "np dot mean opening parenthesis a comma axis equals one closing parenthesis"
         },
         {
             "id": 239,
-            "text": "return HttpResponse opening parenthesis json dot dumps opening parenthesis response underscore data closing parenthesis comma content underscore type equals single quote application forward slash json single quote closing parenthesis"
+            "text": "subprocess dot call opening parenthesis opening bracket single quote forward slash usr forward slash bin forward slash Rscript single quote comma single quote minus minus vanilla single quote comma single quote forward slash pathto forward slash MyrScript dot r single quote closing bracket closing parenthesis"
         },
         {
             "id": 240,
-            "text": "myString dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
+            "text": "subprocess dot call opening parenthesis single quote forward slash usr forward slash bin forward slash Rscript minus minus vanilla forward slash pathto forward slash MyrScript dot r single quote comma shell equals True closing parenthesis"
         },
         {
             "id": 241,
-            "text": "hashlib dot md5 opening parenthesis open opening parenthesis single quote filename dot exe single quote comma single quote rb single quote closing parenthesis dot read opening parenthesis closing parenthesis closing parenthesis dot hexdigest opening parenthesis closing parenthesis"
+            "text": "writer dot writeheader opening parenthesis closing parenthesis"
         },
         {
             "id": 242,
-            "text": "opening bracket k for k comma v in d dot items opening parenthesis closing parenthesis if v equals equals desired underscore value closing bracket"
+            "text": "df dot fillna opening parenthesis df dot mean opening parenthesis axis equals one closing parenthesis comma axis equals one closing parenthesis"
         },
         {
             "id": 243,
-            "text": "opening curly k for d in LoD for k in list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis closing curly"
+            "text": "time dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S single quote comma time dot localtime opening parenthesis one billion, three hundred and forty-seven million, five hundred and seventeen thousand, three hundred and seventy closing parenthesis closing parenthesis"
         },
         {
             "id": 244,
-            "text": "set opening parenthesis opening bracket i for s in opening bracket list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis for d in LoD closing bracket for i in s closing bracket closing parenthesis"
+            "text": "super opening parenthesis Derived comma cls closing parenthesis dot do opening parenthesis a closing parenthesis"
         },
         {
             "id": 245,
-            "text": "opening bracket i for s in opening bracket list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis for d in LoD closing bracket for i in s closing bracket"
+            "text": "a opening bracket np dot where opening parenthesis opening parenthesis a opening bracket colon comma opening parenthesis zero closing parenthesis closing bracket equals equals zero closing parenthesis times opening parenthesis a opening bracket colon comma opening parenthesis one closing parenthesis closing bracket equals equals one"
         },
         {
             "id": 246,
-            "text": "keys comma values equals zip opening parenthesis times list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+            "text": "re dot split opening parenthesis single quote plus single quote comma single quote hello world sample text single quote closing parenthesis"
         },
         {
             "id": 247,
-            "text": "int opening parenthesis Decimal opening parenthesis s closing parenthesis closing parenthesis"
+            "text": "len opening parenthesis max opening parenthesis words comma key equals len closing parenthesis closing parenthesis"
         },
         {
             "id": 248,
-            "text": "int opening parenthesis s dot split opening parenthesis single quote dot single quote closing parenthesis opening bracket zero closing bracket closing parenthesis"
+            "text": "result opening bracket zero closing bracket opening bracket single quote from underscore user single quote closing bracket"
         },
         {
             "id": 249,
-            "text": "numpy dot in1d opening parenthesis b comma a closing parenthesis dot all opening parenthesis closing parenthesis"
+            "text": "opening bracket line dot split opening parenthesis closing parenthesis for line in open opening parenthesis single quote File dot txt single quote closing parenthesis closing bracket"
         },
         {
             "id": 250,
-            "text": "numpy dot array opening parenthesis opening bracket opening parenthesis x in a closing parenthesis for x in b closing bracket closing parenthesis"
+            "text": "res equals dict opening parenthesis opening parenthesis v comma k closing parenthesis for k comma v in a dot items opening parenthesis closing parenthesis closing parenthesis"
         },
         {
             "id": 251,
-            "text": "networkx dot draw underscore networkx underscore labels opening parenthesis G comma pos comma labels closing parenthesis"
+            "text": "new underscore file equals open opening parenthesis single quote path forward slash to forward slash FILE underscore NAME dot ext single quote comma single quote w single quote closing parenthesis"
+        },
+        {
+            "id": 252,
+            "text": "df dot groupby opening parenthesis opening bracket single quote col1 single quote comma single quote col2 single quote closing bracket closing parenthesis opening bracket single quote col3 single quote closing bracket dot nunique opening parenthesis closing parenthesis dot reset underscore index opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 253,
+            "text": "any opening parenthesis key dot startswith opening parenthesis single quote EMP dollar sign dollar sign single quote closing parenthesis for key in dict1 closing parenthesis"
+        },
+        {
+            "id": 254,
+            "text": "opening bracket value for key comma value in list opening parenthesis dict1 dot items opening parenthesis closing parenthesis closing parenthesis if key dot startswith opening parenthesis single quote EMP dollar sign dollar sign single quote closing parenthesis closing bracket"
+        },
+        {
+            "id": 255,
+            "text": "pd dot DataFrame opening parenthesis opening curly single quote email single quote colon sf dot index comma single quote list single quote colon sf dot values closing curly closing parenthesis"
+        },
+        {
+            "id": 256,
+            "text": "print opening parenthesis single quote backslash t single quote dot join opening parenthesis map opening parenthesis str comma list closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 257,
+            "text": "print opening parenthesis single quote backslash xd0 backslash xbf backslash xd1 backslash x80 backslash xd0 backslash xb8 single quote dot encode opening parenthesis single quote raw underscore unicode underscore escape single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 258,
+            "text": "single quote Sopet backslash xc3 backslash xb3n single quote dot encode opening parenthesis single quote latin minus one single quote closing parenthesis dot decode opening parenthesis single quote utf minus eight single quote closing parenthesis"
+        },
+        {
+            "id": 259,
+            "text": "image equals image dot resize opening parenthesis opening parenthesis x comma y closing parenthesis comma Image dot ANTIALIAS closing parenthesis"
+        },
+        {
+            "id": 260,
+            "text": "re dot findall opening parenthesis single quote n opening parenthesis question mark opening angle equals opening bracket xor n closing bracket n closing parenthesis n plus opening parenthesis question mark equals opening bracket xor n closing bracket closing parenthesis opening parenthesis question mark i closing parenthesis single quote comma"
+        },
+        {
+            "id": 261,
+            "text": "print opening parenthesis single quote opening curly zero colon dot 0f closing curly percent single quote dot format opening parenthesis one dot zero forward slash three times one hundred closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 262,
+            "text": "mylist dot sort opening parenthesis key equals lambda x colon x opening bracket single quote title single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 263,
+            "text": "l dot sort opening parenthesis key equals lambda x colon x opening bracket single quote title single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 264,
+            "text": "l dot sort opening parenthesis key equals lambda x colon opening parenthesis x opening bracket single quote title single quote closing bracket comma x opening bracket single quote title underscore url single quote closing bracket comma x opening bracket single quote id single quote closing bracket"
+        },
+        {
+            "id": 265,
+            "text": "heapq dot nlargest opening parenthesis ten comma range opening parenthesis len opening parenthesis l1 closing parenthesis closing parenthesis comma key equals lambda i colon abs opening parenthesis l1 opening bracket i closing bracket minus l2 opening bracket i closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 266,
+            "text": "soup dot find underscore all opening parenthesis single quote span single quote comma opening curly single quote class single quote colon single quote starGryB sp single quote closing curly closing parenthesis"
+        },
+        {
+            "id": 267,
+            "text": "df dot to underscore sql opening parenthesis single quote test single quote comma engine comma schema equals single quote a underscore schema single quote closing parenthesis"
+        },
+        {
+            "id": 268,
+            "text": "brackets equals re dot sub opening parenthesis single quote opening bracket xor opening parenthesis closing parenthesis opening curly closing curly opening bracket backslash backslash closing bracket closing bracket single quote comma single quote single quote comma s closing parenthesis"
+        },
+        {
+            "id": 269,
+            "text": "list opening parenthesis dict opening parenthesis opening parenthesis x opening bracket zero closing bracket comma x closing parenthesis for x in L closing parenthesis dot values opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 270,
+            "text": "opening bracket line dot rstrip opening parenthesis single quote backslash n single quote closing parenthesis for line in file closing bracket"
+        },
+        {
+            "id": 271,
+            "text": "opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket"
+        },
+        {
+            "id": 272,
+            "text": "opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket"
+        },
+        {
+            "id": 273,
+            "text": "for i in opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket colon pass"
+        },
+        {
+            "id": 274,
+            "text": "for i in opening parenthesis i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing parenthesis colon pass"
+        },
+        {
+            "id": 275,
+            "text": "gen equals opening parenthesis i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing parenthesis for i in gen colon pass"
+        },
+        {
+            "id": 276,
+            "text": "print opening parenthesis testlist dot index opening parenthesis element closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 277,
+            "text": "try colon print opening parenthesis testlist dot index opening parenthesis element closing parenthesis closing parenthesis except ValueError colon pass"
+        },
+        {
+            "id": 278,
+            "text": "max opening parenthesis lis comma key equals lambda item colon item opening bracket one closing bracket closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "id": 279,
+            "text": "max opening parenthesis lis comma key equals itemgetter opening parenthesis one closing parenthesis closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "id": 280,
+            "text": "time dot sleep opening parenthesis one closing parenthesis"
+        },
+        {
+            "id": 281,
+            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis single quote opening parenthesis single quote plus single quote comma single quote dot join opening parenthesis i closing parenthesis plus single quote closing parenthesis single quote for i in L closing parenthesis"
+        },
+        {
+            "id": 282,
+            "text": "b equals models dot CharField opening parenthesis max underscore length equals seven comma default equals single quote zero single quote comma editable equals False closing parenthesis"
+        },
+        {
+            "id": 283,
+            "text": "sorted opening parenthesis list5 comma lambda x colon opening parenthesis degree opening parenthesis x closing parenthesis comma x closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 284,
+            "text": "sorted opening parenthesis list5 comma key equals lambda vertex colon opening parenthesis degree opening parenthesis vertex closing parenthesis comma vertex closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 285,
+            "text": "opening parenthesis n for n in opening bracket one comma two comma three comma five closing bracket closing parenthesis"
+        },
+        {
+            "id": 286,
+            "text": "newlist equals opening bracket v for i comma v in enumerate opening parenthesis oldlist closing parenthesis if i not in removelist closing bracket"
+        },
+        {
+            "id": 287,
+            "text": "f equals open opening parenthesis single quote yourfile dot txt single quote comma single quote w single quote closing parenthesis"
+        },
+        {
+            "id": 288,
+            "text": "getattr opening parenthesis obj comma single quote attr single quote closing parenthesis"
+        },
+        {
+            "id": 289,
+            "text": "from functools import reduce reduce opening parenthesis lambda a comma b colon a plus b comma opening parenthesis opening parenthesis single quote aa single quote comma closing parenthesis comma opening parenthesis single quote bb single quote comma closing parenthesis comma"
+        },
+        {
+            "id": 290,
+            "text": "map opening parenthesis lambda a colon a opening bracket zero closing bracket comma opening parenthesis opening parenthesis single quote aa single quote comma closing parenthesis comma opening parenthesis single quote bb single quote comma closing parenthesis comma opening parenthesis single quote cc single quote comma"
+        },
+        {
+            "id": 291,
+            "text": "df opening bracket single quote range single quote closing bracket dot replace opening parenthesis single quote comma single quote comma single quote minus single quote comma inplace equals True closing parenthesis"
+        },
+        {
+            "id": 292,
+            "text": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "id": 293,
+            "text": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "id": 294,
+            "text": "result equals opening parenthesis opening bracket a for opening parenthesis a comma b closing parenthesis in original closing bracket comma opening bracket b for opening parenthesis a comma b closing parenthesis in original closing bracket closing parenthesis"
+        },
+        {
+            "id": 295,
+            "text": "result equals opening parenthesis opening parenthesis a for opening parenthesis a comma b closing parenthesis in original closing parenthesis comma opening parenthesis b for opening parenthesis a comma b closing parenthesis in original closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 296,
+            "text": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "id": 297,
+            "text": "map opening parenthesis None comma times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma"
+        },
+        {
+            "id": 298,
+            "text": "json dot dumps opening parenthesis Decimal opening parenthesis single quote three dot nine single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 299,
+            "text": "d opening bracket single quote mynewkey single quote closing bracket equals single quote mynewvalue single quote"
+        },
+        {
+            "id": 300,
+            "text": "data dot update opening parenthesis opening curly single quote a single quote colon one comma closing curly closing parenthesis"
+        },
+        {
+            "id": 301,
+            "text": "data dot update opening parenthesis dict opening parenthesis a equals one closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 302,
+            "text": "data dot update opening parenthesis a equals one closing parenthesis"
+        },
+        {
+            "id": 303,
+            "text": "max opening parenthesis opening bracket max opening parenthesis i closing parenthesis for i in matrix closing bracket closing parenthesis"
+        },
+        {
+            "id": 304,
+            "text": "answer equals str opening parenthesis round opening parenthesis answer comma two closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 305,
+            "text": "ip equals re dot findall opening parenthesis single quote opening bracket zero minus nine closing bracket plus opening parenthesis question mark colon backslash backslash dot opening bracket zero minus nine closing bracket plus closing parenthesis opening curly three closing curly single quote comma s closing parenthesis"
+        },
+        {
+            "id": 306,
+            "text": "df dot groupby opening parenthesis single quote A single quote closing parenthesis dot filter opening parenthesis lambda x colon len opening parenthesis x closing parenthesis closing angle one closing parenthesis"
+        },
+        {
+            "id": 307,
+            "text": "opening bracket x for x in myfile dot splitlines opening parenthesis closing parenthesis if x exclamation mark equals single quote single quote closing bracket"
+        },
+        {
+            "id": 308,
+            "text": "lst equals map opening parenthesis int comma open opening parenthesis single quote filename dot txt single quote closing parenthesis dot readlines opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 309,
+            "text": "plt dot colorbar opening parenthesis mappable equals mappable comma cax equals ax3 closing parenthesis"
+        },
+        {
+            "id": 310,
+            "text": "Counter opening parenthesis single quote single quote dot join opening parenthesis df opening bracket single quote text single quote closing bracket closing parenthesis dot split opening parenthesis closing parenthesis closing parenthesis dot most underscore common opening parenthesis one hundred closing parenthesis"
+        },
+        {
+            "id": 311,
+            "text": "re dot findall opening parenthesis single quote opening parenthesis dot plus question mark closing parenthesis colon opening parenthesis dot plus question mark closing parenthesis backslash backslash b question mark single quote comma text closing parenthesis"
+        },
+        {
+            "id": 312,
+            "text": "list opening parenthesis itertools dot combinations opening parenthesis opening parenthesis one comma two comma three closing parenthesis comma two closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 313,
+            "text": "datetime dot now opening parenthesis pytz dot utc closing parenthesis"
+        },
+        {
+            "id": 314,
+            "text": "list2 equals opening bracket x for x in list1 if x exclamation mark equals opening bracket closing bracket closing bracket"
+        },
+        {
+            "id": 315,
+            "text": "list2 equals opening bracket x for x in list1 if x closing bracket"
+        },
+        {
+            "id": 316,
+            "text": "return HttpResponse opening parenthesis data comma mimetype equals single quote application forward slash json single quote closing parenthesis"
+        },
+        {
+            "id": 317,
+            "text": "re dot findall opening parenthesis single quote opening parenthesis dot times question mark closing parenthesis backslash backslash opening bracket dot times question mark backslash backslash closing bracket single quote comma example underscore str closing parenthesis"
+        },
+        {
+            "id": 318,
+            "text": "re dot findall opening parenthesis single quote opening parenthesis dot times question mark closing parenthesis opening parenthesis question mark colon backslash backslash opening bracket dot times question mark backslash backslash closing bracket or dollar sign closing parenthesis single quote comma example underscore str closing parenthesis"
+        },
+        {
+            "id": 319,
+            "text": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis dot plus question mark backslash backslash closing parenthesis or backslash backslash w single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "id": 320,
+            "text": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis opening parenthesis dot times question mark closing parenthesis backslash backslash closing parenthesis or opening parenthesis backslash backslash w closing parenthesis single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "id": 321,
+            "text": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis dot times question mark backslash backslash closing parenthesis or backslash backslash w single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "id": 322,
+            "text": "elements equals opening bracket single quote percent opening curly zero closing curly percent single quote dot format opening parenthesis element closing parenthesis for element in elements closing bracket"
+        },
+        {
+            "id": 323,
+            "text": "subprocess dot Popen opening parenthesis opening bracket single quote background minus process single quote comma single quote arguments single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 324,
+            "text": "opening bracket mydict opening bracket x closing bracket for x in mykeys closing bracket"
+        },
+        {
+            "id": 325,
+            "text": "dict opening parenthesis opening bracket opening parenthesis single quote Name single quote comma single quote Joe single quote closing parenthesis comma opening parenthesis single quote Age single quote comma twenty-two closing parenthesis closing bracket closing parenthesis"
+        },
+        {
+            "id": 326,
+            "text": "data dot reshape opening parenthesis minus one comma j closing parenthesis dot mean opening parenthesis axis equals one closing parenthesis dot reshape opening parenthesis data dot shape opening bracket zero closing bracket comma minus one closing parenthesis"
+        },
+        {
+            "id": 327,
+            "text": "print opening parenthesis s dot encode opening parenthesis single quote unicode minus escape single quote closing parenthesis dot replace opening parenthesis single quote double quote single quote comma single quote backslash backslash double quote single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 328,
+            "text": "re dot split opening parenthesis single quote opening parenthesis backslash backslash W plus closing parenthesis single quote comma s closing parenthesis"
+        },
+        {
+            "id": 329,
+            "text": "df dot plot opening parenthesis kind equals single quote barh single quote comma stacked equals True closing parenthesis"
+        },
+        {
+            "id": 330,
+            "text": "opening curly i opening bracket one closing bracket colon i opening bracket zero closing bracket for i in list opening parenthesis myDictionary dot items opening parenthesis closing parenthesis closing parenthesis closing curly"
+        },
+        {
+            "id": 331,
+            "text": "opening bracket i for i comma j in enumerate opening parenthesis myList closing parenthesis if single quote how single quote in j dot lower opening parenthesis closing parenthesis or single quote what single quote in j dot lower opening parenthesis closing parenthesis closing bracket"
+        },
+        {
+            "id": 332,
+            "text": "isinstance opening parenthesis obj comma str closing parenthesis"
+        },
+        {
+            "id": 333,
+            "text": "isinstance opening parenthesis o comma str closing parenthesis"
+        },
+        {
+            "id": 334,
+            "text": "opening parenthesis type opening parenthesis o closing parenthesis is str closing parenthesis"
+        },
+        {
+            "id": 335,
+            "text": "isinstance opening parenthesis o comma str closing parenthesis"
+        },
+        {
+            "id": 336,
+            "text": "isinstance opening parenthesis obj underscore to underscore test comma str closing parenthesis"
+        },
+        {
+            "id": 337,
+            "text": "list2 dot extend opening parenthesis list1 closing parenthesis"
+        },
+        {
+            "id": 338,
+            "text": "list1 dot extend opening parenthesis mylog closing parenthesis"
+        },
+        {
+            "id": 339,
+            "text": "c dot extend opening parenthesis a closing parenthesis"
+        },
+        {
+            "id": 340,
+            "text": "for line in mylog colon list1 dot append opening parenthesis line closing parenthesis"
+        },
+        {
+            "id": 341,
+            "text": "b dot append opening parenthesis opening parenthesis a opening bracket zero closing bracket opening bracket zero closing bracket comma a opening bracket zero closing bracket opening bracket two closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 342,
+            "text": "app dot config opening bracket single quote SECRET underscore KEY single quote closing bracket equals single quote Your underscore secret underscore string single quote"
+        },
+        {
+            "id": 343,
+            "text": "pd dot DataFrame opening parenthesis out dot tolist opening parenthesis closing parenthesis comma columns equals opening bracket single quote out minus one single quote comma single quote out minus two single quote closing bracket comma index equals out dot index closing parenthesis"
+        },
+        {
+            "id": 344,
+            "text": "opening bracket x for x in range opening parenthesis len opening parenthesis stocks underscore list closing parenthesis closing parenthesis if stocks underscore list opening bracket x closing bracket equals equals single quote MSFT single quote closing bracket"
+        },
+        {
+            "id": 345,
+            "text": "ax dot set underscore xticklabels opening parenthesis labels comma rotation equals forty-five closing parenthesis"
+        },
+        {
+            "id": 346,
+            "text": "re dot sub opening parenthesis single quote opening bracket xor backslash backslash w closing bracket single quote comma single quote single quote comma s closing parenthesis"
+        },
+        {
+            "id": 347,
+            "text": "os dot path dot basename opening parenthesis os dot path dot dirname opening parenthesis os dot path dot realpath opening parenthesis underscore underscore file underscore underscore closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 348,
+            "text": "print opening parenthesis re dot findall opening parenthesis double quote single quote backslash backslash backslash backslash opening bracket zero minus seven closing bracket opening curly one comma three closing curly single quote double quote comma str closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 349,
+            "text": "re dot split opening parenthesis single quote opening bracket closing bracket opening parenthesis question mark equals opening bracket A minus Z closing bracket plus backslash backslash b closing parenthesis single quote comma input closing parenthesis"
+        },
+        {
+            "id": 350,
+            "text": "re dot split opening parenthesis single quote opening bracket closing bracket opening parenthesis question mark equals opening bracket A minus Z closing bracket closing parenthesis single quote comma input closing parenthesis"
+        },
+        {
+            "id": 351,
+            "text": "r equals requests dot post opening parenthesis url comma files equals files comma headers equals headers comma data equals data closing parenthesis"
+        },
+        {
+            "id": 352,
+            "text": "open opening parenthesis single quote filename single quote comma single quote wb single quote closing parenthesis dot write opening parenthesis bytes underscore closing parenthesis"
+        },
+        {
+            "id": 353,
+            "text": "opening bracket dct opening bracket k closing bracket for k in lst closing bracket"
+        },
+        {
+            "id": 354,
+            "text": "x dot set underscore index opening parenthesis single quote name single quote closing parenthesis dot index dot get underscore duplicates opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 355,
+            "text": "round opening parenthesis one dot nine hundred and twenty-three billion, three hundred and twenty-eight million, four hundred and thirty-seven thousand, four hundred and fifty-two comma three closing parenthesis"
+        },
+        {
+            "id": 356,
+            "text": "sorted opening parenthesis li comma key equals lambda x colon datetime dot strptime opening parenthesis x opening bracket one closing bracket comma single quote percent d forward slash percent m forward slash percent Y single quote closing parenthesis comma reverse equals"
+        },
+        {
+            "id": 357,
+            "text": "ax dot set underscore rlabel underscore position opening parenthesis one hundred and thirty-five closing parenthesis"
+        },
+        {
+            "id": 358,
+            "text": "os dot path dot isabs opening parenthesis my underscore path closing parenthesis"
+        },
+        {
+            "id": 359,
+            "text": "len opening parenthesis list opening parenthesis yourdict dot keys opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 360,
+            "text": "len opening parenthesis set opening parenthesis open opening parenthesis yourdictfile closing parenthesis dot read opening parenthesis closing parenthesis dot split opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 361,
+            "text": "df dot groupby opening parenthesis single quote id single quote closing parenthesis dot first opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 362,
+            "text": "pd dot concat opening parenthesis opening bracket df opening bracket zero closing bracket dot apply opening parenthesis pd dot Series closing parenthesis comma df opening bracket one closing bracket closing bracket comma axis equals one closing parenthesis"
+        },
+        {
+            "id": 363,
+            "text": "re dot findall opening parenthesis single quote src equals double quote js forward slash opening parenthesis opening bracket xor double quote closing bracket times backslash backslash bjquery backslash backslash b opening bracket xor double quote closing bracket times closing parenthesis double quote single quote comma data"
+        },
+        {
+            "id": 364,
+            "text": "sum opening parenthesis int opening parenthesis float opening parenthesis item closing parenthesis closing parenthesis for item in opening bracket underscore f for underscore f in opening bracket single quote single quote comma single quote three dot four single quote comma single quote single quote comma"
+        },
+        {
+            "id": 365,
+            "text": "subprocess dot Popen opening parenthesis opening bracket single quote c colon backslash backslash Program Files backslash backslash VMware backslash backslash VMware Server backslash backslash vmware minus cmd dot bat single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 366,
+            "text": "q dot put opening parenthesis opening parenthesis minus n comma n closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 367,
+            "text": "df opening bracket single quote group single quote closing bracket dot plot opening parenthesis kind equals single quote bar single quote comma color equals opening bracket single quote r single quote comma single quote g single quote comma single quote b single quote comma single quote"
+        },
+        {
+            "id": 368,
+            "text": "re dot findall opening parenthesis single quote opening parenthesis opening bracket a minus fA minus F backslash backslash d closing bracket opening curly thirty-two closing curly closing parenthesis single quote comma data closing parenthesis"
+        },
+        {
+            "id": 369,
+            "text": "len opening parenthesis my underscore list closing parenthesis"
+        },
+        {
+            "id": 370,
+            "text": "len opening parenthesis l closing parenthesis"
+        },
+        {
+            "id": 371,
+            "text": "len opening parenthesis s closing parenthesis"
+        },
+        {
+            "id": 372,
+            "text": "len opening parenthesis my underscore tuple closing parenthesis"
+        },
+        {
+            "id": 373,
+            "text": "len opening parenthesis my underscore string closing parenthesis"
+        },
+        {
+            "id": 374,
+            "text": "double quote double quote double quote backslash backslash a double quote double quote double quote dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
+        },
+        {
+            "id": 375,
+            "text": "double quote double quote double quote obama double quote double quote double quote dot replace opening parenthesis single quote a single quote comma single quote percent temp percent single quote closing parenthesis dot replace opening parenthesis single quote b single quote comma single quote a single quote closing parenthesis dot replace"
+        },
+        {
+            "id": 376,
+            "text": "shutil dot rmtree opening parenthesis single quote forward slash folder underscore name single quote closing parenthesis"
+        },
+        {
+            "id": 377,
+            "text": "data opening bracket single quote weekday single quote closing bracket equals data opening bracket single quote my underscore dt single quote closing bracket dot apply opening parenthesis lambda x colon x dot weekday opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 378,
+            "text": "sorted opening parenthesis x comma key equals x dot get comma reverse equals True closing parenthesis"
+        },
+        {
+            "id": 379,
+            "text": "sorted opening parenthesis list opening parenthesis x dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda pair colon pair opening bracket one closing bracket comma reverse equals True closing parenthesis"
+        },
+        {
+            "id": 380,
+            "text": "np dot vstack opening parenthesis opening parenthesis a comma b closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 381,
+            "text": "print opening parenthesis concatenate opening parenthesis opening parenthesis a comma b closing parenthesis comma axis equals zero closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 382,
+            "text": "print opening parenthesis concatenate opening parenthesis opening parenthesis a comma b closing parenthesis comma axis equals one closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 383,
+            "text": "c equals np dot r underscore opening bracket opening parenthesis a opening bracket None comma colon closing bracket comma b opening bracket None comma colon closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "id": 384,
+            "text": "np dot array opening parenthesis opening parenthesis a comma b closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 385,
+            "text": "print opening parenthesis socket dot getaddrinfo opening parenthesis single quote google dot com single quote comma eighty closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 386,
+            "text": "df dot xs opening parenthesis single quote sat single quote comma level equals single quote day single quote comma drop underscore level equals False closing parenthesis"
+        },
+        {
+            "id": 387,
+            "text": "return HttpResponse opening parenthesis single quote Unauthorized single quote comma status equals four hundred and one closing parenthesis"
+        },
+        {
+            "id": 388,
+            "text": "Flask opening parenthesis underscore underscore name underscore underscore comma template underscore folder equals single quote wherever single quote closing parenthesis"
+        },
+        {
+            "id": 389,
+            "text": "session dot execute opening parenthesis single quote INSERT INTO t1 opening parenthesis SELECT times FROM t2 closing parenthesis single quote closing parenthesis"
+        },
+        {
+            "id": 390,
+            "text": "c2 dot sort opening parenthesis key equals lambda row colon row opening bracket two closing bracket closing parenthesis"
+        },
+        {
+            "id": 391,
+            "text": "c2 dot sort opening parenthesis key equals lambda row colon opening parenthesis row opening bracket two closing bracket comma row opening bracket one closing bracket comma row opening bracket zero closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 392,
+            "text": "c2 dot sort opening parenthesis key equals lambda row colon opening parenthesis row opening bracket two closing bracket comma row opening bracket one closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 393,
+            "text": "matplotlib dot rc opening parenthesis single quote font single quote comma times times opening curly single quote sans minus serif single quote colon single quote Arial single quote comma single quote family single quote colon single quote sans minus serif single quote closing curly closing parenthesis"
+        },
+        {
+            "id": 394,
+            "text": "df opening bracket single quote date single quote closing bracket dot apply opening parenthesis lambda x colon x dot toordinal opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 395,
+            "text": "element dot get underscore attribute opening parenthesis single quote innerHTML single quote closing parenthesis"
+        },
+        {
+            "id": 396,
+            "text": "df dot index dot get underscore loc opening parenthesis single quote bob single quote closing parenthesis"
+        },
+        {
+            "id": 397,
+            "text": "os dot system opening parenthesis single quote gnome minus terminal minus e backslash single quote bash minus c double quote sudo apt minus get update semicolon exec bash double quote backslash single quote single quote closing parenthesis"
+        },
+        {
+            "id": 398,
+            "text": "my underscore dict dot update opening parenthesis opening curly single quote third underscore key single quote colon one closing curly closing parenthesis"
+        },
+        {
+            "id": 399,
+            "text": "my underscore list equals opening bracket closing bracket"
+        },
+        {
+            "id": 400,
+            "text": "my underscore list dot append opening parenthesis twelve closing parenthesis"
+        },
+        {
+            "id": 401,
+            "text": "myList dot insert opening parenthesis zero comma single quote wuggah single quote closing parenthesis"
+        },
+        {
+            "id": 402,
+            "text": "double quote double quote double quote backslash backslash xF3 backslash backslash xBE backslash backslash x80 backslash backslash x80 double quote double quote double quote dot replace opening parenthesis single quote backslash backslash x single quote comma single quote single quote closing parenthesis dot decode"
+        },
+        {
+            "id": 403,
+            "text": "df opening bracket df dot columns opening bracket minus one closing bracket closing bracket"
+        },
+        {
+            "id": 404,
+            "text": "df dot loc opening bracket df opening bracket single quote Letters single quote closing bracket equals equals single quote C single quote comma single quote Letters single quote closing bracket dot values opening bracket zero closing bracket"
+        },
+        {
+            "id": 405,
+            "text": "np dot column underscore stack opening parenthesis opening parenthesis opening bracket one comma two comma three closing bracket comma opening bracket four comma five comma six closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 406,
+            "text": "type opening parenthesis i closing parenthesis"
+        },
+        {
+            "id": 407,
+            "text": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "id": 408,
+            "text": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "id": 409,
+            "text": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "id": 410,
+            "text": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "id": 411,
+            "text": "print opening parenthesis type opening parenthesis variable underscore name closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 412,
+            "text": "next opening parenthesis itertools dot islice opening parenthesis range opening parenthesis ten closing parenthesis comma five comma five plus one closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 413,
+            "text": "print opening parenthesis single quote double quote opening curly closing curly double quote single quote dot format opening parenthesis word closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 414,
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis list closing parenthesis"
+        },
+        {
+            "id": 415,
+            "text": "y equals opening bracket opening bracket closing bracket for n in range opening parenthesis two closing parenthesis closing bracket"
+        },
+        {
+            "id": 416,
+            "text": "data equals opening bracket line dot strip opening parenthesis closing parenthesis for line in open opening parenthesis single quote C colon forward slash name forward slash MyDocuments forward slash numbers single quote comma single quote r single quote closing parenthesis closing bracket"
+        },
+        {
+            "id": 417,
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket char for char in single quote it is icy single quote if char exclamation mark equals single quote i single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 418,
+            "text": "re dot sub opening parenthesis single quote i single quote comma single quote single quote comma single quote it is icy single quote closing parenthesis"
+        },
+        {
+            "id": 419,
+            "text": "double quote double quote double quote it is icy double quote double quote double quote dot replace opening parenthesis single quote i single quote comma single quote single quote closing parenthesis"
+        },
+        {
+            "id": 420,
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket char for char in single quote it is icy single quote if char exclamation mark equals single quote i single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 421,
+            "text": "df dot dropna opening parenthesis subset equals opening bracket one closing bracket closing parenthesis"
+        },
+        {
+            "id": 422,
+            "text": "opening bracket x for x in myList if x dot n equals equals thirty closing bracket"
+        },
+        {
+            "id": 423,
+            "text": "nums equals opening bracket int opening parenthesis x closing parenthesis for x in intstringlist closing bracket"
+        },
+        {
+            "id": 424,
+            "text": "map opening parenthesis int comma eval opening parenthesis input opening parenthesis single quote Enter the unfriendly numbers colon single quote closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 425,
+            "text": "sys dot stdout dot write opening parenthesis single quote dot single quote closing parenthesis"
+        },
+        {
+            "id": 426,
+            "text": "int opening parenthesis round opening parenthesis two dot fifty-one times one hundred closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 427,
+            "text": "os dot chdir opening parenthesis single quote forward slash mydir single quote closing parenthesis for file in glob dot glob opening parenthesis single quote times dot txt single quote closing parenthesis colon pass"
+        },
+        {
+            "id": 428,
+            "text": "for file in os dot listdir opening parenthesis single quote forward slash mydir single quote closing parenthesis colon if file dot endswith opening parenthesis single quote dot txt single quote closing parenthesis colon pass"
+        },
+        {
+            "id": 429,
+            "text": "for opening parenthesis root comma dirs comma files closing parenthesis in os dot walk opening parenthesis single quote forward slash mydir single quote closing parenthesis colon for file in files colon if file dot endswith opening parenthesis single quote dot txt single quote closing parenthesis colon"
+        },
+        {
+            "id": 430,
+            "text": "df dot plot opening parenthesis legend equals False closing parenthesis"
+        },
+        {
+            "id": 431,
+            "text": "for i in range opening parenthesis two hundred and fifty-six closing parenthesis colon for j in range opening parenthesis two hundred and fifty-six closing parenthesis colon ip equals opening parenthesis single quote one hundred and ninety-two dot one hundred and sixty-eight dot percent d dot percent d single quote percent opening parenthesis"
+        },
+        {
+            "id": 432,
+            "text": "for opening parenthesis i comma j closing parenthesis in product opening parenthesis list opening parenthesis range opening parenthesis two hundred and fifty-six closing parenthesis closing parenthesis comma list opening parenthesis range opening parenthesis two hundred and fifty-six closing parenthesis closing parenthesis closing parenthesis colon pass"
+        },
+        {
+            "id": 433,
+            "text": "generator equals iter underscore iprange opening parenthesis single quote one hundred and ninety-two dot one hundred and sixty-eight dot one dot one single quote comma single quote one hundred and ninety-two dot one hundred and sixty-eight dot two hundred and fifty-five dot two hundred and fifty-five single quote comma step equals one closing parenthesis"
+        },
+        {
+            "id": 434,
+            "text": "sum opening parenthesis one opening angle opening angle i for i comma b in enumerate opening parenthesis x closing parenthesis if b closing parenthesis"
+        },
+        {
+            "id": 435,
+            "text": "target dot write opening parenthesis single quote percent r backslash n percent r backslash n percent r backslash n single quote percent opening parenthesis line1 comma line2 comma line3 closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 436,
+            "text": "opening bracket y for x in data for y in opening parenthesis x if isinstance opening parenthesis x comma list closing parenthesis else opening bracket x closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "id": 437,
+            "text": "print opening parenthesis single quote foo backslash nbar single quote dot encode opening parenthesis single quote string underscore escape single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 438,
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis s dot rsplit opening parenthesis single quote comma single quote comma one closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 439,
+            "text": "opening parenthesis x opening bracket one colon closing bracket plus x opening bracket colon minus one closing bracket closing parenthesis forward slash two"
+        },
+        {
+            "id": 440,
+            "text": "x opening bracket colon minus one closing bracket plus opening parenthesis x opening bracket one colon closing bracket minus x opening bracket colon minus one closing bracket closing parenthesis forward slash two"
+        },
+        {
+            "id": 441,
+            "text": "arr equals numpy dot fromiter opening parenthesis codecs dot open opening parenthesis single quote new dot txt single quote comma encoding equals single quote utf minus eight single quote closing parenthesis comma dtype equals single quote opening angle U2 single quote closing parenthesis"
+        },
+        {
+            "id": 442,
+            "text": "l equals sorted opening parenthesis l comma key equals itemgetter opening parenthesis single quote time single quote closing parenthesis comma reverse equals True closing parenthesis"
+        },
+        {
+            "id": 443,
+            "text": "l equals sorted opening parenthesis l comma key equals lambda a colon a opening bracket single quote time single quote closing bracket comma reverse equals True closing parenthesis"
+        },
+        {
+            "id": 444,
+            "text": "df dot loc opening bracket df opening bracket zero closing bracket dot str dot contains opening parenthesis single quote opening parenthesis Hel or Just closing parenthesis single quote closing parenthesis closing bracket"
+        },
+        {
+            "id": 445,
+            "text": "re dot search opening parenthesis single quote backslash backslash opening bracket opening parenthesis dot times closing parenthesis backslash backslash closing bracket single quote comma your underscore string closing parenthesis dot group opening parenthesis one closing parenthesis"
+        },
+        {
+            "id": 446,
+            "text": "opening bracket d dot strftime opening parenthesis single quote percent Y percent m percent d single quote closing parenthesis for d in pandas dot date underscore range opening parenthesis single quote twenty million, one hundred and thirty thousand, two hundred and twenty-six single quote comma single quote twenty million, one hundred and thirty thousand, three hundred and two single quote closing parenthesis closing bracket"
+        },
+        {
+            "id": 447,
+            "text": "double quote double quote double quote The big brown fox is brown double quote double quote double quote dot count opening parenthesis single quote brown single quote closing parenthesis"
+        },
+        {
+            "id": 448,
+            "text": "json dot loads opening parenthesis request dot body closing parenthesis"
+        },
+        {
+            "id": 449,
+            "text": "urllib dot request dot urlretrieve opening parenthesis url comma file underscore name closing parenthesis"
+        },
+        {
+            "id": 450,
+            "text": "text dot split opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 451,
+            "text": "text dot split opening parenthesis single quote comma single quote closing parenthesis"
+        },
+        {
+            "id": 452,
+            "text": "line dot split opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 453,
+            "text": "opening bracket re dot sub opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark backslash backslash d closing parenthesis backslash backslash dot opening parenthesis question mark exclamation mark backslash backslash d closing parenthesis single quote comma single quote single quote comma i closing parenthesis for"
+        },
+        {
+            "id": 454,
+            "text": "sorted opening parenthesis list underscore of underscore strings comma key equals lambda s colon s dot split opening parenthesis single quote comma single quote closing parenthesis opening bracket one closing bracket closing parenthesis"
+        },
+        {
+            "id": 455,
+            "text": "subprocess dot check underscore call opening parenthesis single quote vasp or tee tee underscore output single quote comma shell equals True closing parenthesis"
+        },
+        {
+            "id": 456,
+            "text": "opening bracket element for element in lst if isinstance opening parenthesis element comma int closing parenthesis closing bracket"
+        },
+        {
+            "id": 457,
+            "text": "opening bracket element for element in lst if not isinstance opening parenthesis element comma str closing parenthesis closing bracket"
+        },
+        {
+            "id": 458,
+            "text": "newlist equals sorted opening parenthesis list underscore to underscore be underscore sorted comma key equals lambda k colon k opening bracket single quote name single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 459,
+            "text": "newlist equals sorted opening parenthesis l comma key equals itemgetter opening parenthesis single quote name single quote closing parenthesis comma reverse equals True closing parenthesis"
+        },
+        {
+            "id": 460,
+            "text": "list underscore of underscore dicts dot sort opening parenthesis key equals operator dot itemgetter opening parenthesis single quote name single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 461,
+            "text": "list underscore of underscore dicts dot sort opening parenthesis key equals operator dot itemgetter opening parenthesis single quote age single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 462,
+            "text": "df dot groupby opening parenthesis single quote prots single quote closing parenthesis dot sum opening parenthesis closing parenthesis dot sort opening parenthesis single quote scores single quote comma ascending equals False closing parenthesis"
+        },
+        {
+            "id": 463,
+            "text": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis trans opening bracket single quote category single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 464,
+            "text": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket single quote A single quote comma single quote B single quote comma single quote C single quote comma single quote D single quote closing bracket closing parenthesis"
+        },
+        {
+            "id": 465,
+            "text": "json dot load opening parenthesis urllib dot request dot urlopen opening parenthesis single quote url single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 466,
+            "text": "opening bracket x for x in sents if not x dot startswith opening parenthesis single quote at dollar sign backslash t single quote closing parenthesis and not x dot startswith opening parenthesis single quote single quote closing parenthesis closing bracket"
+        },
+        {
+            "id": 467,
+            "text": "Entry dot objects dot filter opening parenthesis pub underscore date underscore underscore contains equals single quote eight colon zero single quote closing parenthesis"
+        },
+        {
+            "id": 468,
+            "text": "list dot sort opening parenthesis key equals lambda item colon opening parenthesis item opening bracket single quote points single quote closing bracket comma item opening bracket single quote time single quote closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 469,
+            "text": "opening parenthesis t minus datetime dot datetime opening parenthesis one thousand, nine hundred and seventy comma one comma one closing parenthesis closing parenthesis dot total underscore seconds opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 470,
+            "text": "re dot sub opening parenthesis single quote opening parenthesis backslash backslash underscore a closing parenthesis question mark backslash backslash dot opening parenthesis opening bracket xor backslash backslash dot closing bracket times closing parenthesis dollar sign single quote comma single quote underscore suff dot backslash"
+        },
+        {
+            "id": 471,
+            "text": "import imp imp dot reload opening parenthesis module closing parenthesis"
+        },
+        {
+            "id": 472,
+            "text": "struct dot unpack opening parenthesis single quote H single quote comma struct dot pack opening parenthesis single quote h single quote comma number closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 473,
+            "text": "numlist equals opening bracket float opening parenthesis x closing parenthesis for x in numlist closing bracket"
+        },
+        {
+            "id": 474,
+            "text": "df dot to underscore csv opening parenthesis filename comma index equals False closing parenthesis"
+        },
+        {
+            "id": 475,
+            "text": "json underscore data equals json dot loads opening parenthesis unescaped closing parenthesis"
+        },
+        {
+            "id": 476,
+            "text": "opening bracket chr opening parenthesis i closing parenthesis for i in range opening parenthesis one hundred and twenty-seven closing parenthesis closing bracket"
+        },
+        {
+            "id": 477,
+            "text": "newFile dot write opening parenthesis struct dot pack opening parenthesis single quote 5B single quote comma times newFileBytes closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 478,
+            "text": "re dot sub opening parenthesis single quote xor opening bracket A minus Z0 minus nine closing bracket times opening parenthesis question mark exclamation mark opening bracket a minus z closing bracket closing parenthesis single quote comma single quote single quote comma string closing parenthesis"
+        },
+        {
+            "id": 479,
+            "text": "list opening parenthesis dict dot keys opening parenthesis closing parenthesis closing parenthesis opening bracket minus one closing bracket"
+        },
+        {
+            "id": 480,
+            "text": "print opening parenthesis single quote hi there single quote comma file equals f closing parenthesis"
+        },
+        {
+            "id": 481,
+            "text": "f equals open opening parenthesis single quote myfile single quote comma single quote w single quote closing parenthesis f dot write opening parenthesis single quote hi there backslash n single quote closing parenthesis f dot close opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 482,
+            "text": "with open opening parenthesis single quote somefile dot txt single quote comma single quote a single quote closing parenthesis as the underscore file colon the underscore file dot write opening parenthesis single quote Hello backslash n single quote closing parenthesis"
+        },
+        {
+            "id": 483,
+            "text": "s dot encode opening parenthesis single quote iso minus eight thousand, eight hundred and fifty-nine minus fifteen single quote closing parenthesis"
+        },
+        {
+            "id": 484,
+            "text": "AuthorizedEmail dot objects dot filter opening parenthesis group equals group closing parenthesis dot order underscore by opening parenthesis single quote minus added single quote closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "id": 485,
+            "text": "re dot findall opening parenthesis single quote Test opening parenthesis opening bracket zero minus nine dot closing bracket times opening bracket zero minus nine closing bracket plus closing parenthesis single quote comma text closing parenthesis"
+        },
+        {
+            "id": 486,
+            "text": "re dot findall opening parenthesis single quote Test opening parenthesis opening bracket backslash backslash d dot closing bracket times backslash backslash d plus closing parenthesis single quote comma text closing parenthesis"
+        },
+        {
+            "id": 487,
+            "text": "os dot system opening parenthesis single quote powershell dot exe single quote comma single quote script dot ps1 single quote closing parenthesis"
+        },
+        {
+            "id": 488,
+            "text": "b dot sort opening parenthesis key equals lambda x colon x opening bracket one closing bracket opening bracket two closing bracket closing parenthesis"
+        },
+        {
+            "id": 489,
+            "text": "list opening parenthesis cf dot get underscore range opening parenthesis closing parenthesis dot get underscore keys opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 490,
+            "text": "datetime dot datetime dot now opening parenthesis closing parenthesis"
+        },
+        {
+            "id": 491,
+            "text": "next opening parenthesis i for i comma x in enumerate opening parenthesis lst closing parenthesis if not isinstance opening parenthesis x comma bool closing parenthesis and x equals equals one closing parenthesis"
+        },
+        {
+            "id": 492,
+            "text": "a opening bracket colon closing bracket equals opening bracket opening parenthesis x minus thirteen closing parenthesis for x in a closing bracket"
+        },
+        {
+            "id": 493,
+            "text": "random dot choice opening parenthesis os dot listdir opening parenthesis single quote C colon backslash backslash single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "id": 494,
+            "text": "max opening parenthesis x dot min opening parenthesis closing parenthesis comma x dot max opening parenthesis closing parenthesis comma key equals abs closing parenthesis"
+        },
+        {
+            "id": 495,
+            "text": "re dot findall opening parenthesis single quote double quote opening parenthesis http dot times question mark closing parenthesis double quote single quote comma s comma re dot MULTILINE or re dot DOTALL closing parenthesis"
+        },
+        {
+            "id": 496,
+            "text": "re dot findall opening parenthesis single quote http colon forward slash forward slash opening bracket xor t closing bracket opening bracket xor s double quote closing bracket plus backslash backslash dot html single quote comma document closing parenthesis"
+        },
+        {
+            "id": 497,
+            "text": "mystring dot replace opening parenthesis single quote single quote comma single quote exclamation mark exclamation mark single quote closing parenthesis dot split opening parenthesis single quote exclamation mark single quote closing parenthesis"
+        },
+        {
+            "id": 498,
+            "text": "open opening parenthesis path comma single quote r single quote closing parenthesis"
+        },
+        {
+            "id": 499,
+            "text": "opening bracket opening bracket sum opening parenthesis item closing parenthesis for item in zip opening parenthesis times items closing parenthesis closing bracket for items in zip opening parenthesis times data closing parenthesis closing bracket"
+        },
+        {
+            "id": 500,
+            "text": "a opening bracket colon comma opening parenthesis np dot newaxis closing parenthesis closing bracket"
         }
     ]
 }

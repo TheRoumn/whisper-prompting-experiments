@@ -1,66 +1,58 @@
 
-def transcribeDataset():
-    pass
+def setupLogging(out_log_level, file_log_level, experiment_name, path_to_root):
+    """This function sets up logging for the experiment to save all experiment logs to a file and to print them to the console."""
+    import logging
+    from datetime import datetime
+    from sys import stdout
+    time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
-def evaluateResults():
-    pass
+    logger = logging.getLogger('notebook')
+    logger.setLevel(min(out_log_level, file_log_level))
 
-WhisperModelCtorArgs = [
-'model_size_or_path',
-'device',
-'device_index',
-'compute_type',
-'cpu_threads',
-'num_workers',
-'download_root',
-'local_files_only',
-'files',
-]
+    formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+    ch = logging.StreamHandler(stdout)
+    fh = logging.FileHandler(path_to_root + f'./experiments/logs/{experiment_name}-{time}.log')
+    ch.setLevel(out_log_level)
+    fh.setLevel(file_log_level)
 
-WhisperModelTranscribeArgs = [
-"audio",
-"language",
-"task",
-"beam_size",
-"best_of",
-"patience",
-"length_penalty",
-"repetition_penalty",
-"no_repeat_ngram_size",
-"temperature",
-"compression_ratio_threshold",
-"log_prob_threshold",
-"no_speech_threshold",
-"condition_on_previous_text",
-"prompt_reset_on_temperature",
-"initial_prompt",
-"prefix",
-"suppress_blank",
-"suppress_tokens",
-"without_timestamps",
-"max_initial_timestamp",
-"word_timestamps",
-"prepend_punctuations",
-"append_punctuations",
-"vad_filter",
-"vad_parameters",
-"max_new_tokens",
-"chunk_length",
-"clip_timestamps",
-"hallucination_silence_threshold",
-"hotwords",
-"language_detection_threshold",
-"language_detection_segments"
-]
+    ch.setFormatter(formatter)
+    fh.setFormatter(formatter)
 
-formatting_dict_available_variables = [
-'model',
-'dataset',
-'name',
-'id',
-'date',
-'experiments'
-]
+    logger.addHandler(ch)
+    logger.addHandler(fh)
 
-python_keywords = "False, await, else, import, pass, None, break, except, in, raise, True, class, finally, is, return, and, continue, for, lambda, try, as, def, from, nonlocal, while, assert, del, global, not, with async, elif, if, or, yield".split(", ")
+    return logger
 
+class TextNormalizer:
+    """This class is used to normalize the text data to achieve better results when calculating the similarity between the texts."""
+    def __init__(self, tokenizer = None, detokenizer = None):
+        from sacremoses import MosesTokenizer, MosesDetokenizer
+        self.tokenizer = tokenizer or MosesTokenizer(lang='en')
+        self.detokenizer = detokenizer or MosesDetokenizer(lang='en')
+            
+    @staticmethod
+    def identity(tokens: list[str]):
+        return tokens
+    
+    @staticmethod
+    def lower_tokens(tokens: list[str]):
+        return [token.lower() for token in tokens]
+
+    @staticmethod
+    def filter_empty(tokens: list[str]):
+        return [token for token in tokens if token.strip() != '']
+
+    @staticmethod
+    def filter_punctuation(tokens: list[str]):
+        return [token for token in tokens if token not in set(list('.,!?'))]
+
+    def __call__(self, text : str, transforms:list[str] = ['lower_tokens', 'filter_empty', 'filter_punctuation']):
+        tokens = self.tokenizer.tokenize(text)
+        tokens = self.formatting_pipeline(tokens, transforms)
+        result = self.detokenizer.detokenize(tokens)
+        return result
+
+    def formatting_pipeline(self, tokens: list[str] | str, transforms):
+        for transform in transforms:
+            tokens = getattr(self, f'{transform}', self.identity)(tokens)
+        return tokens
