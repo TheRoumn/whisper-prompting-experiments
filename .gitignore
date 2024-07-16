@@ -165,4 +165,5 @@ utils/whisper_models/
 **/**_env
 experiments/results/**
 experiments/logs/**
-dataset/
+/dataset/**
+!.devcontainer/**
