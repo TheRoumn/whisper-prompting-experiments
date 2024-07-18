@@ -1,0 +1,1264 @@
+{
+    "model_size": "medium.en",
+    "dataset_part": "tts_conala_dataset",
+    "results": [
+        {
+            "expected": "sum opening parenthesis d times ten times times i for i comma d in enumerate opening parenthesis x opening bracket colon colon minus one closing bracket closing parenthesis closing parenthesis",
+            "predicted": "sum opening parenthesis d times 10 times times i for i d in enumerate opening parenthesis opening bracket colon colon minus 1 closing bracket closing parenthesis closing parenthesis",
+            "wer": 0.13333333333333333
+        },
+        {
+            "expected": "r equals int opening parenthesis single quote single quote dot join opening parenthesis map opening parenthesis str comma x closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "are equals and opening parenthesis single quote single quote dot join opening parenthesis map opening parenthesis str comma x closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.08
+        },
+        {
+            "expected": "datetime dot strptime opening parenthesis single quote two thousand and ten minus eleven minus thirteen ten colon thirty-three colon fifty-four dot two hundred and twenty-seven thousand eight hundred and six single quote comma single quote percent y minus percent m minus percent d percent h colon percent m colon percent s dot percent f single quote closing parenthesis",
+            "predicted": "datetime dot strip time opening parenthesis single quote 2010 minus 11 minus 13 10 colon 30 3 colon 50 4 dot 220 7,000 806 single quote percent ims percent d minus percent d percent a colon percent and colon",
+            "wer": 0.6724137931034483
+        },
+        {
+            "expected": "opening bracket opening parenthesis i comma sum opening parenthesis j closing parenthesis forward slash len opening parenthesis j closing parenthesis closing parenthesis for i comma j in list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing bracket",
+            "predicted": "opening bracket opening parenthesis closing parenthesis closing parenthesis closing",
+            "wer": 0.7804878048780488
+        },
+        {
+            "expected": "zip opening parenthesis opening bracket one comma two closing bracket comma opening bracket three comma four closing bracket closing parenthesis",
+            "predicted": "zip opening parenthesis opening bracket 1,2 closing bracket opening bracket 3,4",
+            "wer": 0.55
+        },
+        {
+            "expected": "opening bracket single quote hello opening curly zero closing curly single quote dot format opening parenthesis i closing parenthesis for i in a closing bracket",
+            "predicted": "opening bracket single quote hello opening curly zero closing curly single quote dot format opening parenthesis",
+            "wer": 0.36
+        },
+        {
+            "expected": "re dot sub opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark backslash backslash s closing parenthesis opening parenthesis opening parenthesis backslash backslash s plus closing parenthesis opening parenthesis question mark colon backslash backslash s plus backslash backslash two closing parenthesis closing parenthesis",
+            "predicted": "redot sub opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark backslash backslash parenthesis opening parenthesis opening parenthesis opening parenthesis opening parenthesis opening parenthesis question mark colon backslash backslash backslash backslash backslash two closing parenthesis closing parenthesis",
+            "wer": 0.2391304347826087
+        },
+        {
+            "expected": "df dot div opening parenthesis df dot sum opening parenthesis axis equals one closing parenthesis comma axis equals zero closing parenthesis",
+            "predicted": "def.div opening parenthesis def.sum opening parenthesis axis equals 1 closing parenthesis comma axis equals 0 closing parenthesis",
+            "wer": 0.38095238095238093
+        },
+        {
+            "expected": "map opening parenthesis lambda t colon opening parenthesis t opening bracket one closing bracket comma t opening bracket zero closing bracket closing parenthesis comma mylist closing parenthesis",
+            "predicted": "map opening parenthesis lambda t colon opening parenthesis t opening bracket 1 closing bracket comma t opening bracket 0 closing bracket closing parenthesis comma",
+            "wer": 0.18518518518518517
+        },
+        {
+            "expected": "opening bracket opening parenthesis t opening bracket one closing bracket comma t opening bracket zero closing bracket closing parenthesis for t in mylist closing bracket",
+            "predicted": "opening bracket opening parenthesis t opening bracket one closing bracket comma t opening bracket zero closing parenthesis for t in my list closing bracket",
+            "wer": 0.16
+        },
+        {
+            "expected": "driver dot find underscore element underscore by underscore xpath opening parenthesis double quote forward slash forward slash p opening bracket at id comma single quote one single quote closing bracket forward slash following minus sibling colon colon p double quote closing parenthesis",
+            "predicted": "driver find underscore element underscore by underscore xpath opening parenthesis quote forward slash forward slash p opening bracket edit comma single quote one single quote closing bracket forward slash following minus sibling colon colon colon p double quote closing parenthesis",
+            "wer": 0.11904761904761904
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote backslash backslash opening bracket opening bracket xor backslash backslash closing bracket closing bracket times backslash backslash closing bracket or backslash backslash opening parenthesis opening bracket xor backslash backslash closing parenthesis closing bracket times backslash backslash closing parenthesis",
+            "predicted": "redot final opening parenthesis single quote backslash backslash backslash opening bracket",
+            "wer": 0.7954545454545454
+        },
+        {
+            "expected": "print opening parenthesis list opening parenthesis itertools dot combinations opening parenthesis opening curly one comma two comma three comma four closing curly comma three closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis list opening parenthesis itertools dot combinations opening parenthesis opening curly 1 2 4 closing curly 3 closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.3
+        },
+        {
+            "expected": "df opening bracket opening bracket single quote hour single quote comma single quote weekday single quote comma single quote weeknum single quote closing bracket closing bracket equals df dot apply opening parenthesis lambdafunc comma axis equals one closing parenthesis",
+            "predicted": "f opening bracket opening bracket single quote hour single quote comma single quote weekday single quote comma single quote weeknum single quote closing bracket closing bracket equals def def i opening parenthesis lambda func comma axis equals 1 closing parenthesis",
+            "wer": 0.1794871794871795
+        },
+        {
+            "expected": "soup dot find underscore all opening parenthesis single quote a single quote comma string equals single quote elsie single quote closing parenthesis",
+            "predicted": "soup.find underscore all opening parenthesis single quote a single quote comma string equals single quote lc single quote closing parenthesis",
+            "wer": 0.18181818181818182
+        },
+        {
+            "expected": "my underscore datetime dot strftime opening parenthesis single quote percent b percent d comma percent y single quote closing parenthesis",
+            "predicted": "my underscore date time dot strf time opening parenthesis single quote person b person d comma person i single quote closing parenthesis",
+            "wer": 0.4
+        },
+        {
+            "expected": "int opening parenthesis single quote single quote dot join opening parenthesis c for c in s if c dot isdigit opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "in opening parenthesis single quote single quote dot join opening parenthesis c",
+            "wer": 0.6071428571428571
+        },
+        {
+            "expected": "dic opening bracket single quote test single quote closing bracket dot update opening parenthesis opening curly single quote class single quote colon opening curly single quote section single quote colon five closing curly closing curly closing parenthesis",
+            "predicted": "dick opening bracket single quote test single quote closing bracket dot update opening parenthesis opening curly single quote class single quote colon opening curly single quote section single quote colon five closing curly closing curly closing parenthesis",
+            "wer": 0.02702702702702703
+        },
+        {
+            "expected": "dict opening parenthesis map opening parenthesis int comma x dot split opening parenthesis single quote colon single quote closing parenthesis closing parenthesis for x in s dot split opening parenthesis single quote comma single quote closing parenthesis closing parenthesis",
+            "predicted": "dict opening parenthesis map opening parenthesis and comma x dot split opening parenthesis single quote colon single quote closing parenthesis closing parenthesis for x in s opening parenthesis single quote closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.15384615384615385
+        },
+        {
+            "expected": "driver dot find underscore element underscore by underscore xpath opening parenthesis double quote forward slash forward slash div opening bracket at id equals single quote a single quote closing bracket forward slash forward slash a opening bracket at class equals single quote click single quote",
+            "predicted": "next driver dot find underscore element underscore by underscore xpath opening parenthesis double quote forward slash forward slash div opening bracket at it equals single quote a single quote closing bracket forward slash opening bracket at class equals single quote click single quote",
+            "wer": 0.1111111111111111
+        },
+        {
+            "expected": "np dot where opening parenthesis opening parenthesis vals equals equals opening parenthesis zero comma one closing parenthesis closing parenthesis dot all opening parenthesis axis equals one closing parenthesis closing parenthesis",
+            "predicted": "imp where opening parenthesis opening parenthesis vols equals equals opening parenthesis zero comma one closing parenthesis closing parenthesis dot all opening parenthesis axis equals one closing parenthesis closing parenthesis dot all opening parenthesis axis equals one closing parenthesis closing parenthesis",
+            "wer": 0.4666666666666667
+        },
+        {
+            "expected": "somemodel dot objects dot filter opening parenthesis id equals id closing parenthesis dot delete opening parenthesis closing parenthesis",
+            "predicted": "sum model dot objects dot filter opening parenthesis it equals it closing parenthesis dot delete opening parenthesis closing parenthesis",
+            "wer": 0.2222222222222222
+        },
+        {
+            "expected": "dict opening parenthesis opening bracket opening bracket single quote two single quote comma two closing bracket comma opening bracket single quote one single quote comma one closing bracket closing bracket closing parenthesis",
+            "predicted": "dict opening parenthesis opening bracket opening bracket single quote two single quote comma two closing bracket comma opening bracket single quote one single quote comma one closing bracket closing parenthesis",
+            "wer": 0.0625
+        },
+        {
+            "expected": "dict opening parenthesis zip opening parenthesis l opening bracket colon colon two closing bracket comma l opening bracket one colon colon two closing bracket closing parenthesis closing parenthesis",
+            "predicted": "dict opening parenthesis opening parenthesis lopening bracket colon colon 2 closing bracket comma lopening bracket 1 colon colon 2 closing bracket closing parenthesis closing parenthesis",
+            "wer": 0.2857142857142857
+        },
+        {
+            "expected": "gravity equals nine dot eight",
+            "predicted": "gravity equals 9.8",
+            "wer": 0.6
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote opening parenthesis opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket a minus z closing bracket closing parenthesis closing parenthesis single quote comma single quote 20m10000n80m single quote closing parenthesis",
+            "predicted": "redot final opening parenthesis single quote opening parenthesis opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket a minus z closing parenthesis closing parenthesis single quote comma single quote common single quote closing parenthesis",
+            "wer": 0.13636363636363635
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote opening parenthesis opening bracket zero minus nine closing bracket plus or opening bracket a minus z closing bracket closing parenthesis single quote comma single quote 20m10000n80m single quote closing parenthesis",
+            "predicted": "re dot final opening parenthesis single quote opening parenthesis a minus as a closing bracket closing parenthesis single quote comma single quote",
+            "wer": 0.4864864864864865
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket a minus z closing bracket closing parenthesis single quote comma single quote 20m10000n80m single quote closing parenthesis",
+            "predicted": "redot findl opening parenthesis single quote opening parenthesis opening bracket zero minus nine closing bracket plus closing parenthesis opening parenthesis opening bracket",
+            "wer": 0.5
+        },
+        {
+            "expected": "re dot compile opening parenthesis single quote backslash backslash w plus single quote closing parenthesis dot findall opening parenthesis single quote hello world comma my name is dot dot dot james the 2nd exclamation mark single quote closing parenthesis",
+            "predicted": "redot compile opening parenthesis single quote backslash backslash double plus single quote closing parenthesis dot fundel opening parenthesis single quote hello world comma my name is dot dot james the and exclamation mark single quote closing parenthesis",
+            "wer": 0.15384615384615385
+        },
+        {
+            "expected": "datetime dot datetime dot strptime opening parenthesis single quote three colon fifty-five single quote comma single quote percent h colon percent m single quote closing parenthesis dot time opening parenthesis closing parenthesis",
+            "predicted": "datetime.datetime. strip time opening parenthesis single quote three colon fifty five single quote person e colon person m single quote closing parenthesis opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.53125
+        },
+        {
+            "expected": "requests dot get opening parenthesis single quote https colon forward slash forward slash www dot reporo dot com forward slash single quote comma verify equals false closing parenthesis",
+            "predicted": "requests.get opening parenthesis single quote hats colon forward slash forward slash we.reporo.com forward slash single quote comma verify equals false closing parenthesis",
+            "wer": 0.32142857142857145
+        },
+        {
+            "expected": "a opening bracket a exclamation mark equals zero closing bracket",
+            "predicted": "a opening bracket exclamation mark equals zero closing bracket",
+            "wer": 0.1
+        },
+        {
+            "expected": "new underscore dict equals opening curly k colon v for k comma v in zip opening parenthesis keys comma values closing parenthesis closing curly",
+            "predicted": "new underscore dict equals opening curly k colon v for k comma v in zip opening parenthesis keys comma values closing parenthesis closing curly",
+            "wer": 0.0
+        },
+        {
+            "expected": "dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in zip opening parenthesis keys comma values closing parenthesis closing parenthesis",
+            "predicted": "dict opening parenthesis opening parenthesis key comma v closing parenthesis for key",
+            "wer": 0.6
+        },
+        {
+            "expected": "dict opening parenthesis opening bracket opening parenthesis k comma v closing parenthesis for k comma v in zip opening parenthesis keys comma values closing parenthesis closing bracket closing parenthesis",
+            "predicted": "dict opening parenthesis opening bracket opening parenthesis key comma v. for comma v in zip opening parenthesis keys comma values closing parenthesis closing bracket closing parenthesis comma values closing parenthesis closing bracket closing parenthesis",
+            "wer": 0.4482758620689655
+        },
+        {
+            "expected": "m equals re dot search opening parenthesis single quote backslash backslash opening bracket opening parenthesis backslash backslash w plus closing parenthesis backslash backslash closing bracket single quote comma s closing parenthesis",
+            "predicted": "m equals re dot search opening parenthesis single quote backslash backslash backslash opening parenthesis backslash backslash closing parenthesis backslash backslash closing bracket single quote comma s closing parenthesis",
+            "wer": 0.12903225806451613
+        },
+        {
+            "expected": "s dot setsockopt opening parenthesis sol underscore socket comma so underscore reuseaddr comma one closing parenthesis",
+            "predicted": "as dot sets a copt opening parenthesis sol underscore socket comma sol underscore",
+            "wer": 0.625
+        },
+        {
+            "expected": "list3 equals opening bracket opening parenthesis a plus b closing parenthesis for a comma b in zip opening parenthesis list1 comma list2 closing parenthesis closing bracket",
+            "predicted": "list equals opening bracket opening parenthesis a plus b closing parenthesis for a comma b and zip opening parenthesis list comma list closing parenthesis closing bracket",
+            "wer": 0.15384615384615385
+        },
+        {
+            "expected": "opening bracket ord opening parenthesis c closing parenthesis for c in s dot decode opening parenthesis single quote hex single quote closing parenthesis closing bracket",
+            "predicted": "opening bracket or at opening parenthesis c closing parenthesis for c and s dot decode opening parenthesis single quote closing parenthesis closing bracket",
+            "wer": 0.24
+        },
+        {
+            "expected": "print opening parenthesis sorted opening parenthesis student underscore tuples comma key equals lambda t colon opening parenthesis minus t opening bracket two closing bracket comma t opening bracket zero closing bracket closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis sorted opening parenthesis student underscore tuples",
+            "wer": 0.7567567567567568
+        },
+        {
+            "expected": "opening bracket y for x in range opening parenthesis three closing parenthesis for y in opening bracket x comma x closing bracket closing bracket",
+            "predicted": "opening bracket e4x in range opening parenthesis 3 closing parenthesis 4e in opening bracket",
+            "wer": 0.5416666666666666
+        },
+        {
+            "expected": "txt equals open opening parenthesis single quote file dot txt single quote closing parenthesis dot read opening parenthesis closing parenthesis",
+            "predicted": "text equals open opening parenthesis single quote file dot text single quote closing parenthesis dot read opening parenthesis closing parenthesis",
+            "wer": 0.1
+        },
+        {
+            "expected": "mylist opening bracket colon closing bracket equals opening bracket opening parenthesis x forward slash myint closing parenthesis for x in mylist closing bracket",
+            "predicted": "mylist opening bracket colon closing bracket equals opening bracket opening parenthesis x forward slash my int closing parenthesis for x in mylist closing bracket",
+            "wer": 0.08695652173913043
+        },
+        {
+            "expected": "double quote double quote double quote name colon opening curly zero opening bracket person dot name closing bracket closing curly double quote double quote double quote dot format opening parenthesis opening curly single quote person dot name single quote colon single quote joe single quote closing curly closing parenthesis",
+            "predicted": "double quote double quote name colin opening curly zero opening bracket person dot name closing curly double quote double quote double quote double quote double quote dot format opening parenthesis opening curly single quote person dot name single quote colin single quote joe",
+            "wer": 0.30612244897959184
+        },
+        {
+            "expected": "df dot replace opening parenthesis single quote single quote comma single quote underscore single quote comma regex equals true closing parenthesis",
+            "predicted": "def dot replace opening parenthesis single quote single quote comma single quote underscore single quote comma rejects equals true closing parenthesis",
+            "wer": 0.09523809523809523
+        },
+        {
+            "expected": "datetime dot datetime dot combine opening parenthesis my underscore date comma datetime dot time dot min closing parenthesis",
+            "predicted": "datetime dot datetime dot combine opening parenthesis my underscore date comma datetime dot time dot min closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "tst2 equals str opening parenthesis tst closing parenthesis",
+            "predicted": "test equals stropening parenthesis to closing parenthesis",
+            "wer": 0.5
+        },
+        {
+            "expected": "time dot ctime opening parenthesis os dot path dot getmtime opening parenthesis file closing parenthesis closing parenthesis",
+            "predicted": "time.time opening parenthesis os.path. .gettime opening parenthesis file closing parenthesis closing parenthesis",
+            "wer": 0.47058823529411764
+        },
+        {
+            "expected": "time dot ctime opening parenthesis os dot path dot getctime opening parenthesis file closing parenthesis closing parenthesis",
+            "predicted": "time.time opening parenthesis os.path .gettime opening parenthesis file closing parenthesis closing parenthesis",
+            "wer": 0.47058823529411764
+        },
+        {
+            "expected": "t equals os dot path dot getmtime opening parenthesis filename closing parenthesis",
+            "predicted": "t equals as dot path dot get in time opening parenthesis file name closing parenthesis",
+            "wer": 0.5
+        },
+        {
+            "expected": "os dot path dot getmtime opening parenthesis path closing parenthesis",
+            "predicted": "os.path.getintime opening parenthesis path closing parenthesis",
+            "wer": 0.5
+        },
+        {
+            "expected": "print opening parenthesis opening parenthesis single quote last modified colon percent s single quote percent time dot ctime opening parenthesis os dot path dot getmtime opening parenthesis file closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis opening parenthesis single quote last modified colon percent s single quote percent time",
+            "wer": 0.5555555555555556
+        },
+        {
+            "expected": "print opening parenthesis opening parenthesis single quote created colon percent s single quote percent time dot ctime opening parenthesis os dot path dot getctime opening parenthesis file closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis opening parenthesis single quote created colon percent a single quote percent time",
+            "wer": 0.6
+        },
+        {
+            "expected": "return os dot path dot getctime opening parenthesis path underscore to underscore file closing parenthesis",
+            "predicted": "return as .path .gettime opening parenthesis path underscore to underscore file closing parenthesis",
+            "wer": 0.3333333333333333
+        },
+        {
+            "expected": "os dot system opening parenthesis single quote taskkill forward slash f forward slash im firefox dot exe single quote closing parenthesis",
+            "predicted": "as dot system opening parenthesis single quote taskill forward slash f forward slash mfirefox dot x single quote closing parenthesis",
+            "wer": 0.23809523809523808
+        },
+        {
+            "expected": "return opening parenthesis x dot group opening parenthesis zero closing parenthesis for x in re dot finditer opening parenthesis double quote opening bracket a minus za minus z single quote closing bracket plus double quote comma string closing parenthesis closing parenthesis",
+            "predicted": "return opening parenthesis x shoes dot re dot thinder opening parenthesis double quote opening bracket a minus the minus as single quote closing bracket plus double quote comma string closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.4146341463414634
+        },
+        {
+            "expected": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis opening bracket single quote percent dot 2f single quote closing bracket times len opening parenthesis x closing parenthesis closing parenthesis",
+            "predicted": "double quote double quote comma double quote double quote double quote dot join opening parenthesis",
+            "wer": 0.5945945945945946
+        },
+        {
+            "expected": "print opening parenthesis re dot match opening parenthesis single quote opening parenthesis backslash backslash d plus opening parenthesis backslash backslash dot backslash backslash d plus closing parenthesis question mark closing parenthesis single quote comma single quote three thousand four hundred and thirty-four dot thirty-five thousand three hundred and fifty-three single quote closing parenthesis dot group opening parenthesis one",
+            "predicted": "print opening parenthesis re match opening parenthesis single quote opening parenthesis closing parenthesis",
+            "wer": 0.7758620689655172
+        },
+        {
+            "expected": "df opening bracket single quote name single quote closing bracket dot str dot replace opening parenthesis single quote backslash backslash opening parenthesis dot times backslash backslash closing parenthesis single quote comma single quote single quote closing parenthesis",
+            "predicted": "def opening bracket single quote name single quote closing bracket dot str dot replace opening parenthesis single quote backslash backslash opening parenthesis dot times backslash backslash closing parenthesis single quote single quote single quote closing parenthesis",
+            "wer": 0.05405405405405406
+        },
+        {
+            "expected": "result equals opening bracket x for x in list underscore a if x opening bracket zero closing bracket in list underscore b closing bracket",
+            "predicted": "result equals opening bracket x for x in list underscore if x opening bracket 0 closing bracket in list underscore b closing bracket",
+            "wer": 0.08333333333333333
+        },
+        {
+            "expected": "print opening parenthesis opening bracket single quote single quote dot join opening parenthesis a closing parenthesis for a in combinations opening parenthesis opening bracket single quote hel single quote comma single quote lo single quote comma single quote bye single quote closing bracket comma two closing parenthesis closing bracket",
+            "predicted": "print opening parenthesis opening bracket single quote single quote",
+            "wer": 0.8163265306122449
+        },
+        {
+            "expected": "opening bracket x for x in li if single quote ar single quote in x opening bracket two closing bracket closing bracket",
+            "predicted": "opening brackets for x and y if single quote are single quote in x opening bracket to closing",
+            "wer": 0.4090909090909091
+        },
+        {
+            "expected": "unsorted underscore list dot sort opening parenthesis key equals lambda x colon x opening bracket three closing bracket closing parenthesis",
+            "predicted": "unsorted underscore list dot sort opening parenthesis key equals lambda x colon 3 closing bracket closing parenthesis lambda x colon x opening bracket 3 closing bracket closing parenthesis",
+            "wer": 0.45
+        },
+        {
+            "expected": "logging dot info opening parenthesis single quote test single quote closing parenthesis",
+            "predicted": "logging.info opening parenthesis single quote test single quote closing parenthesis",
+            "wer": 0.25
+        },
+        {
+            "expected": "fig dot add underscore subplot opening parenthesis one comma one comma one closing parenthesis",
+            "predicted": "fig add underscore subplot opening parenthesis one comma one comma one closing parenthesis",
+            "wer": 0.07142857142857142
+        },
+        {
+            "expected": "sorted opening parenthesis list opening parenthesis x dot items opening parenthesis closing parenthesis closing parenthesis comma key equals operator dot itemgetter opening parenthesis one closing parenthesis closing parenthesis",
+            "predicted": "sorted opening parenthesis list opening parenthesis x.items opening parenthesis",
+            "wer": 0.7142857142857143
+        },
+        {
+            "expected": "sorted opening parenthesis dict1 comma key equals dict1 dot get closing parenthesis",
+            "predicted": "sorted opening parenthesis dict comma key equals dict dot get closing parenthesis",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "sorted opening parenthesis d comma key equals d dot get comma reverse equals true closing parenthesis",
+            "predicted": "sorted opening parenthesis d comma key equals d dot get comma reverse equals true closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals opening parenthesis lambda x colon x opening bracket one closing bracket closing parenthesis closing parenthesis",
+            "predicted": "sorted opening parenthesis list opening parenthesis d.items opening parenthesis closing parenthesis comma key equals opening parenthesis",
+            "wer": 0.5454545454545454
+        },
+        {
+            "expected": "np dot einsum opening parenthesis single quote ijk comma ikl minus closing angle ijl single quote comma a comma b closing parenthesis",
+            "predicted": "int ints opening parenthesis single quote ig comma acal minus closing angle isle single quote comma a comma b closing parenthesis",
+            "wer": 0.2727272727272727
+        },
+        {
+            "expected": "print opening parenthesis single quote i have colon opening curly zero dot price closing curly single quote dot format opening parenthesis card closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis single quote i have colon opening curly zero dot price closing curly single quote dot format opening parenthesis card closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.07692307692307693
+        },
+        {
+            "expected": "f dot write opening parenthesis single quote data for class a backslash n single quote closing parenthesis",
+            "predicted": "f.write opening parenthesis single quote data for class a backslash and single quote closing parenthesis",
+            "wer": 0.23529411764705882
+        },
+        {
+            "expected": "a equals a opening bracket minus one colon closing bracket plus a opening bracket colon minus one closing bracket",
+            "predicted": "it equals opening bracket minus one colon closing bracket plus a opening bracket colon minus one closing bracket",
+            "wer": 0.10526315789473684
+        },
+        {
+            "expected": "datetimevariable dot strftime opening parenthesis single quote percent y minus percent m minus percent d single quote closing parenthesis",
+            "predicted": "datetime a variable dot strftime opening parenthesis single quote percent minus percent d single quote closing parenthesis",
+            "wer": 0.3684210526315789
+        },
+        {
+            "expected": "mixed dot replace opening parenthesis single quote backslash r backslash n single quote comma single quote backslash n single quote closing parenthesis dot replace opening parenthesis single quote backslash r single quote comma single quote backslash n single quote closing parenthesis",
+            "predicted": "mix replace opening parenthesis single quote backslash or backslash in single quote",
+            "wer": 0.7804878048780488
+        },
+        {
+            "expected": "os dot path dot expanduser opening parenthesis single quote not user single quote closing parenthesis",
+            "predicted": "os.path.expenduser opening parenthesis single quote not user single quote closing parenthesis",
+            "wer": 0.3333333333333333
+        },
+        {
+            "expected": "t equals opening bracket l opening bracket i closing bracket for i in idx closing bracket",
+            "predicted": "equals opening bracket l opening bracket i closing bracket for i and x closing bracket",
+            "wer": 0.1875
+        },
+        {
+            "expected": "words equals open opening parenthesis single quote myfile single quote closing parenthesis dot read opening parenthesis closing parenthesis dot split opening parenthesis closing parenthesis",
+            "predicted": "words equals open opening parenthesis single quote my file single quote closing parenthesis dot read opening parenthesis closing parenthesis dot split opening parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "opening bracket opening bracket sum opening parenthesis opening bracket x opening bracket one closing bracket for x in i closing bracket closing parenthesis closing bracket for i in data closing bracket",
+            "predicted": "opening bracket opening bracket sum opening parenthesis opening bracket one closing bracket for x in i closing bracket closing parenthesis closing bracket for i in data closing bracket",
+            "wer": 0.0967741935483871
+        },
+        {
+            "expected": "opening bracket sum opening parenthesis opening bracket x opening bracket one closing bracket for x in i closing bracket closing parenthesis for i in data closing bracket",
+            "predicted": "opening bracket sum opening parenthesis opening bracket one closing bracket closing parenthesis for i in data closing bracket for i closing bracket for i closing bracket",
+            "wer": 0.4074074074074074
+        },
+        {
+            "expected": "article dot objects dot annotate opening parenthesis like underscore count equals count opening parenthesis single quote likes single quote closing parenthesis closing parenthesis dot order underscore by opening parenthesis single quote minus like underscore count single quote closing parenthesis",
+            "predicted": "article.objects.enotate () like underscore count equals count opening parenthesis like closing parenthesis closing parenthesis .orderunderscore by opening parenthesis quote minus like count closing parenthesis",
+            "wer": 0.48717948717948717
+        },
+        {
+            "expected": "today equals datetime dot datetime dot utcnow opening parenthesis closing parenthesis dot date opening parenthesis closing parenthesis",
+            "predicted": "today equals date time dot date time dot acknowledge opening parenthesis closing parenthesis dot date opening parenthesis closing parenthesis",
+            "wer": 0.29411764705882354
+        },
+        {
+            "expected": "opening bracket opening parenthesis a times b closing parenthesis for a comma b in zip opening parenthesis lista comma listb closing parenthesis closing bracket",
+            "predicted": "opening bracket opening parenthesis a times b closing parenthesis for a comma b in zip opening parenthesis list a comma list of closing parenthesis closing bracket",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote opening parenthesis question mark colon colon or semicolon or equals closing parenthesis opening parenthesis question mark colon minus closing parenthesis question mark opening parenthesis question mark colon backslash backslash closing parenthesis or backslash backslash opening parenthesis or d",
+            "predicted": "redot final opening parenthesis single quote opening parenthesis question mark slash",
+            "wer": 0.8222222222222222
+        },
+        {
+            "expected": "re dot match opening parenthesis single quote opening bracket colon semicolon closing bracket opening bracket closing parenthesis opening parenthesis closing bracket opening parenthesis question mark exclamation mark opening bracket closing parenthesis opening parenthesis closing bracket closing parenthesis single quote comma str closing parenthesis",
+            "predicted": "redot match opening parenthesis single quote opening bracket colon semicolon closing bracket opening bracket",
+            "wer": 0.6976744186046512
+        },
+        {
+            "expected": "json underscore string equals json dot dumps opening parenthesis opening bracket ob dot underscore underscore dict underscore underscore for ob in list underscore name closing bracket closing parenthesis",
+            "predicted": "gen. .dumps opening parenthesis opening bracket ob. deterioration flag located",
+            "wer": 0.8571428571428571
+        },
+        {
+            "expected": "listofzeros equals opening bracket zero closing bracket times n",
+            "predicted": "listosauros equals opening bracket zero closing bracket times",
+            "wer": 0.2222222222222222
+        },
+        {
+            "expected": "stringnamehere dot decode opening parenthesis single quote utf minus eight single quote comma single quote ignore single quote closing parenthesis",
+            "predicted": "string name here dot decode opening parenthesis single quote at minus 8 single quote comma single quote ignore single quote closing parenthesis",
+            "wer": 0.25
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote opening parenthesis opening parenthesis question mark colon a or b or c closing parenthesis d closing parenthesis single quote comma single quote bde single quote closing parenthesis",
+            "predicted": "redot findl opening parenthesis single quote opening parenthesis opening parenthesis question mark colon a or b or c closing parenthesis d closing parenthesis single quote comma single quote comma single quote closing parenthesis",
+            "wer": 0.11764705882352941
+        },
+        {
+            "expected": "dic dot setdefault opening parenthesis key comma opening bracket closing bracket closing parenthesis dot append opening parenthesis value closing parenthesis",
+            "predicted": "dick.setafault opening parenthesis key comma opening bracket closing bracket closing parenthesis .append opening parenthesis value closing parenthesis",
+            "wer": 0.25
+        },
+        {
+            "expected": "a opening bracket np dot argmin opening parenthesis a opening bracket colon comma opening parenthesis one closing parenthesis closing bracket closing parenthesis closing bracket",
+            "predicted": "opening bracket nip dot argmin opening parenthesis opening bracket colon comma opening parenthesis one closing parenthesis closing bracket closing parenthesis closing bracket",
+            "wer": 0.125
+        },
+        {
+            "expected": "a dot update opening parenthesis b closing parenthesis",
+            "predicted": "a dot update opening parenthesis b closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "opening bracket opening curly k colon v for k comma v in d dot items opening parenthesis closing parenthesis if k exclamation mark equals single quote mykey1 single quote closing curly for d in mylist closing bracket",
+            "predicted": "opening bracket opening curly key colon v for key comma v and dot items opening parenthesis closing parenthesis if k exclamation mark equals single quote mikey single quote closing curly for d in my list closing bracket",
+            "wer": 0.1891891891891892
+        },
+        {
+            "expected": "opening bracket dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in d dot items opening parenthesis closing parenthesis if k exclamation mark equals single quote mykey1 single quote closing parenthesis for d in mylist closing bracket",
+            "predicted": "opening bracket dict opening parenthesis opening parenthesis key comma v closing parenthesis for key comma v in dat items opening parenthesis closing parenthesis if key exclamation mark equals single quote mykey single quote closing parenthesis for d in mylist closing bracket bracket in mylist closing bracket",
+            "wer": 0.2619047619047619
+        },
+        {
+            "expected": "numpy dot random dot random opening parenthesis opening parenthesis three comma three closing parenthesis closing parenthesis",
+            "predicted": "numpy dot random dot random opening parenthesis opening parenthesis 3 comma 3 closing parenthesis",
+            "wer": 0.25
+        },
+        {
+            "expected": "df opening bracket single quote c single quote closing bracket equals df opening bracket single quote a single quote closing bracket plus df opening bracket single quote b single quote closing bracket",
+            "predicted": "",
+            "wer": 1.0
+        },
+        {
+            "expected": "opening bracket value for key comma value in list opening parenthesis programs dot items opening parenthesis closing parenthesis closing parenthesis if single quote new york single quote in key dot lower opening parenthesis closing parenthesis closing bracket",
+            "predicted": "opening bracket value for key comma value in list opening parenthesis programs",
+            "wer": 0.6756756756756757
+        },
+        {
+            "expected": "sys dot path dot append opening parenthesis single quote forward slash path forward slash to forward slash main underscore folder single quote closing parenthesis",
+            "predicted": "sys.path. append opening parenthesis single quote forward slash path forward slash to forward slash main underscore folder single quote closing parenthesis",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote backslash backslash d plus opening parenthesis question mark equals opening bracket xor opening bracket closing bracket plus dollar sign closing parenthesis single quote comma s closing parenthesis",
+            "predicted": "redot final opening parenthesis single quote backslash backslash do plus opening parenthesis question mark equals opening bracket xor opening bracket closing bracket closing bracket closing parenthesis single quote comma s closing parenthesis",
+            "wer": 0.20588235294117646
+        },
+        {
+            "expected": "pickle dot load opening parenthesis open opening parenthesis single quote afile single quote comma single quote rb single quote closing parenthesis closing parenthesis",
+            "predicted": "pickle.load opening parenthesis open opening parenthesis single quote a file single quote comma single quote verb single quote closing parenthesis closing parenthesis",
+            "wer": 0.2608695652173913
+        },
+        {
+            "expected": "driver dot find underscore element underscore by underscore xpath opening parenthesis single quote xpath single quote closing parenthesis dot click opening parenthesis closing parenthesis",
+            "predicted": "driver.find _ _ element _ _ by _ _ spath opening parenthesis single quote closing parenthesis .click opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.6666666666666666
+        },
+        {
+            "expected": "ex dot groupby opening parenthesis level equals single quote a single quote closing parenthesis dot agg opening parenthesis lambda x colon x dot index dot get underscore level underscore values opening parenthesis one closing parenthesis dot nunique opening parenthesis closing parenthesis closing parenthesis",
+            "predicted": "x.groupy opening parenthesis level equals single quote. x.groupy closing parenthesis",
+            "wer": 0.8372093023255814
+        },
+        {
+            "expected": "pd dot concat opening parenthesis map opening parenthesis pd dot dataframe comma iter opening parenthesis d dot values opening parenthesis closing parenthesis closing parenthesis closing parenthesis comma keys equals list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis closing parenthesis dot stack opening parenthesis closing parenthesis dot unstack opening parenthesis zero closing parenthesis",
+            "predicted": "d.concat opening parenthesis map opening parenthesis d.dataframe comma iter opening parenthesis d.values opening parenthesis zero closing parenthesis",
+            "wer": 0.75
+        },
+        {
+            "expected": "sum opening parenthesis one for i comma j in zip opening parenthesis a comma b closing parenthesis if i exclamation mark equals j closing parenthesis",
+            "predicted": "sum opening parenthesis 1 4i j and zip opening parenthesis a b closing parenthesis if i exclamation mark equals j closing parenthesis",
+            "wer": 0.24
+        },
+        {
+            "expected": "d equals opening curly opening parenthesis a dot lower opening parenthesis closing parenthesis comma b closing parenthesis colon v for opening parenthesis a comma b closing parenthesis comma v in list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing curly",
+            "predicted": "d equals opening curly opening parenthesis a dot lower opening parenthesis closing parenthesis comma b for opening parenthesis a comma b closing parenthesis comma v in list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing curly",
+            "wer": 0.09090909090909091
+        },
+        {
+            "expected": "list underscore dot sort opening parenthesis key equals lambda x colon opening bracket x opening bracket zero closing bracket comma len opening parenthesis x opening bracket one closing bracket closing parenthesis comma x opening bracket one closing bracket closing bracket closing parenthesis",
+            "predicted": "list underscore dot sort opening parenthesis key equals lambda x colon opening bracket",
+            "wer": 0.6904761904761905
+        },
+        {
+            "expected": "s dot strip opening parenthesis closing parenthesis",
+            "predicted": "as dot strip opening parenthesis closing parenthesis",
+            "wer": 0.14285714285714285
+        },
+        {
+            "expected": "s equals s dot lstrip opening parenthesis closing parenthesis",
+            "predicted": "s equals s dot strip opening parenthesis closing parenthesis",
+            "wer": 0.1111111111111111
+        },
+        {
+            "expected": "s equals s dot rstrip opening parenthesis closing parenthesis",
+            "predicted": "s equals s dot strip opening parenthesis closing parenthesis",
+            "wer": 0.1111111111111111
+        },
+        {
+            "expected": "s equals s dot strip opening parenthesis single quote backslash t backslash n backslash r single quote closing parenthesis",
+            "predicted": "s equals s dot strip opening parenthesis single quote backslash t backslash t backslash and backslash closing parenthesis",
+            "wer": 0.21052631578947367
+        },
+        {
+            "expected": "print opening parenthesis re dot sub opening parenthesis single quote opening bracket backslash backslash s plus closing bracket single quote comma single quote single quote comma s closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis re dot sub opening parenthesis single quote opening bracket backslash backslash closing bracket single quote single quote single quote comma s closing parenthesis closing parenthesis",
+            "wer": 0.0967741935483871
+        },
+        {
+            "expected": "task dot objects dot exclude opening parenthesis prerequisites underscore underscore status underscore underscore in equals opening bracket single quote a single quote comma single quote p single quote comma single quote f single quote closing bracket closing parenthesis",
+            "predicted": "task.objects.exclude opening parenthesis prerequisites underscore underscore status underscore and equals opening bracket single quote a single quote a single quote comma single quote single quote comma single quote closing bracket closing parenthesis",
+            "wer": 0.2894736842105263
+        },
+        {
+            "expected": "root dot configure opening parenthesis background equals single quote black single quote closing parenthesis",
+            "predicted": "root dot configure opening parenthesis background equals single quote black single quote closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "numpy dot array opening parenthesis opening bracket opening parenthesis key comma val closing parenthesis for key comma val in result dot items opening parenthesis closing parenthesis closing bracket comma dtype closing parenthesis",
+            "predicted": "numpy.array opening parenthesis opening bracket opening parenthesis key comma val",
+            "wer": 0.71875
+        },
+        {
+            "expected": "pd dot concat opening parenthesis opening bracket df underscore one comma df underscore two dot sort underscore values opening parenthesis single quote y single quote closing parenthesis closing bracket closing parenthesis",
+            "predicted": "p.concat opening parenthesis opening bracket def underscore 1 def underscore 2.sort underscore values opening parenthesis single quote closing parenthesis closing bracket closing parenthesis single quote closing parenthesis closing parenthesis",
+            "wer": 0.5483870967741935
+        },
+        {
+            "expected": "re dot sub opening parenthesis single quote opening parenthesis dot times closing parenthesis opening angle forward slash div closing angle single quote comma single quote backslash backslash one opening angle forward slash bad closing angle single quote comma s closing parenthesis",
+            "predicted": "redot sub opening parenthesis single quote opening parenthesis dot times closing parenthesis opening angle forward slash diff closing angle single quote comma single quote backslash backslash one opening angle forward slash bad closing angle single quote comma s closing parenthesis",
+            "wer": 0.07317073170731707
+        },
+        {
+            "expected": "print opening parenthesis max opening parenthesis d comma key equals lambda x colon opening parenthesis d opening bracket x closing bracket opening bracket single quote salary single quote closing bracket comma d opening bracket x closing bracket opening bracket single quote bonus single quote",
+            "predicted": "print opening parenthesis max opening parenthesis d key equals lambda x colon opening parenthesis opening bracket closing bracket opening bracket single quote salary single quote closing bracket closing bracket closing bracket opening bracket single quote bonus single quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single quote bonus single",
+            "wer": 3.022727272727273
+        },
+        {
+            "expected": "book dot objects dot filter opening parenthesis author underscore underscore id equals one closing parenthesis dot filter opening parenthesis author underscore underscore id equals two closing parenthesis",
+            "predicted": "book.objects.filter opening parenthesis author underscore underscore it equals 1 closing parenthesis .filter opening parenthesis author underscore underscore it equals 2 closing parenthesis",
+            "wer": 0.4074074074074074
+        },
+        {
+            "expected": "re dot compile opening parenthesis single quote xyz single quote comma re dot ignorecase closing parenthesis dot split opening parenthesis single quote fooxyzbar single quote closing parenthesis",
+            "predicted": "re.compile opening parenthesis single quote s single quote comma re.ignore case closing parenthesis .split opening parenthesis single quote fucks bar single quote closing parenthesis",
+            "wer": 0.4074074074074074
+        },
+        {
+            "expected": "opening bracket sum opening parenthesis map opening parenthesis int comma s closing parenthesis closing parenthesis for s in example dot split opening parenthesis closing parenthesis closing bracket",
+            "predicted": "opening bracket sum opening parenthesis map opening parenthesis and comma s closing parenthesis closing parenthesis for s in example dot split opening parenthesis closing parenthesis closing bracket",
+            "wer": 0.037037037037037035
+        },
+        {
+            "expected": "opening bracket i for i in y if y opening bracket i closing bracket equals equals one closing bracket",
+            "predicted": "opening bracket i for i in i if a opening bracket a closing bracket equals equals one closing bracket",
+            "wer": 0.15789473684210525
+        },
+        {
+            "expected": "c dot decode opening parenthesis single quote unicode underscore escape single quote closing parenthesis",
+            "predicted": "see dot decode opening parenthesis single quote unicode underscore escape single quote closing parenthesis",
+            "wer": 0.07142857142857142
+        },
+        {
+            "expected": "pd dot melt opening parenthesis x comma id underscore vars equals opening bracket single quote farm single quote comma single quote fruit single quote closing bracket comma var underscore name equals single quote year single quote comma value underscore name equals",
+            "predicted": "to dot melt opening parenthesis x comma it underscore vars equals opening bracket single quote farm single quote fruit single quote closing bracket comma var underscore name equals single quote comma value underscore name equals single quote year single quote comma value underscore name equals",
+            "wer": 0.2926829268292683
+        },
+        {
+            "expected": "default underscore data opening bracket single quote item3 single quote closing bracket equals three",
+            "predicted": "default underscore data opening bracket single quote item single quote closing bracket",
+            "wer": 0.21428571428571427
+        },
+        {
+            "expected": "default underscore data dot update opening parenthesis opening curly single quote item3 single quote colon three comma closing curly closing parenthesis",
+            "predicted": "default underscore data dot update opening parenthesis opening curly single quote item single quote column three comma closing curly closing parenthesis",
+            "wer": 0.09523809523809523
+        },
+        {
+            "expected": "default underscore data dot update opening parenthesis opening curly single quote item4 single quote colon four comma single quote item5 single quote colon five comma closing curly closing parenthesis",
+            "predicted": "default underscore data dot update opening parenthesis opening curly single quote item single quote colon four comma single quote item single quote colon five comma closing curly closing parenthesis",
+            "wer": 0.06896551724137931
+        },
+        {
+            "expected": "l opening bracket colon three closing bracket plus l opening bracket minus three colon closing bracket",
+            "predicted": "opening bracket colon 3 closing bracket plus l opening bracket minus 3 colon closing bracket",
+            "wer": 0.1875
+        },
+        {
+            "expected": "df equals df dot reset underscore index opening parenthesis drop equals true closing parenthesis",
+            "predicted": "def equals def def dot reset underscore index opening parenthesis drop equals true closing parenthesis",
+            "wer": 0.21428571428571427
+        },
+        {
+            "expected": "opening bracket a opening bracket x closing bracket dot append opening parenthesis b opening bracket x closing bracket closing parenthesis for x in range opening parenthesis three closing parenthesis closing bracket",
+            "predicted": "opening bracket opening bracket x closing bracket dot append opening parenthesis b opening bracket closing bracket closing parenthesis for x in range opening parenthesis 3 closing parenthesis closing bracket bracket in range opening parenthesis 3 closing parenthesis closing bracket",
+            "wer": 0.41935483870967744
+        },
+        {
+            "expected": "os dot path dot realpath opening parenthesis path closing parenthesis",
+            "predicted": "os.path.realpath opening parenthesis path closing parenthesis",
+            "wer": 0.5
+        },
+        {
+            "expected": "set opening parenthesis l opening bracket zero closing bracket dot f dot items opening parenthesis closing parenthesis closing parenthesis dot issubset opening parenthesis set opening parenthesis a3 dot f dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "set opening parenthesis opening bracket 0 closing bracket dot opening parenthesis",
+            "wer": 0.7435897435897436
+        },
+        {
+            "expected": "zip opening parenthesis times np dot where opening parenthesis a equals equals one closing parenthesis closing parenthesis",
+            "predicted": "zip opening parenthesis times nip dot we're opening parenthesis equals equals one closing parenthesis closing parenthesis",
+            "wer": 0.17647058823529413
+        },
+        {
+            "expected": "np dot where opening parenthesis a equals equals one closing parenthesis",
+            "predicted": "int we're opening parenthesis equals equals one closing parenthesis",
+            "wer": 0.36363636363636365
+        },
+        {
+            "expected": "df dot columns equals df dot columns dot get underscore level underscore values opening parenthesis zero closing parenthesis",
+            "predicted": "def.columns equals def.columns.get underscore level underscore values opening parenthesis zero closing parenthesis",
+            "wer": 0.4444444444444444
+        },
+        {
+            "expected": "x equals scipy dot matrix opening parenthesis opening bracket one comma two comma three closing bracket closing parenthesis dot transpose opening parenthesis closing parenthesis",
+            "predicted": "x equals scipy dot matrix opening parenthesis opening bracket one comma two comma three closing parenthesis dot transpose opening parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.3333333333333333
+        },
+        {
+            "expected": "text equals re dot sub opening parenthesis single quote opening parenthesis backslash backslash bget backslash backslash b closing parenthesis single quote comma single quote backslash backslash one at single quote comma text closing parenthesis",
+            "predicted": "next text equals redot subopening parenthesis single quote opening parenthesis backslash backslash get backslash backslash be closing parenthesis single quote comma single quote backslash backslash one at single quote comma text closing parenthesis",
+            "wer": 0.20588235294117646
+        },
+        {
+            "expected": "np dot array opening parenthesis opening bracket np dot arange opening parenthesis three closing parenthesis comma np dot arange opening parenthesis two comma minus one comma minus one closing parenthesis comma np dot ones opening parenthesis opening parenthesis three comma closing parenthesis closing parenthesis closing bracket closing parenthesis dot min opening parenthesis axis equals",
+            "predicted": "int.aray opening parenthesis opening bracket n damning dot arrange opening parenthesis three closing parenthesis comma dot arrange opening parenthesis two comma minus one comma minus one closing parenthesis comma nam opening parenthesis three comma closing parenthesis closing",
+            "wer": 0.4444444444444444
+        },
+        {
+            "expected": "df opening bracket single quote new underscore col single quote closing bracket equals list opening parenthesis range opening parenthesis one comma len opening parenthesis df closing parenthesis plus one closing parenthesis closing parenthesis",
+            "predicted": "def opening bracket single quote new underscore call single quote closing bracket equals list opening parenthesis range opening parenthesis one comma len opening parenthesis def closing parenthesis one closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.18181818181818182
+        },
+        {
+            "expected": "os dot environ opening bracket single quote debussy single quote closing bracket equals single quote one single quote",
+            "predicted": "as dot environ opening bracket single quote debussy single quote closing bracket equals single quote one single quote",
+            "wer": 0.05555555555555555
+        },
+        {
+            "expected": "print opening parenthesis os dot environ opening bracket single quote debussy single quote closing bracket closing parenthesis",
+            "predicted": "print opening parenthesis as dot and via an opening bracket single quote debussy single quote closing bracket closing parenthesis",
+            "wer": 0.23529411764705882
+        },
+        {
+            "expected": "os dot environ opening bracket single quote debussy single quote closing bracket equals single quote one single quote",
+            "predicted": "as dot environ opening bracket single quote debussy single quote closing bracket equals single quote one single quote",
+            "wer": 0.05555555555555555
+        },
+        {
+            "expected": "b dot update opening parenthesis d closing parenthesis",
+            "predicted": "b.update opening parenthesis d closing parenthesis",
+            "wer": 0.375
+        },
+        {
+            "expected": "df opening bracket single quote b single quote closing bracket",
+            "predicted": "deaf opening bracket single quote be single quote closing bracket",
+            "wer": 0.2
+        },
+        {
+            "expected": "ebar equals plt dot errorbar opening parenthesis x comma y comma yerr equals err comma ecolor equals single quote y single quote closing parenthesis",
+            "predicted": "a bar equals pull dot error bar opening parenthesis x comma equals error comma",
+            "wer": 0.75
+        },
+        {
+            "expected": "results plus equals opening bracket each for each in os dot listdir opening parenthesis folder closing parenthesis if each dot endswith opening parenthesis single quote dot c single quote closing parenthesis closing bracket",
+            "predicted": "results plus equals opening bracket each for each in as.lister opening parenthesis folder closing parenthesis if each dot ends with opening parenthesis single quote dot c single quote closing parenthesis closing bracket",
+            "wer": 0.15151515151515152
+        },
+        {
+            "expected": "print opening parenthesis single quote backslash xc2 backslash xa3 single quote dot decode opening parenthesis single quote utf8 single quote closing parenthesis plus single quote one single quote closing parenthesis",
+            "predicted": "print opening parenthesis single quote backslash kska backslash ksa single quote dot decode opening parenthesis single quote upf single quote closing parenthesis plus single quote one single quote closing parenthesis",
+            "wer": 0.1
+        },
+        {
+            "expected": "re dot sub opening parenthesis single quote opening parenthesis question mark opening angle equals opening bracket a minus z closing bracket closing parenthesis opening parenthesis opening bracket a minus z closing bracket closing parenthesis single quote comma single quote minus backslash backslash one single quote comma s closing parenthesis dot lower opening parenthesis closing parenthesis",
+            "predicted": "redot sub opening parenthesis single quote opening parenthesis question mark opening angle equals opening bracket a minus ozing bracket closing bracket closing parenthesis single quote comma single quote minus backslash backslash one single quote comma s closing parenthesis dot lower opening parenthesis closing parenthesis",
+            "wer": 0.23636363636363636
+        },
+        {
+            "expected": "os dot system opening parenthesis single quote ulimit minus s unlimited semicolon some underscore executable single quote closing parenthesis",
+            "predicted": "as dot system opening parenthesis single quote you limit minus s unlimited semicolon sum underscore executable single quote closing parenthesis",
+            "wer": 0.21052631578947367
+        },
+        {
+            "expected": "double quote double quote double quote opening curly zero colon dot 3g closing curly double quote double quote double quote dot format opening parenthesis num closing parenthesis",
+            "predicted": "double quote double quote double putting curly 0 colon dot jig closing curly double quote double quote dot format opening parenthesis num closing parenthesis",
+            "wer": 0.2222222222222222
+        },
+        {
+            "expected": "numpy dot append opening parenthesis a comma a opening bracket zero closing bracket closing parenthesis",
+            "predicted": "numpy.append opening parenthesis a comma a opening bracket zero closing bracket closing parenthesis",
+            "wer": 0.2
+        },
+        {
+            "expected": "df dot ix opening bracket colon comma opening parenthesis df dot loc opening bracket zero closing bracket equals equals thirty-eight dot fifteen closing parenthesis closing bracket dot columns",
+            "predicted": "def x opening bracket colon comma opening parenthesis def dot lock opening bracket 0 closing bracket equals equals 30 8 dot 15 closing parenthesis closing bracket dot columns",
+            "wer": 0.32142857142857145
+        },
+        {
+            "expected": "df2 opening bracket single quote revenue single quote closing bracket equals df2 dot cet dot map opening parenthesis df1 dot set underscore index opening parenthesis single quote date single quote closing parenthesis opening bracket single quote revenue single quote closing bracket closing parenthesis",
+            "predicted": "def opening bracket single quote revenue single quote closing bracket equals def .set.map",
+            "wer": 0.7674418604651163
+        },
+        {
+            "expected": "json underscore data equals json dot loads opening parenthesis json underscore string closing parenthesis",
+            "predicted": "gen underscore data equals gen dot loads opening parenthesis gen underscore string closing parenthesis",
+            "wer": 0.21428571428571427
+        },
+        {
+            "expected": "math dot cos opening parenthesis math dot radians opening parenthesis one closing parenthesis closing parenthesis",
+            "predicted": "math.co's opening parenthesis math.radian's opening parenthesis one closing parenthesis closing parenthesis",
+            "wer": 0.4
+        },
+        {
+            "expected": "sum opening parenthesis isinstance opening parenthesis x comma int closing parenthesis for x in a closing parenthesis",
+            "predicted": "sum opening parenthesis as instance opening parenthesis x and closing parenthesis for x in a closing parenthesis",
+            "wer": 0.23529411764705882
+        },
+        {
+            "expected": "single quote used backslash u200b single quote dot replace opening parenthesis single quote backslash u200b single quote comma single quote times single quote closing parenthesis",
+            "predicted": "single quote use backslash u be single quote dot replace opening parenthesis single quote backslash u single quote comma single quote times single quote closing parenthesis",
+            "wer": 0.16
+        },
+        {
+            "expected": "threading dot thread opening parenthesis target equals sudsmove closing parenthesis dot start opening parenthesis closing parenthesis",
+            "predicted": "threading.thread opening parenthesis target equals suds move closing parenthesis .start opening parenthesis closing parenthesis",
+            "wer": 0.4375
+        },
+        {
+            "expected": "sum opening parenthesis i times i for i in l closing parenthesis",
+            "predicted": "sum opening parenthesis i times i for i and l closing parenthesis",
+            "wer": 0.08333333333333333
+        },
+        {
+            "expected": "sum opening parenthesis map opening parenthesis lambda x colon x times x comma l closing parenthesis closing parenthesis",
+            "predicted": "sum opening parenthesis map opening parenthesis lambda x colon l closing parenthesis lambda",
+            "wer": 0.3333333333333333
+        },
+        {
+            "expected": "d equals dict opening parenthesis opening parenthesis opening parenthesis key comma value closing parenthesis for opening parenthesis key comma value closing parenthesis in iterable closing parenthesis closing parenthesis",
+            "predicted": "dict opening parenthesis opening parenthesis opening parenthesis key comma value closing",
+            "wer": 0.6071428571428571
+        },
+        {
+            "expected": "d equals opening curly key colon value for opening parenthesis key comma value closing parenthesis in iterable closing curly",
+            "predicted": "d equals opening curly key colon value for opening parenthesis key comma value closing parenthesis and iterable closing curly",
+            "wer": 0.05263157894736842
+        },
+        {
+            "expected": "d equals opening curly k colon v for opening parenthesis k comma v closing parenthesis in iterable closing curly",
+            "predicted": "d equals opening curly key colon v for opening parenthesis key comma v closing parenthesis and iterable closing curly",
+            "wer": 0.15789473684210525
+        },
+        {
+            "expected": "df dot round opening parenthesis opening curly single quote alabama underscore exp single quote colon two comma single quote credit underscore exp single quote colon three closing curly closing parenthesis",
+            "predicted": "def.round opening parenthesis opening curly single quote alabama underscore x single quote colon 2 comma single quote credit underscore x single quote colon 3 closing parenthesis quote credit underscore x single quote colon 3 closing parenthesis",
+            "wer": 0.5333333333333333
+        },
+        {
+            "expected": "p dot setopt opening parenthesis pycurl dot writefunction comma lambda x colon none closing parenthesis",
+            "predicted": "p setopt opening parenthesis pycurl dot right function comma lambda x colon",
+            "wer": 0.4
+        },
+        {
+            "expected": "print opening parenthesis random dot choice opening parenthesis words closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis random dot choice opening parenthesis words closing parenthesis closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "max opening parenthesis d comma key equals lambda x colon d opening bracket x closing bracket opening bracket single quote count single quote closing bracket closing parenthesis",
+            "predicted": "max opening parenthesis d key equals lambda x coland opening bracket closing bracket opening bracket single quote count single quote closing bracket closing parenthesis",
+            "wer": 0.14814814814814814
+        },
+        {
+            "expected": "opening bracket opening parenthesis int opening parenthesis x closing parenthesis if x else zero closing parenthesis for x in data dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket",
+            "predicted": "opening bracket opening parenthesis in opening parenthesis x closing parenthesis if else zero closing parenthesis for x in data dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket",
+            "wer": 0.06060606060606061
+        },
+        {
+            "expected": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis x or single quote zero single quote for x in s dot split opening parenthesis single quote comma single quote closing parenthesis closing parenthesis",
+            "predicted": "double quote double comma double quote double quote double quote dot joining opening parenthesis x or single quote zero single quote for x in x dot split opening parenthesis single quote comma single quote closing parentheses closing parenthesis",
+            "wer": 0.14634146341463414
+        },
+        {
+            "expected": "re dot compile opening parenthesis single quote dollar sign xor single quote closing parenthesis",
+            "predicted": "redot compile opening parenthesis single quote dollar sign xor single quote closing parenthesis",
+            "wer": 0.14285714285714285
+        },
+        {
+            "expected": "re dot compile opening parenthesis single quote dot backslash backslash a or dot backslash backslash a times or dot backslash backslash a plus single quote closing parenthesis",
+            "predicted": "redot compile opening parenthesis single quote dot backslash backslash error dot backslash backslash backslash backslash a plus single quote closing parenthesis",
+            "wer": 0.2962962962962963
+        },
+        {
+            "expected": "re dot compile opening parenthesis single quote a xor single quote closing parenthesis",
+            "predicted": "redot compile opening parenthesis single quote exhort single quote closing parenthesis",
+            "wer": 0.3076923076923077
+        },
+        {
+            "expected": "df dot columns opening bracket df dot max opening parenthesis closing parenthesis closing angle zero closing bracket",
+            "predicted": "def.columns opening bracket def.max opening parenthesis closing parenthesis closing",
+            "wer": 0.5882352941176471
+        },
+        {
+            "expected": "yourdatetime dot date opening parenthesis closing parenthesis equals equals datetime dot today opening parenthesis closing parenthesis dot date opening parenthesis closing parenthesis",
+            "predicted": "your date-time dot date opening parenthesis closing parenthesis equals equals date-time",
+            "wer": 0.6818181818181818
+        },
+        {
+            "expected": "print opening parenthesis single quote backslash x1b opening bracket 1m single quote plus single quote hello single quote closing parenthesis",
+            "predicted": "print opening parenthesis single quote backslash beeb opening bracket m single quote plus single quote hello single quote closing parenthesis",
+            "wer": 0.1
+        },
+        {
+            "expected": "re dot sub opening parenthesis single quote dot opening curly twenty closing curly opening parenthesis dot mkv closing parenthesis single quote comma single quote backslash backslash one single quote comma single quote unique12345678901234567890 dot mkv single quote closing parenthesis",
+            "predicted": "redot sub opening parenthesis single quote dot opening curly 20 closing curly opening parenthesis dot mystic closing parenthesis single quote comma single quote backslash backslash one single quote comma single quote unique dot mcveigh single quote closing parenthesis",
+            "wer": 0.15384615384615385
+        },
+        {
+            "expected": "opening bracket single quote a single quote comma single quote c single quote comma single quote b single quote comma single quote obj single quote closing bracket",
+            "predicted": "opening bracket single quote a single quote single quote c single quote comma single quote single quote of single quote closing bracket",
+            "wer": 0.2222222222222222
+        },
+        {
+            "expected": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis mystring dot split opening parenthesis closing parenthesis closing parenthesis",
+            "predicted": "double quote double dot join opening parenthesis misstring dot split opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.48
+        },
+        {
+            "expected": "print opening parenthesis single quote opening curly colon dot 100f closing curly single quote dot format opening parenthesis two dot 345e minus sixty-seven closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis single quote opening curly colon dot f closing curly single quote dot format opening parenthesis two dot e minus 60 seven closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.2222222222222222
+        },
+        {
+            "expected": "opening parenthesis single quote key1 single quote in dict closing parenthesis",
+            "predicted": "opening parenthesis single quote key single quote and dict closing parenthesis",
+            "wer": 0.18181818181818182
+        },
+        {
+            "expected": "opening parenthesis single quote a single quote in d closing parenthesis",
+            "predicted": "opening parenthesis single quote a single quote and closing parenthesis",
+            "wer": 0.18181818181818182
+        },
+        {
+            "expected": "opening parenthesis single quote c single quote in d closing parenthesis",
+            "predicted": "opening parenthesis single quote c single quote and de-closing parenthesis",
+            "wer": 0.2727272727272727
+        },
+        {
+            "expected": "if opening parenthesis single quote key1 single quote in dict closing parenthesis colon pass",
+            "predicted": "if opening parenthesis single quote key single quote and dict closing parenthesis",
+            "wer": 0.2857142857142857
+        },
+        {
+            "expected": "if opening parenthesis key in d closing parenthesis colon pass",
+            "predicted": "if opening parenthesis key and d closing parenthesis colon pass",
+            "wer": 0.1
+        },
+        {
+            "expected": "blog dot objects dot filter opening parenthesis pk underscore underscore in equals opening bracket one comma four comma seven closing bracket closing parenthesis",
+            "predicted": "blog.objects.filter opening parenthesis peek underscore underscore in equals opening bracket 1 comma 4 comma 7 closing bracket closing parenthesis",
+            "wer": 0.391304347826087
+        },
+        {
+            "expected": "f equals open opening parenthesis single quote test forward slash test dot pdf single quote comma single quote rb single quote closing parenthesis",
+            "predicted": "if equals open opening parenthesis single quote test forward slash test dot def single quote comma single quote verb single quote closing parenthesis",
+            "wer": 0.13043478260869565
+        },
+        {
+            "expected": "format opening parenthesis twelve million three hundred and forty-five thousand six hundred and seventy-eight dot forty-six comma single quote comma single quote closing parenthesis dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis dot replace opening parenthesis single quote dot single quote comma single quote comma single quote closing parenthesis",
+            "predicted": "format opening parenthesis 12,345,670",
+            "wer": 0.9473684210526315
+        },
+        {
+            "expected": "pd dot merge opening parenthesis frame underscore one comma frame underscore two comma left underscore on equals single quote county underscore id single quote comma right underscore on equals single quote countyid single quote closing parenthesis",
+            "predicted": "pid.merge opening parenthesis frame underscore one comma frame underscore two comma left underscore on equals single quote county underscore id single quote comma right underscore on equals single quote closing parenthesis",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "np dot isnan opening parenthesis a closing parenthesis dot sum opening parenthesis closing parenthesis forward slash np dot prod opening parenthesis a dot shape closing parenthesis",
+            "predicted": "if dot is an opening parenthesis a closing parenthesis dot sum opening parenthesis closing parenthesis forward slash net prod opening parenthesis a dot shape closing parenthesis forward slash shape closing parenthesis",
+            "wer": 0.38461538461538464
+        },
+        {
+            "expected": "sorted opening parenthesis iter opening parenthesis citypopulation dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket opening bracket two closing bracket comma reverse equals true closing parenthesis",
+            "predicted": "sorted opening parenthesis idr opening parenthesis city population",
+            "wer": 0.8809523809523809
+        },
+        {
+            "expected": "sorted opening parenthesis list opening parenthesis u dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda v colon v opening bracket one closing bracket closing parenthesis",
+            "predicted": "sorted opening parenthesis list opening parenthesis closing parenthesis equals lambda",
+            "wer": 0.6551724137931034
+        },
+        {
+            "expected": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket comma reverse equals true closing parenthesis",
+            "predicted": "sorted opening parenthesis list opening parenthesis d.items opening parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v colon k underscore v opening bracket one closing bracket comma reverse equals true closing parenthesis",
+            "wer": 0.24324324324324326
+        },
+        {
+            "expected": "sorted opening parenthesis list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda k underscore v colon k underscore v opening bracket one closing bracket closing parenthesis",
+            "predicted": "sorted opening parenthesis list opening parenthesis d.items opening parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.6363636363636364
+        },
+        {
+            "expected": "f equals open opening parenthesis os dot path dot join opening parenthesis underscore underscore location underscore underscore comma single quote bundled minus resource dot jpg single quote closing parenthesis closing parenthesis",
+            "predicted": "equals open opening parenthesis as .path.join opening parenthesis underscore underscore location underscore underscore comma single quote bundled minus resource .jug single quote closing parenthesis closing parenthesis",
+            "wer": 0.25806451612903225
+        },
+        {
+            "expected": "f equals open opening parenthesis single quote words dot txt single quote comma single quote ru single quote closing parenthesis",
+            "predicted": "f equals open opening parenthesis single quote words dot text single quote comma single quote roo single quote closing parenthesis",
+            "wer": 0.1
+        },
+        {
+            "expected": "opening curly k colon opening parenthesis float opening parenthesis d2 opening bracket k closing bracket closing parenthesis forward slash d1 opening bracket k closing bracket closing parenthesis for k in d2 closing curly",
+            "predicted": "opening curly key open parenthesis float opening parenthesis d. opening bracket key closing bracket closing bracket closing parenthesis for key in d closing curly opening bracket t closing parenthesis for key in d closing curly curly curly",
+            "wer": 0.5757575757575758
+        },
+        {
+            "expected": "opening curly k colon opening parenthesis d2 opening bracket k closing bracket forward slash d1 opening bracket k closing bracket closing parenthesis for k in list opening parenthesis d1 dot keys opening parenthesis closing parenthesis closing parenthesis and d2 closing curly",
+            "predicted": "opening curly key colon opening parenthesis d opening bracket key closing bracket",
+            "wer": 0.7804878048780488
+        },
+        {
+            "expected": "dict opening parenthesis opening parenthesis k comma float opening parenthesis d2 opening bracket k closing bracket closing parenthesis forward slash d1 opening bracket k closing bracket closing parenthesis for k in d2 closing parenthesis",
+            "predicted": "dict opening parenthesis opening parenthesis key comma float opening parenthesis d opening bracket key closing bracket close in bracket closing parenthesis for key in d closing parenthesis closing parenthesis",
+            "wer": 0.47058823529411764
+        },
+        {
+            "expected": "df dot to underscore csv opening parenthesis filename comma date underscore format equals single quote percent y percent m percent d single quote closing parenthesis",
+            "predicted": "def to underscore save opening parenthesis file name comma date underscore format",
+            "wer": 0.72
+        },
+        {
+            "expected": "my underscore dict dot pop opening parenthesis single quote key single quote comma none closing parenthesis",
+            "predicted": "my underscore dick dot pop opening parenthesis single quote key single quote comma none closing parenthesis",
+            "wer": 0.0625
+        },
+        {
+            "expected": "b equals np dot where opening parenthesis np dot isnan opening parenthesis a closing parenthesis comma zero comma a closing parenthesis",
+            "predicted": "b equals nymph dot we're opening parenthesis nymph dot isn't an opening parenthesis a closing parenthesis comma zero comma a closing parenthesis",
+            "wer": 0.23809523809523808
+        },
+        {
+            "expected": "subprocess dot call opening parenthesis single quote start command minus flags arguments single quote comma shell equals true closing parenthesis",
+            "predicted": "subprocess dot call opening parenthesis single quote start command minus flags arguments single quote comma shell equals true closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "subprocess dot call opening parenthesis single quote command minus flags arguments and single quote comma shell equals true closing parenthesis",
+            "predicted": "subprocess dot call opening parenthesis single quote command minus flags arguments and single quote comma shell equals true closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "f equals urllib dot request dot urlopen opening parenthesis url comma urllib dot parse dot unquote opening parenthesis urllib dot parse dot urlencode opening parenthesis params closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "vequalsurlib.request repeats.urlopen entering parentheses",
+            "wer": 1.0
+        },
+        {
+            "expected": "double quote double quote double quote xyz double quote double quote double quote dot rstrip opening parenthesis closing parenthesis",
+            "predicted": "double quote double quote double quote says double quote double quote double quote dot restrict opening parenthesis closing parenthesis",
+            "wer": 0.10526315789473684
+        },
+        {
+            "expected": "urllib dot parse dot quote opening parenthesis s dot encode opening parenthesis single quote utf minus eight single quote closing parenthesis closing parenthesis",
+            "predicted": "urllib.parse dot quote opening parenthesis s dot encode opening parenthesis single quote up minus eight single quote closing parenthesis closing parenthesis",
+            "wer": 0.17391304347826086
+        },
+        {
+            "expected": "urllib dot parse dot quote underscore plus opening parenthesis single quote a b single quote closing parenthesis",
+            "predicted": "urllib.parse.quote underscore plus opening parenthesis single quote a b single quote closing parenthesis",
+            "wer": 0.29411764705882354
+        },
+        {
+            "expected": "np dot array opening parenthesis map opening parenthesis int comma single quote one hundred thousand one hundred and ten single quote closing parenthesis closing parenthesis",
+            "predicted": "int array opening parenthesis map opening parenthesis in comma single quote 100,000 110 single quote closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.48
+        },
+        {
+            "expected": "print opening parenthesis np dot array opening parenthesis list opening parenthesis mystr closing parenthesis comma dtype equals int closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis nimp dot array opening parenthesis list opening parenthesis",
+            "wer": 0.5454545454545454
+        },
+        {
+            "expected": "img equals cv2 dot imread opening parenthesis single quote messi5 dot jpg single quote comma zero closing parenthesis",
+            "predicted": "in equals cv dot in red opening parenthesis single quote messy dot jab single quote",
+            "wer": 0.5555555555555556
+        },
+        {
+            "expected": "lst dot sort opening parenthesis key equals lambda x colon x opening bracket two closing bracket comma reverse equals true closing parenthesis",
+            "predicted": "i'll start sort opening parenthesis key equals lambda x colon opening bracket two closing bracket comma reverse equals true closing parenthesis",
+            "wer": 0.13636363636363635
+        },
+        {
+            "expected": "indices equals opening bracket i for i comma x in enumerate opening parenthesis my underscore list closing parenthesis if x equals equals single quote whatever single quote closing bracket",
+            "predicted": "indices equals opening bracket i for i comma x in enumerate opening parenthesis my underscore lists closing parenthesis if x equals equals single quote whatever single quote closing bracket",
+            "wer": 0.034482758620689655
+        },
+        {
+            "expected": "subprocess dot call opening parenthesis single quote grep minus r passed times dot log or sort minus u or wc minus l single quote comma shell equals true closing parenthesis",
+            "predicted": "subprocess dot call opening parenthesis single quote grep minus ask times dot log or sort minus ur wec minus l single quote comma shell equals true closing parenthesis",
+            "wer": 0.16666666666666666
+        },
+        {
+            "expected": "len opening parenthesis my underscore text closing parenthesis minus len opening parenthesis my underscore text dot rstrip opening parenthesis single quote question mark single quote closing parenthesis closing parenthesis",
+            "predicted": "len opening parenthesis my underscore text closing parenthesis minus len opening parenthesis my underscore text dot strip opening parenthesis single quote question mark closing parenthesis closing parenthesis single quote question mark single quote closing parenthesis closing parenthesis",
+            "wer": 0.3103448275862069
+        },
+        {
+            "expected": "df opening bracket df dot columns opening bracket one colon closing bracket closing bracket dot replace opening parenthesis single quote opening bracket backslash backslash dollar sign comma closing bracket single quote comma single quote single quote comma regex equals true closing parenthesis dot astype opening parenthesis float closing parenthesis",
+            "predicted": "def opening bracket def.columns opening bracket one colon closing bracket dot replace opening parenthesis single quote opening bracket backslash backslash dollar sign comma closing bracket single quote single quote single quote comma regix equals true closing parenthesis dot a stipe opening parenthesis float closing parenthesis",
+            "wer": 0.20408163265306123
+        },
+        {
+            "expected": "df1 dot merge opening parenthesis df2 comma how equals single quote left single quote comma on equals single quote word single quote closing parenthesis",
+            "predicted": "def merge opening parenthesis def comma how equals single quote left single quote comma on equals single quote closing parenthesis",
+            "wer": 0.25
+        },
+        {
+            "expected": "print opening parenthesis single quote single quote dot join opening parenthesis single quote single quote dot join opening parenthesis i closing parenthesis for i in zip opening parenthesis a2 comma a1 closing parenthesis closing parenthesis plus a opening bracket minus one closing bracket if len opening parenthesis a closing parenthesis",
+            "predicted": "print opening parenthesis single quote single quote dot join opening parenthesis",
+            "wer": 0.78
+        },
+        {
+            "expected": "root dot attributes opening parenthesis single quote minus topmost single quote comma true closing parenthesis",
+            "predicted": "root.attributes opening parenthesis single quote minus topmost single quote comma true closing parenthesis",
+            "wer": 0.2
+        },
+        {
+            "expected": "root dot lift opening parenthesis closing parenthesis",
+            "predicted": "root.lift opening parenthesis closing parenthesis",
+            "wer": 0.42857142857142855
+        },
+        {
+            "expected": "hex opening parenthesis int opening parenthesis single quote single quote dot join opening parenthesis opening bracket str opening parenthesis int opening parenthesis b closing parenthesis closing parenthesis for b in walls closing bracket closing parenthesis comma two closing parenthesis closing parenthesis",
+            "predicted": "hex opening parenthesis and opening parenthesis and opening parenthesis b closing parenthesis",
+            "wer": 0.7560975609756098
+        },
+        {
+            "expected": "hex opening parenthesis sum opening parenthesis b opening angle opening angle i for i comma b in enumerate opening parenthesis reversed opening parenthesis walls closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "hex opening parenthesis sum opening parenthesis b opening angle opening angle enumerate opening parenthesis reversed opening parenthesis walls closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 2.84375
+        },
+        {
+            "expected": "print opening parenthesis opening parenthesis single quote total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis opening parenthesis single quote total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "print opening parenthesis single quote total score for opening curly closing curly is opening curly closing curly single quote dot format opening parenthesis name comma score closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis single quote total score for opening curly closing curly is opening curly closing curly single quote dot opening parenthesis name comma score closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.1
+        },
+        {
+            "expected": "print opening parenthesis single quote total score for percent s is percent s single quote percent opening parenthesis name comma score closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis single quote total score for person s is person s single quote person opening parenthesis name comma score closing parenthesis closing parenthesis",
+            "wer": 0.12
+        },
+        {
+            "expected": "print opening parenthesis opening parenthesis single quote total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis",
+            "predicted": "print opening parenthesis opening parenthesis single quote total score for single quote comma name comma single quote is single quote comma score closing parenthesis closing parenthesis",
+            "wer": 0.0
+        },
+        {
+            "expected": "url opening parenthesis single quote xor dollar sign single quote comma templateview dot as underscore view opening parenthesis template underscore name equals single quote your underscore template dot html single quote closing parenthesis closing parenthesis",
+            "predicted": "url opening parenthesis single quotes or dollar sign single quote template view dot as underscore view opening parenthesis template underscore name equals single quote your underscore template dot atmal single quote closing parenthesis closing parenthesis",
+            "wer": 0.14285714285714285
+        },
+        {
+            "expected": "df opening bracket df opening bracket single quote a single quote closing bracket dot isin opening parenthesis opening bracket three comma six closing bracket closing parenthesis closing bracket",
+            "predicted": "next opening bracket def opening bracket single quote a single quote closing bracket dot as in opening parenthesis opening bracket three comma six closing bracket closing parenthesis closing bracket",
+            "wer": 0.14285714285714285
+        },
+        {
+            "expected": "instance dot underscore underscore class underscore underscore dot underscore underscore name underscore underscore",
+            "predicted": "instance dot underscore underscore class underscore underscore dot underscore underscore",
+            "wer": 0.23076923076923078
+        },
+        {
+            "expected": "system opening parenthesis single quote forward slash path forward slash to forward slash my forward slash venv forward slash bin forward slash python myscript dot py single quote closing parenthesis",
+            "predicted": "system opening parenthesis single quote forward slash path forward slash to forward slash my forward slash ven forward slash ven forward slash pithin misscript dot py single quote closing parenthesis",
+            "wer": 0.13333333333333333
+        },
+        {
+            "expected": "employees dot objects dot values underscore list opening parenthesis single quote eng underscore name single quote comma flat equals true closing parenthesis",
+            "predicted": "employees dot objects dot values underscore list opening parenthesis single quote ing underscore name single quote comma flat equals true closing parenthesis",
+            "wer": 0.045454545454545456
+        },
+        {
+            "expected": "re dot findall opening parenthesis single quote backslash backslash d or backslash backslash d comma backslash backslash d backslash backslash closing parenthesis single quote comma single quote six comma seven closing parenthesis single quote closing parenthesis",
+            "predicted": "redot field opening parenthesis single quote backslash backslash d or backslash backslash backslash backslash backslash closing parenthesis single quote",
+            "wer": 0.5277777777777778
+        },
+        {
+            "expected": "input opening parenthesis single quote press enter to continue dot dot dot single quote closing parenthesis",
+            "predicted": "input opening parenthesis single quote press enter to continue dot dot dot dot",
+            "wer": 0.25
+        },
+        {
+            "expected": "double quote double quote double quote abc double quote double quote double quote dot encode opening parenthesis single quote hex single quote closing parenthesis",
+            "predicted": "double quote double quote double quote ab double quote double quote double quote dot encode opening parenthesis single quote hex single quote closing parenthesis",
+            "wer": 0.041666666666666664
+        },
+        {
+            "expected": "db dot doc dot update opening parenthesis opening curly single quote underscore id single quote colon b opening bracket single quote underscore id single quote closing bracket closing curly comma opening curly single quote dollar sign set single quote colon opening curly single quote geoloccountry single quote colon mygeoloccountry closing curly",
+            "predicted": "stb.doc.update opening parenthesis opening curly single quote underscore it's single quote colon b opening bracket single quote underscore it's single quote closing bracket closing curly comma opening curly single quote dollar sign set single quote colon opening curly single quote gll country single quote colon my gll country closing curly",
+            "wer": 0.23529411764705882
+        },
+        {
+            "expected": "re dot sub opening parenthesis single quote l plus single quote comma single quote l single quote comma single quote lollll single quote closing parenthesis",
+            "predicted": "redot sub opening parenthesis single quote l plus single quote comma single quote l single quote comma single quote closing parenthesis",
+            "wer": 0.2
+        },
+        {
+            "expected": "rows equals soup dot findall opening parenthesis single quote tr single quote closing parenthesis opening bracket four colon colon five closing bracket",
+            "predicted": "rose equals soup.findall opening parenthesis single quote tr-single quote closing parenthesis opening bracket four colon colon five closing bracket",
+            "wer": 0.2727272727272727
+        },
+        {
+            "expected": "plt dot gca opening parenthesis closing parenthesis dot invert underscore xaxis opening parenthesis closing parenthesis",
+            "predicted": "pult.ga opening parenthesis closing parenthesis dot invert underscore x-axis opening parenthesis",
+            "wer": 0.4
+        },
+        {
+            "expected": "plt dot gca opening parenthesis closing parenthesis dot invert underscore yaxis opening parenthesis closing parenthesis",
+            "predicted": "default.ga opening parenthesis closing parenthesis .invert underscore yaxis opening parenthesis closing parenthesis",
+            "wer": 0.3333333333333333
+        },
+        {
+            "expected": "pd dot concat opening parenthesis opening bracket goog comma aapl closing bracket comma keys equals opening bracket single quote goog single quote comma single quote aapl single quote closing bracket comma axis equals one closing parenthesis",
+            "predicted": "empty.concat opening parenthesis opening bracket closing bracket single quote goog single quote comma single quote comma single quote",
+            "wer": 0.5555555555555556
+        },
+        {
+            "expected": "return httpresponse opening parenthesis json dot dumps opening parenthesis response underscore data closing parenthesis comma content underscore type equals single quote application forward slash json single quote closing parenthesis",
+            "predicted": "return hat response opening parenthesis .dumps opening parenthesis response underscore data closing parenthesis comma content underscore type equals single quote application forward slash gen single quote closing parenthesis",
+            "wer": 0.20689655172413793
+        },
+        {
+            "expected": "mystring dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis",
+            "predicted": "mistring.decode opening parenthesis single quote string underscore escape single quote closing parenthesis",
+            "wer": 0.21428571428571427
+        },
+        {
+            "expected": "hashlib dot md5 opening parenthesis open opening parenthesis single quote filename dot exe single quote comma single quote rb single quote closing parenthesis dot read opening parenthesis closing parenthesis closing parenthesis dot hexdigest opening parenthesis closing parenthesis",
+            "predicted": "hashlib.mizzy close",
+            "wer": 1.0
+        },
+        {
+            "expected": "opening bracket k for k comma v in d dot items opening parenthesis closing parenthesis if v equals equals desired underscore value closing bracket",
+            "predicted": "opening bracket key for key comma v in dot items opening parenthesis closing parenthesis if v equals equals desired underscore value closing bracket",
+            "wer": 0.125
+        },
+        {
+            "expected": "opening curly k for d in lod for k in list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis closing curly",
+            "predicted": "opening curly cake for d in lod for key in list opening parenthesis d.keys opening parenthesis closing parenthesis closing curly curly",
+            "wer": 0.2916666666666667
+        },
+        {
+            "expected": "set opening parenthesis opening bracket i for s in opening bracket list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis for d in lod closing bracket for i in s closing bracket closing parenthesis",
+            "predicted": "set opening parenthesis opening bracket i for us and opening bracket list opening parenthesis",
+            "wer": 0.6756756756756757
+        },
+        {
+            "expected": "opening bracket i for s in opening bracket list opening parenthesis d dot keys opening parenthesis closing parenthesis closing parenthesis for d in lod closing bracket for i in s closing bracket",
+            "predicted": "opening bracket i for s in opening bracket list opening parenthesis d.keys opening parenthesis closing parenthesis for d in lod closing bracket for i in s closing bracket",
+            "wer": 0.15625
+        },
+        {
+            "expected": "keys comma values equals zip opening parenthesis times list opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "predicted": "keys values equals zip opening parenthesis times list opening parenthesis d.items opening parenthesis closing parenthesis closing parenthesis closing parenthesis",
+            "wer": 0.18181818181818182
+        },
+        {
+            "expected": "int opening parenthesis decimal opening parenthesis s closing parenthesis closing parenthesis",
+            "predicted": "in opening parenthesis decimal opening parenthesis s closing parenthesis closing parenthesis",
+            "wer": 0.09090909090909091
+        },
+        {
+            "expected": "int opening parenthesis s dot split opening parenthesis single quote dot single quote closing parenthesis opening bracket zero closing bracket closing parenthesis",
+            "predicted": "in opening parenthesis as dot split opening parenthesis single quote dot single quote closing parenthesis opening bracket zero closing bracket closing parenthesis",
+            "wer": 0.09090909090909091
+        },
+        {
+            "expected": "numpy dot in1d opening parenthesis b comma a closing parenthesis dot all opening parenthesis closing parenthesis",
+            "predicted": "numpy.in the opening parenthesis b comma a closing parenthesis dot all opening parenthesis",
+            "wer": 0.3125
+        },
+        {
+            "expected": "numpy dot array opening parenthesis opening bracket opening parenthesis x in a closing parenthesis for x in b closing bracket closing parenthesis",
+            "predicted": "numpy dot array opening parenthesis opening bracket opening parenthesis and a closing parenthesis for x and b closing bracket closing parenthesis",
+            "wer": 0.13636363636363635
+        },
+        {
+            "expected": "networkx dot draw underscore networkx underscore labels opening parenthesis g comma pos comma labels closing parenthesis",
+            "predicted": "networks dot draw underscore networks underscore labels opening parenthesis j",
+            "wer": 0.5625
+        }
+    ],
+    "transcribe_settings": {
+        "initial_prompt": "False, await, else, import, pass, None, break, except, in, raise, True, class, finally, is, return, and, continue, for, lambda, try, as, def, from, nonlocal, while, assert, del, global, not, with async, elif, if, or, yield., os, sys, math, statistics, random, datetime, time, collections, itertools, functools, re, json, csv, os.path, shutil, subprocess, unittest, threading, multiprocessing, http.client, urllib, hashlib, socket, argparse, logging, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, PyTorch, NLTK (Natural Language Toolkit), SpaCy, Scrapy, BeautifulSoup, Requests, Flask, Django, SQLAlchemy, Pillow (PIL), OpenCV, Plotly, Dash, Bokeh, PyTest, Celery, Paramiko, Pygame., print, len, type, int, float, str, list, dict, set, tuple, sum, min, max, abs, round, sorted, zip, map, filter, range, enumerate, all, any, open, input., (), [], {}, opening parenthesis, closing parenthesis, opening bracket, closing bracket, opening brace, closing brace."
+    }
+}

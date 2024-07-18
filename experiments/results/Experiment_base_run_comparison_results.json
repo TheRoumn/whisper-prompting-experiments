@@ -1,0 +1,34 @@
+{
+    "model_size": "large-v3",
+    "dataset_part": "tts_conala_dataset",
+    "results": [
+        {
+            "model": "base.en",
+            "wer": 0.3295
+        },
+        {
+            "model": "small.en",
+            "wer": 0.2776
+        },
+        {
+            "model": "medium.en",
+            "wer": 0.3311
+        },
+        {
+            "model": "large-v1",
+            "wer": 0.2879
+        },
+        {
+            "model": "large-v2",
+            "wer": 0.3163
+        },
+        {
+            "model": "large-v3",
+            "wer": 0.3053
+        }
+    ],
+    "best": {
+        "model": "small.en",
+        "wer": 0.2776
+    }
+}
