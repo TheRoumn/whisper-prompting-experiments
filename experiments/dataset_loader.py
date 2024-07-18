@@ -40,6 +40,9 @@ class Dataset:
 
     def __iter__(self):
         return DatasetIterator(list(self.loaded_records.values()))
+    
+    def __len__(self):
+        return len(self.loaded_records)
 
     def get_filenames(self):
         return [item['name'] for item in self.dataset_info['files']]
