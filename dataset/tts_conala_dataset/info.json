@@ -1,0 +1,2010 @@
+{
+    "name": "TTS CoNaLa Dataset",
+    "dataset_part": "curated",
+    "location": "dataset/tts_conala_dataset/",
+    "format": "wav",
+    "sampleRate": 16000,
+    "sampleType": "float32",
+    "files": [
+        {
+            "name": "tts_conala_dataset_1.wav",
+            "expectedOutput": "os dot kill opening parenthesis os dot getpid opening parenthesis closing parenthesis comma signal dot SIGUSR1 closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_2.wav",
+            "expectedOutput": "bytes dot fromhex opening parenthesis single quote 4a4b4c single quote closing parenthesis dot decode opening parenthesis single quote utf minus eight single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_3.wav",
+            "expectedOutput": "all opening parenthesis x equals equals myList opening bracket zero closing bracket for x in myList closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_4.wav",
+            "expectedOutput": "print opening parenthesis single quote percent times s colon percent times s single quote percent opening parenthesis twenty comma single quote Python single quote comma twenty comma single quote Very Good single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_5.wav",
+            "expectedOutput": "d dot decode opening parenthesis single quote cp1251 single quote closing parenthesis dot encode opening parenthesis single quote utf8 single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_6.wav",
+            "expectedOutput": "res equals opening curly k colon v for k comma v in list opening parenthesis kwargs dot items opening parenthesis closing parenthesis closing parenthesis if v is not None closing curly"
+        },
+        {
+            "name": "tts_conala_dataset_7.wav",
+            "expectedOutput": "res equals dict opening parenthesis opening parenthesis k comma v closing parenthesis for k comma v in kwargs dot items opening parenthesis closing parenthesis if v is not None closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_8.wav",
+            "expectedOutput": "subprocess dot check underscore output opening parenthesis single quote ps minus ef or grep something or wc minus l single quote comma shell equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_9.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket single quote a single quote comma single quote b single quote comma single quote c single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_10.wav",
+            "expectedOutput": "pd dot Series opening parenthesis list opening parenthesis set opening parenthesis s1 closing parenthesis dot intersection opening parenthesis set opening parenthesis s2 closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_11.wav",
+            "expectedOutput": "client dot send opening parenthesis single quote HTTP forward slash one dot zero two hundred OK backslash r backslash n single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_12.wav",
+            "expectedOutput": "then equals datetime dot datetime dot strptime opening parenthesis when comma single quote percent Y minus percent m minus percent d single quote closing parenthesis dot date opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_13.wav",
+            "expectedOutput": "inputString dot split opening parenthesis single quote backslash n single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_14.wav",
+            "expectedOutput": "single quote a backslash n b backslash r backslash n c single quote dot split opening parenthesis single quote backslash n single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_15.wav",
+            "expectedOutput": "double quote double quote double quote colon double quote double quote double quote dot join opening parenthesis str opening parenthesis x closing parenthesis for x in b closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_16.wav",
+            "expectedOutput": "Entry dot objects dot filter opening parenthesis closing parenthesis opening bracket colon one closing bracket dot get opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_17.wav",
+            "expectedOutput": "a dot sum opening parenthesis axis equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_18.wav",
+            "expectedOutput": "warnings dot simplefilter opening parenthesis single quote always single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_19.wav",
+            "expectedOutput": "print opening parenthesis single quote single quote dot join opening parenthesis map opening parenthesis str comma l closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_20.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis opening bracket single quote python dot exe single quote comma single quote hello dot py single quote comma single quote htmlfilename dot htm single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_21.wav",
+            "expectedOutput": "time dot strptime opening parenthesis single quote thirty forward slash three forward slash nine sixteen colon thirty-one colon thirty-two dot one hundred and twenty-three single quote comma single quote percent d forward slash percent m forward slash percent y percent H colon percent M colon"
+        },
+        {
+            "name": "tts_conala_dataset_22.wav",
+            "expectedOutput": "my underscore float equals float opening parenthesis my underscore string dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_23.wav",
+            "expectedOutput": "float opening parenthesis single quote one hundred and twenty-three comma four hundred and fifty-six dot nine hundred and eight single quote dot replace opening parenthesis single quote comma single quote comma single quote single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_24.wav",
+            "expectedOutput": "sys dot path dot append opening parenthesis single quote forward slash path forward slash to forward slash whatever single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_25.wav",
+            "expectedOutput": "re dot split opening parenthesis single quote opening parenthesis backslash backslash W plus closing parenthesis single quote comma single quote Words comma words comma words dot single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_26.wav",
+            "expectedOutput": "file equals open opening parenthesis single quote Output dot txt single quote comma single quote a single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_27.wav",
+            "expectedOutput": "urllib dot request dot urlretrieve opening parenthesis single quote http colon forward slash forward slash www dot example dot com forward slash songs forward slash mp3 dot mp3 single quote comma single quote mp3 dot mp3 single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_28.wav",
+            "expectedOutput": "u equals urllib dot request dot urlopen opening parenthesis url closing parenthesis f equals open opening parenthesis file underscore name comma single quote wb single quote closing parenthesis meta equals u dot info opening parenthesis closing parenthesis file underscore size equals int opening parenthesis meta dot getheaders"
+        },
+        {
+            "name": "tts_conala_dataset_29.wav",
+            "expectedOutput": "response equals urllib dot request dot urlopen opening parenthesis single quote http colon forward slash forward slash www dot example dot com forward slash single quote closing parenthesis html equals response dot read opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_30.wav",
+            "expectedOutput": "r equals requests dot get opening parenthesis url closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_31.wav",
+            "expectedOutput": "response equals requests dot get opening parenthesis url comma stream equals True closing parenthesis with open opening parenthesis single quote 10MB single quote comma single quote wb single quote closing parenthesis as handle colon for data in tqdm opening parenthesis response dot iter"
+        },
+        {
+            "name": "tts_conala_dataset_32.wav",
+            "expectedOutput": "parser dot add underscore argument opening parenthesis single quote minus minus version single quote comma action equals single quote version single quote comma version equals single quote percent opening parenthesis prog closing parenthesis s two dot zero single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_33.wav",
+            "expectedOutput": "opening curly i colon d opening bracket i closing bracket for i in d if i exclamation mark equals single quote c single quote closing curly"
+        },
+        {
+            "name": "tts_conala_dataset_34.wav",
+            "expectedOutput": "pd dot merge opening parenthesis split underscore df comma csv underscore df comma on equals opening bracket single quote key single quote closing bracket comma suffixes equals opening parenthesis single quote underscore left single quote comma single quote underscore right single quote"
+        },
+        {
+            "name": "tts_conala_dataset_35.wav",
+            "expectedOutput": "s dot split opening parenthesis single quote single quote comma four closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_36.wav",
+            "expectedOutput": "input opening parenthesis single quote Enter your input colon single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_37.wav",
+            "expectedOutput": "app dot run opening parenthesis debug equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_38.wav",
+            "expectedOutput": "pickle dot dump opening parenthesis mylist comma open opening parenthesis single quote save dot txt single quote comma single quote wb single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_39.wav",
+            "expectedOutput": "scipy dot tensordot opening parenthesis P comma T comma axes equals opening bracket one comma one closing bracket closing parenthesis dot swapaxes opening parenthesis zero comma one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_40.wav",
+            "expectedOutput": "numpy dot zeros opening parenthesis opening parenthesis three comma three comma three closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_41.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis content dot split opening parenthesis single quote single quote closing parenthesis opening bracket colon minus one closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_42.wav",
+            "expectedOutput": "x equals np dot asarray opening parenthesis x closing parenthesis dot reshape opening parenthesis one comma minus one closing parenthesis opening bracket opening parenthesis zero closing parenthesis comma colon closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_43.wav",
+            "expectedOutput": "sum opening parenthesis sum opening parenthesis i closing parenthesis if isinstance opening parenthesis i comma list closing parenthesis else i for i in L closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_44.wav",
+            "expectedOutput": "struct dot unpack opening parenthesis single quote exclamation mark f single quote comma single quote 470FC614 single quote dot decode opening parenthesis single quote hex single quote closing parenthesis closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_45.wav",
+            "expectedOutput": "my underscore dict dot update opening parenthesis opening parenthesis x comma y times two closing parenthesis for x comma y in list opening parenthesis my underscore dict dot items opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_46.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis single quote sleep dot sh single quote comma shell equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_47.wav",
+            "expectedOutput": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis l closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_48.wav",
+            "expectedOutput": "myList equals single quote comma single quote dot join opening parenthesis map opening parenthesis str comma myList closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_49.wav",
+            "expectedOutput": "list opening parenthesis reversed opening parenthesis list opening parenthesis range opening parenthesis ten closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_50.wav",
+            "expectedOutput": "print opening parenthesis single quote lamp comma bag comma mirror single quote dot replace opening parenthesis single quote bag comma single quote comma single quote single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_51.wav",
+            "expectedOutput": "double quote double quote double quote dot double quote double quote double quote dot join opening parenthesis s dot split opening parenthesis single quote dot single quote closing parenthesis opening bracket colon colon minus one closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_52.wav",
+            "expectedOutput": "datetime dot datetime dot fromtimestamp opening parenthesis s closing parenthesis dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_53.wav",
+            "expectedOutput": "time dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S single quote comma time dot gmtime opening parenthesis one trillion, two hundred and thirty-six billion, four hundred and seventy-two million, fifty-one thousand, eight hundred and seven forward slash one thousand dot zero closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_54.wav",
+            "expectedOutput": "opening parenthesis datetime dot datetime dot now opening parenthesis closing parenthesis minus datetime dot timedelta opening parenthesis days equals seven closing parenthesis closing parenthesis dot date opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_55.wav",
+            "expectedOutput": "print opening parenthesis sum opening parenthesis row opening bracket column closing bracket for row in data closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_56.wav",
+            "expectedOutput": "opening bracket sum opening parenthesis row opening bracket i closing bracket for row in array closing parenthesis for i in range opening parenthesis len opening parenthesis array opening bracket zero closing bracket closing parenthesis closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_57.wav",
+            "expectedOutput": "base64 dot b64encode opening parenthesis bytes opening parenthesis single quote your string single quote comma single quote utf minus eight single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_58.wav",
+            "expectedOutput": "dict opening parenthesis opening parenthesis k comma opening bracket d opening bracket k closing bracket for d in dicts closing bracket closing parenthesis for k in dicts opening bracket zero closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_59.wav",
+            "expectedOutput": "opening curly k colon opening bracket d opening bracket k closing bracket for d in dicts closing bracket for k in dicts opening bracket zero closing bracket closing curly"
+        },
+        {
+            "name": "tts_conala_dataset_60.wav",
+            "expectedOutput": "request dot args opening bracket single quote myParam single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_61.wav",
+            "expectedOutput": "opening bracket k for k comma v in list opening parenthesis Counter opening parenthesis mylist closing parenthesis dot items opening parenthesis closing parenthesis closing parenthesis if v closing angle one closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_62.wav",
+            "expectedOutput": "sys dot path dot insert opening parenthesis one comma os dot path dot join opening parenthesis os dot path dot dirname opening parenthesis underscore underscore file underscore underscore closing parenthesis comma single quote apps single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_63.wav",
+            "expectedOutput": "sys dot path dot append opening parenthesis os dot path dot join opening parenthesis os dot path dot dirname opening parenthesis underscore underscore file underscore underscore closing parenthesis comma single quote subdir single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_64.wav",
+            "expectedOutput": "db dot execute opening parenthesis double quote INSERT INTO present VALUES opening parenthesis single quote test2 single quote comma question mark comma ten closing parenthesis double quote comma opening parenthesis None comma closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_65.wav",
+            "expectedOutput": "opening bracket image for menuitem in list underscore of underscore menuitems for image in menuitem closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_66.wav",
+            "expectedOutput": "a dot extend opening parenthesis b closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_67.wav",
+            "expectedOutput": "a dot extend opening parenthesis list opening parenthesis b closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_68.wav",
+            "expectedOutput": "np dot savetxt opening parenthesis single quote c colon backslash backslash data backslash backslash np dot txt single quote comma df dot values comma fmt equals single quote percent d single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_69.wav",
+            "expectedOutput": "df dot to underscore csv opening parenthesis single quote c colon backslash backslash data backslash backslash pandas dot txt single quote comma header equals None comma index equals None comma sep equals single quote single quote comma mode equals"
+        },
+        {
+            "name": "tts_conala_dataset_70.wav",
+            "expectedOutput": "print opening parenthesis x dot rpartition opening parenthesis single quote minus single quote closing parenthesis opening bracket zero closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_71.wav",
+            "expectedOutput": "print opening parenthesis x dot rsplit opening parenthesis single quote minus single quote comma one closing parenthesis opening bracket zero closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_72.wav",
+            "expectedOutput": "ftp dot storlines opening parenthesis single quote STOR single quote plus filename comma open opening parenthesis filename comma single quote r single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_73.wav",
+            "expectedOutput": "browser dot execute underscore script opening parenthesis double quote document dot getElementById opening parenthesis single quote XYZ single quote closing parenthesis dot value plus equals single quote one single quote double quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_74.wav",
+            "expectedOutput": "np dot maximum opening parenthesis opening bracket two comma three comma four closing bracket comma opening bracket one comma five comma two closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_75.wav",
+            "expectedOutput": "print opening parenthesis l opening bracket three colon closing bracket plus l opening bracket colon three closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_76.wav",
+            "expectedOutput": "for fn in os dot listdir opening parenthesis single quote dot single quote closing parenthesis colon if os dot path dot isfile opening parenthesis fn closing parenthesis colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_77.wav",
+            "expectedOutput": "for opening parenthesis root comma dirs comma filenames closing parenthesis in os dot walk opening parenthesis source closing parenthesis colon for f in filenames colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_78.wav",
+            "expectedOutput": "opening bracket int opening parenthesis one thousand times random dot random opening parenthesis closing parenthesis closing parenthesis for i in range opening parenthesis ten thousand closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_79.wav",
+            "expectedOutput": "datetime dot datetime dot now opening parenthesis closing parenthesis dot strftime opening parenthesis single quote percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_80.wav",
+            "expectedOutput": "db dot GqlQuery opening parenthesis single quote SELECT times FROM Schedule WHERE station equals dollar sign one single quote comma foo dot key opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_81.wav",
+            "expectedOutput": "df dot b dot str dot contains opening parenthesis single quote xor f single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_82.wav",
+            "expectedOutput": "print opening parenthesis single quote backslash n single quote dot join opening parenthesis single quote backslash t single quote dot join opening parenthesis str opening parenthesis col closing parenthesis for col in row closing parenthesis for row in tab closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_83.wav",
+            "expectedOutput": "df dot set underscore index opening parenthesis list opening parenthesis single quote BC single quote closing parenthesis closing parenthesis dot drop opening parenthesis tuples comma errors equals single quote ignore single quote closing parenthesis dot reset underscore index opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_84.wav",
+            "expectedOutput": "double quote double quote double quote opening parenthesis opening curly colon d closing curly goals comma dollar sign opening curly colon d closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self dot goals comma self dot penalties closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_85.wav",
+            "expectedOutput": "double quote double quote double quote opening parenthesis opening curly closing curly goals comma dollar sign opening curly closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self dot goals comma self dot penalties closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_86.wav",
+            "expectedOutput": "double quote double quote double quote opening parenthesis opening curly zero dot goals closing curly goals comma dollar sign opening curly zero dot penalties closing curly closing parenthesis double quote double quote double quote dot format opening parenthesis self closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_87.wav",
+            "expectedOutput": "opening bracket int opening parenthesis single quote single quote dot join opening parenthesis str opening parenthesis d closing parenthesis for d in x closing parenthesis closing parenthesis for x in L closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_88.wav",
+            "expectedOutput": "opening bracket single quote single quote dot join opening parenthesis str opening parenthesis d closing parenthesis for d in x closing parenthesis for x in L closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_89.wav",
+            "expectedOutput": "L equals opening bracket int opening parenthesis single quote single quote dot join opening parenthesis opening bracket str opening parenthesis y closing parenthesis for y in x closing bracket closing parenthesis closing parenthesis for x in L closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_90.wav",
+            "expectedOutput": "myfile dot write opening parenthesis single quote backslash n single quote dot join opening parenthesis lines closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_91.wav",
+            "expectedOutput": "opening bracket x for x in opening bracket single quote AAT single quote comma single quote XAC single quote comma single quote ANT single quote comma single quote TTA single quote closing bracket if single quote X single quote not in x and"
+        },
+        {
+            "name": "tts_conala_dataset_92.wav",
+            "expectedOutput": "text equals re dot sub opening parenthesis single quote backslash backslash b opening parenthesis backslash backslash w plus closing parenthesis opening parenthesis backslash backslash one backslash backslash b closing parenthesis plus single quote comma single quote backslash backslash one single quote"
+        },
+        {
+            "name": "tts_conala_dataset_93.wav",
+            "expectedOutput": "df dot astype opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_94.wav",
+            "expectedOutput": "re dot search opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark Distillr closing parenthesis backslash backslash backslash backslash AcroTray backslash backslash dot exe single quote comma single quote C colon backslash backslash SomeDir backslash backslash AcroTray dot exe single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_95.wav",
+            "expectedOutput": "double quote double quote double quote QH QD JC KD JS double quote double quote double quote dot split opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_96.wav",
+            "expectedOutput": "print opening parenthesis re dot search opening parenthesis single quote closing angle dot times opening angle single quote comma line closing parenthesis dot group opening parenthesis zero closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_97.wav",
+            "expectedOutput": "open opening parenthesis filename comma single quote w single quote closing parenthesis dot close opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_98.wav",
+            "expectedOutput": "datetime dot datetime dot strptime opening parenthesis string underscore date comma single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S dot percent f single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_99.wav",
+            "expectedOutput": "opening bracket index for index comma item in enumerate opening parenthesis thelist closing parenthesis if item opening bracket zero closing bracket equals equals single quote three hundred and thirty-two single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_100.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote opening bracket xor backslash backslash sa minus zA minus Z0 minus nine closing bracket single quote comma single quote single quote comma text closing parenthesis dot lower opening parenthesis closing parenthesis dot strip opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_101.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote opening parenthesis question mark exclamation mark backslash backslash s closing parenthesis opening bracket backslash backslash W underscore closing bracket single quote comma single quote single quote comma text closing parenthesis dot lower opening parenthesis closing parenthesis dot strip opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_102.wav",
+            "expectedOutput": "plt dot plot opening parenthesis x comma y comma label equals single quote H backslash u2082O single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_103.wav",
+            "expectedOutput": "plt dot plot opening parenthesis x comma y comma label equals single quote dollar sign H underscore 2O dollar sign single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_104.wav",
+            "expectedOutput": "opening bracket x for x in mylist if len opening parenthesis x closing parenthesis equals equals three closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_105.wav",
+            "expectedOutput": "lst equals opening bracket Object opening parenthesis closing parenthesis for underscore in range opening parenthesis one hundred closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_106.wav",
+            "expectedOutput": "lst equals opening bracket Object opening parenthesis closing parenthesis for i in range opening parenthesis one hundred closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_107.wav",
+            "expectedOutput": "self dot driver dot find underscore element underscore by underscore css underscore selector opening parenthesis single quote dot someclass a single quote closing parenthesis dot get underscore attribute opening parenthesis single quote href single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_108.wav",
+            "expectedOutput": "df1 dot merge opening parenthesis df2 comma on equals single quote Date underscore Time single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_109.wav",
+            "expectedOutput": "single quote first string is colon percent s comma second one is colon percent s single quote percent opening parenthesis str1 comma single quote geo dot tif single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_110.wav",
+            "expectedOutput": "opening bracket x dot strip opening parenthesis closing parenthesis for x in single quote two dot MATCHES dollar sign dollar sign TEXT dollar sign dollar sign STRING single quote dot split opening parenthesis single quote dollar sign dollar sign TEXT dollar sign dollar sign single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_111.wav",
+            "expectedOutput": "if opening parenthesis not os dot path dot exists opening parenthesis directory closing parenthesis closing parenthesis colon os dot makedirs opening parenthesis directory closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_112.wav",
+            "expectedOutput": "try colon os dot makedirs opening parenthesis path closing parenthesis except OSError colon if opening parenthesis not os dot path dot isdir opening parenthesis path closing parenthesis closing parenthesis colon raise"
+        },
+        {
+            "name": "tts_conala_dataset_113.wav",
+            "expectedOutput": "distutils dot dir underscore util dot mkpath opening parenthesis path closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_114.wav",
+            "expectedOutput": "try colon os dot makedirs opening parenthesis path closing parenthesis except OSError as exception colon if opening parenthesis exception dot errno exclamation mark equals errno dot EEXIST closing parenthesis colon raise"
+        },
+        {
+            "name": "tts_conala_dataset_115.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote backslash backslash bH3 backslash backslash b single quote comma single quote H1 single quote comma text closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_116.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote backslash backslash D single quote comma single quote single quote comma single quote aas30dsa20 single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_117.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket x for x in single quote aas30dsa20 single quote if x dot isdigit opening parenthesis closing parenthesis closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_118.wav",
+            "expectedOutput": "print opening parenthesis soup dot find opening parenthesis single quote name single quote closing parenthesis dot string closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_119.wav",
+            "expectedOutput": "records equals dict opening parenthesis opening parenthesis record opening bracket single quote underscore id single quote closing bracket comma record closing parenthesis for record in cursor closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_120.wav",
+            "expectedOutput": "np dot concatenate opening parenthesis opening parenthesis A comma B closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_121.wav",
+            "expectedOutput": "np dot vstack opening parenthesis opening parenthesis A comma B closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_122.wav",
+            "expectedOutput": "os dot stat opening parenthesis filepath closing parenthesis dot st underscore size"
+        },
+        {
+            "name": "tts_conala_dataset_123.wav",
+            "expectedOutput": "l dot count opening parenthesis single quote a single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_124.wav",
+            "expectedOutput": "Counter opening parenthesis l closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_125.wav",
+            "expectedOutput": "opening bracket opening bracket x comma l dot count opening parenthesis x closing parenthesis closing bracket for x in set opening parenthesis l closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_126.wav",
+            "expectedOutput": "dict opening parenthesis opening parenthesis opening parenthesis x comma l dot count opening parenthesis x closing parenthesis closing parenthesis for x in set opening parenthesis l closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_127.wav",
+            "expectedOutput": "l dot count opening parenthesis single quote b single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_128.wav",
+            "expectedOutput": "shutil dot copy opening parenthesis srcfile comma dstdir closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_129.wav",
+            "expectedOutput": "max opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_130.wav",
+            "expectedOutput": "opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_131.wav",
+            "expectedOutput": "max opening parenthesis k for k comma v in x dot items opening parenthesis closing parenthesis if v exclamation mark equals zero closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_132.wav",
+            "expectedOutput": "file dot seek opening parenthesis zero closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_133.wav",
+            "expectedOutput": "df opening bracket single quote c single quote closing bracket equals np dot where opening parenthesis df opening bracket single quote a single quote closing bracket dot isnull comma df opening bracket single quote b single quote closing bracket comma df opening bracket single quote a single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_134.wav",
+            "expectedOutput": "del d opening bracket single quote ele single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_135.wav",
+            "expectedOutput": "MyModel dot objects dot update opening parenthesis timestamp equals F opening parenthesis single quote timestamp single quote closing parenthesis plus timedelta opening parenthesis days equals thirty-six thousand, five hundred and twenty-four dot twenty-five closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_136.wav",
+            "expectedOutput": "opening bracket single quote it single quote closing bracket plus opening bracket single quote was single quote closing bracket plus opening bracket single quote annoying single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_137.wav",
+            "expectedOutput": "str opening parenthesis int opening parenthesis x closing parenthesis plus one closing parenthesis dot zfill opening parenthesis len opening parenthesis x closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_138.wav",
+            "expectedOutput": "all opening parenthesis df dot index opening bracket colon minus one closing bracket opening angle equals df dot index opening bracket one colon closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_139.wav",
+            "expectedOutput": "list opening parenthesis t closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_140.wav",
+            "expectedOutput": "tuple opening parenthesis l closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_141.wav",
+            "expectedOutput": "level1 equals map opening parenthesis list comma level1 closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_142.wav",
+            "expectedOutput": "pprint dot pprint opening parenthesis dataobject comma logFile closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_143.wav",
+            "expectedOutput": "df dot loc opening bracket df opening bracket single quote BoolCol single quote closing bracket closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_144.wav",
+            "expectedOutput": "df dot iloc opening bracket np dot flatnonzero opening parenthesis df opening bracket single quote BoolCol single quote closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_145.wav",
+            "expectedOutput": "df opening bracket df opening bracket single quote BoolCol single quote closing bracket equals equals True closing bracket dot index dot tolist opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_146.wav",
+            "expectedOutput": "df opening bracket df opening bracket single quote BoolCol single quote closing bracket closing bracket dot index dot tolist opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_147.wav",
+            "expectedOutput": "os dot chdir opening parenthesis owd closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_148.wav",
+            "expectedOutput": "c dot execute opening parenthesis double quote INSERT INTO test VALUES opening parenthesis question mark comma single quote bar single quote closing parenthesis double quote comma opening parenthesis testfield comma closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_149.wav",
+            "expectedOutput": "double quote double quote double quote backslash backslash x89 backslash backslash n double quote double quote double quote dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_150.wav",
+            "expectedOutput": "raw underscore string dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_151.wav",
+            "expectedOutput": "raw underscore byte underscore string dot decode opening parenthesis single quote unicode underscore escape single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_152.wav",
+            "expectedOutput": "opening bracket m dot group opening parenthesis zero closing parenthesis for m in re dot finditer opening parenthesis single quote opening parenthesis backslash backslash d closing parenthesis backslash backslash one times single quote comma s closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_153.wav",
+            "expectedOutput": "plt dot scatter opening parenthesis np dot random dot randn opening parenthesis one hundred closing parenthesis comma np dot random dot randn opening parenthesis one hundred closing parenthesis comma facecolors equals single quote none single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_154.wav",
+            "expectedOutput": "plt dot plot opening parenthesis np dot random dot randn opening parenthesis one hundred closing parenthesis comma np dot random dot randn opening parenthesis one hundred closing parenthesis comma single quote o single quote comma mfc equals single quote none single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_155.wav",
+            "expectedOutput": "soup dot find opening parenthesis single quote div single quote comma id equals single quote main minus content single quote closing parenthesis dot decompose opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_156.wav",
+            "expectedOutput": "df opening bracket df opening bracket single quote ids single quote closing bracket dot str dot contains opening parenthesis single quote ball single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_157.wav",
+            "expectedOutput": "df dot reset underscore index opening parenthesis level equals zero comma inplace equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_158.wav",
+            "expectedOutput": "df opening bracket single quote index1 single quote closing bracket equals df dot index"
+        },
+        {
+            "name": "tts_conala_dataset_159.wav",
+            "expectedOutput": "df dot reset underscore index opening parenthesis level equals opening bracket single quote tick single quote comma single quote obs single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_160.wav",
+            "expectedOutput": "opening bracket x opening bracket colon colon minus one closing bracket for x in b closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_161.wav",
+            "expectedOutput": "np dot array opening parenthesis opening bracket zip opening parenthesis x comma y closing parenthesis for x comma y in zip opening parenthesis a comma b closing parenthesis closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_162.wav",
+            "expectedOutput": "np dot array opening parenthesis zip opening parenthesis a dot ravel opening parenthesis closing parenthesis comma b dot ravel opening parenthesis closing parenthesis closing parenthesis comma dtype equals single quote i4 comma i4 single quote closing parenthesis dot reshape opening parenthesis a dot shape closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_163.wav",
+            "expectedOutput": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis opening bracket str opening parenthesis i closing parenthesis for i in list underscore of underscore ints closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_164.wav",
+            "expectedOutput": "requests dot post opening parenthesis url comma data equals DATA comma headers equals HEADERS underscore DICT comma auth equals opening parenthesis username comma password closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_165.wav",
+            "expectedOutput": "single quote abcd closing curly def closing curly single quote dot rfind opening parenthesis single quote closing curly single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_166.wav",
+            "expectedOutput": "print opening parenthesis opening bracket item for item in opening bracket one comma two comma three closing bracket closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_167.wav",
+            "expectedOutput": "opening bracket opening parenthesis x opening bracket single quote x single quote closing bracket comma x opening bracket single quote y single quote closing bracket closing parenthesis for x in d closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_168.wav",
+            "expectedOutput": "print opening parenthesis os dot path dot splitext opening parenthesis os dot path dot basename opening parenthesis single quote hemanth dot txt single quote closing parenthesis closing parenthesis opening bracket zero closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_169.wav",
+            "expectedOutput": "dict opening parenthesis x opening bracket i colon i plus two closing bracket for i in range opening parenthesis zero comma len opening parenthesis x closing parenthesis comma two closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_170.wav",
+            "expectedOutput": "values equals sum opening parenthesis opening bracket opening bracket single quote A single quote comma single quote B single quote comma single quote C single quote closing bracket comma opening bracket single quote D single quote comma single quote E single quote comma single quote F"
+        },
+        {
+            "name": "tts_conala_dataset_171.wav",
+            "expectedOutput": "df equals df opening bracket opening parenthesis df opening bracket single quote closing underscore price single quote closing bracket closing angle equals ninety-nine closing parenthesis and opening parenthesis df opening bracket single quote closing underscore price single quote closing bracket opening angle equals one hundred and one"
+        },
+        {
+            "name": "tts_conala_dataset_172.wav",
+            "expectedOutput": "df dot replace opening parenthesis opening curly single quote backslash n single quote colon single quote opening angle br closing angle single quote closing curly comma regex equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_173.wav",
+            "expectedOutput": "df dot replace opening parenthesis opening curly single quote backslash n single quote colon single quote opening angle br closing angle single quote closing curly comma regex equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_174.wav",
+            "expectedOutput": "opening bracket opening parenthesis x plus y closing parenthesis for x comma y in zip opening parenthesis word comma word opening bracket one colon closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_175.wav",
+            "expectedOutput": "list opening parenthesis map opening parenthesis lambda x comma y colon x plus y comma word opening bracket colon minus one closing bracket comma word opening bracket one colon closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_176.wav",
+            "expectedOutput": "print opening parenthesis re dot findall opening parenthesis single quote opening parenthesis https question mark colon forward slash forward slash opening bracket xor backslash backslash s closing bracket plus closing parenthesis single quote comma myString closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_177.wav",
+            "expectedOutput": "print opening parenthesis re dot search opening parenthesis single quote opening parenthesis question mark P opening angle url closing angle https question mark colon forward slash forward slash opening bracket xor backslash backslash s closing bracket plus closing parenthesis single quote comma myString closing parenthesis dot group opening parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_178.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote opening bracket xor A minus Za minus z0 minus nine closing bracket plus single quote comma single quote single quote comma mystring closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_179.wav",
+            "expectedOutput": "pd dot date underscore range opening parenthesis single quote two thousand and sixteen minus one minus one single quote comma freq equals single quote WOM minus 2FRI single quote comma periods equals thirteen closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_180.wav",
+            "expectedOutput": "matrix equals opening bracket opening bracket a comma b closing bracket comma opening bracket c comma d closing bracket comma opening bracket e comma f closing bracket closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_181.wav",
+            "expectedOutput": "mystring dot replace opening parenthesis single quote single quote comma single quote underscore single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_182.wav",
+            "expectedOutput": "os dot path dot abspath opening parenthesis single quote mydir forward slash myfile dot txt single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_183.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis my underscore string dot split opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_184.wav",
+            "expectedOutput": "os dot path dot splitext opening parenthesis filename closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_185.wav",
+            "expectedOutput": "opening bracket sum opening parenthesis l opening bracket colon i closing bracket closing parenthesis for i comma underscore in enumerate opening parenthesis l closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_186.wav",
+            "expectedOutput": "double quote double quote double quote Docs forward slash src forward slash Scripts forward slash temp double quote double quote double quote dot replace opening parenthesis single quote forward slash single quote comma single quote forward slash backslash x00 forward slash single quote closing parenthesis dot split opening parenthesis single quote backslash"
+        },
+        {
+            "name": "tts_conala_dataset_187.wav",
+            "expectedOutput": "np dot random dot shuffle opening parenthesis np dot transpose opening parenthesis r closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_188.wav",
+            "expectedOutput": "df opening bracket single quote D single quote closing bracket equals df opening bracket single quote B single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_189.wav",
+            "expectedOutput": "list opening parenthesis data opening bracket single quote A single quote closing bracket opening bracket single quote B single quote closing bracket dot values opening parenthesis closing parenthesis closing parenthesis opening bracket zero closing bracket opening bracket single quote maindata single quote closing bracket opening bracket zero closing bracket opening bracket single quote"
+        },
+        {
+            "name": "tts_conala_dataset_190.wav",
+            "expectedOutput": "all opening parenthesis predicate opening parenthesis x closing parenthesis for x in string closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_191.wav",
+            "expectedOutput": "os dot statvfs opening parenthesis single quote forward slash single quote closing parenthesis dot f underscore files minus os dot statvfs opening parenthesis single quote forward slash single quote closing parenthesis dot f underscore ffree"
+        },
+        {
+            "name": "tts_conala_dataset_192.wav",
+            "expectedOutput": "cursor dot fetchone opening parenthesis closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_193.wav",
+            "expectedOutput": "user underscore list equals opening bracket int opening parenthesis number closing parenthesis for number in user underscore input dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_194.wav",
+            "expectedOutput": "opening bracket int opening parenthesis s closing parenthesis for s in user dot split opening parenthesis single quote comma single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_195.wav",
+            "expectedOutput": "sorted opening parenthesis list comma key equals lambda x colon opening parenthesis x opening bracket zero closing bracket comma minus x opening bracket one closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_196.wav",
+            "expectedOutput": "ut dot sort opening parenthesis key equals cmpfun comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_197.wav",
+            "expectedOutput": "ut dot sort opening parenthesis key equals lambda x colon x dot count comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_198.wav",
+            "expectedOutput": "ut dot sort opening parenthesis key equals lambda x colon x dot count comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_199.wav",
+            "expectedOutput": "driver dot find underscore element underscore by underscore partial underscore link underscore text opening parenthesis single quote Send single quote closing parenthesis dot click opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_200.wav",
+            "expectedOutput": "driver dot findElement opening parenthesis By dot linkText opening parenthesis single quote Send InMail single quote closing parenthesis closing parenthesis dot click opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_201.wav",
+            "expectedOutput": "driver dot find underscore element underscore by underscore link underscore text opening parenthesis single quote Send InMail single quote closing parenthesis dot click opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_202.wav",
+            "expectedOutput": "single quote ME single quote plus str opening parenthesis i closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_203.wav",
+            "expectedOutput": "df dot sort underscore values opening parenthesis opening bracket single quote System underscore num single quote comma single quote Dis single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_204.wav",
+            "expectedOutput": "open opening parenthesis single quote outfile single quote comma single quote w single quote closing parenthesis dot write opening parenthesis single quote test firstline backslash n single quote plus open opening parenthesis single quote infile single quote closing parenthesis dot read opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_205.wav",
+            "expectedOutput": "l dot sort opening parenthesis key equals lambda t colon len opening parenthesis t opening bracket one closing bracket closing parenthesis comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_206.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote backslash backslash b opening parenthesis backslash backslash w plus closing parenthesis d backslash backslash b single quote comma s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_207.wav",
+            "expectedOutput": "bool opening parenthesis re dot search opening parenthesis single quote ba opening bracket rzd closing bracket single quote comma single quote foobarrrr single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_208.wav",
+            "expectedOutput": "list opening parenthesis set opening parenthesis t closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_209.wav",
+            "expectedOutput": "list opening parenthesis set opening parenthesis source underscore list closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_210.wav",
+            "expectedOutput": "list opening parenthesis OrderedDict dot fromkeys opening parenthesis single quote abracadabra single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_211.wav",
+            "expectedOutput": "numpy dot array opening parenthesis a closing parenthesis dot reshape opening parenthesis minus one closing parenthesis dot tolist opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_212.wav",
+            "expectedOutput": "numpy dot array opening parenthesis a closing parenthesis opening bracket zero closing bracket dot tolist opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_213.wav",
+            "expectedOutput": "print opening parenthesis soup dot find opening parenthesis text equals single quote Address colon single quote closing parenthesis dot findNext opening parenthesis single quote td single quote closing parenthesis dot contents opening bracket zero closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_214.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket opening parenthesis single quote percent d at percent d single quote percent t closing parenthesis for t in l closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_215.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket opening parenthesis single quote percent d at percent d single quote percent opening parenthesis t opening bracket zero closing bracket comma t opening bracket one closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_216.wav",
+            "expectedOutput": "driver dot execute underscore script opening parenthesis single quote return document dot documentElement dot outerHTML semicolon single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_217.wav",
+            "expectedOutput": "opening bracket i for i in teststr if re dot search opening parenthesis single quote backslash backslash d plus opening bracket xX closing bracket single quote comma i closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_218.wav",
+            "expectedOutput": "df opening bracket single quote A single quote closing bracket opening bracket opening parenthesis df opening bracket single quote B single quote closing bracket closing angle fifty closing parenthesis and opening parenthesis df opening bracket single quote C single quote closing bracket equals equals nine hundred closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_219.wav",
+            "expectedOutput": "sorted opening parenthesis o dot items opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_220.wav",
+            "expectedOutput": "sorted opening parenthesis d closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_221.wav",
+            "expectedOutput": "sorted opening parenthesis d dot items opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_222.wav",
+            "expectedOutput": "int opening parenthesis single quote one single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_223.wav",
+            "expectedOutput": "int opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_224.wav",
+            "expectedOutput": "T2 equals opening bracket map opening parenthesis int comma x closing parenthesis for x in T1 closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_225.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis opening bracket single quote dot forward slash test dot sh single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_226.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis opening bracket single quote notepad single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_227.wav",
+            "expectedOutput": "opening bracket val for pair in zip opening parenthesis l1 comma l2 closing parenthesis for val in pair closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_228.wav",
+            "expectedOutput": "encoded equals base64 dot b64encode opening parenthesis single quote data to be encoded single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_229.wav",
+            "expectedOutput": "encoded equals single quote data to be encoded single quote dot encode opening parenthesis single quote ascii single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_230.wav",
+            "expectedOutput": "lol equals list opening parenthesis csv dot reader opening parenthesis open opening parenthesis single quote text dot txt single quote comma single quote rb single quote closing parenthesis comma delimiter equals single quote backslash t single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_231.wav",
+            "expectedOutput": "getattr opening parenthesis my underscore object comma my underscore str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_232.wav",
+            "expectedOutput": "print opening parenthesis dict opening parenthesis zip opening parenthesis LD opening bracket zero closing bracket comma zip opening parenthesis times opening bracket list opening parenthesis d dot values opening parenthesis closing parenthesis closing parenthesis for d in LD closing bracket closing parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_233.wav",
+            "expectedOutput": "sum opening parenthesis opening bracket pair opening bracket zero closing bracket for pair in list underscore of underscore pairs closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_234.wav",
+            "expectedOutput": "d equals ast dot literal underscore eval opening parenthesis double quote opening curly single quote code1 single quote colon one comma single quote code2 single quote colon one closing curly double quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_235.wav",
+            "expectedOutput": "opening bracket word for word in mystring dot split opening parenthesis closing parenthesis if word dot startswith opening parenthesis single quote dollar sign single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_236.wav",
+            "expectedOutput": "text equals re dot sub opening parenthesis single quote xor https question mark colon backslash backslash forward slash backslash backslash forward slash dot times opening bracket backslash backslash r backslash backslash n closing bracket times single quote comma single quote single quote"
+        },
+        {
+            "name": "tts_conala_dataset_237.wav",
+            "expectedOutput": "np dot where opening parenthesis np dot in1d opening parenthesis A comma opening bracket one comma three comma four closing bracket closing parenthesis dot reshape opening parenthesis A dot shape closing parenthesis comma A comma zero closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_238.wav",
+            "expectedOutput": "np dot mean opening parenthesis a comma axis equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_239.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis opening bracket single quote forward slash usr forward slash bin forward slash Rscript single quote comma single quote minus minus vanilla single quote comma single quote forward slash pathto forward slash MyrScript dot r single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_240.wav",
+            "expectedOutput": "subprocess dot call opening parenthesis single quote forward slash usr forward slash bin forward slash Rscript minus minus vanilla forward slash pathto forward slash MyrScript dot r single quote comma shell equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_241.wav",
+            "expectedOutput": "writer dot writeheader opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_242.wav",
+            "expectedOutput": "df dot fillna opening parenthesis df dot mean opening parenthesis axis equals one closing parenthesis comma axis equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_243.wav",
+            "expectedOutput": "time dot strftime opening parenthesis single quote percent Y minus percent m minus percent d percent H colon percent M colon percent S single quote comma time dot localtime opening parenthesis one billion, three hundred and forty-seven million, five hundred and seventeen thousand, three hundred and seventy closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_244.wav",
+            "expectedOutput": "super opening parenthesis Derived comma cls closing parenthesis dot do opening parenthesis a closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_245.wav",
+            "expectedOutput": "a opening bracket np dot where opening parenthesis opening parenthesis a opening bracket colon comma opening parenthesis zero closing parenthesis closing bracket equals equals zero closing parenthesis times opening parenthesis a opening bracket colon comma opening parenthesis one closing parenthesis closing bracket equals equals one"
+        },
+        {
+            "name": "tts_conala_dataset_246.wav",
+            "expectedOutput": "re dot split opening parenthesis single quote plus single quote comma single quote hello world sample text single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_247.wav",
+            "expectedOutput": "len opening parenthesis max opening parenthesis words comma key equals len closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_248.wav",
+            "expectedOutput": "result opening bracket zero closing bracket opening bracket single quote from underscore user single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_249.wav",
+            "expectedOutput": "opening bracket line dot split opening parenthesis closing parenthesis for line in open opening parenthesis single quote File dot txt single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_250.wav",
+            "expectedOutput": "res equals dict opening parenthesis opening parenthesis v comma k closing parenthesis for k comma v in a dot items opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_251.wav",
+            "expectedOutput": "new underscore file equals open opening parenthesis single quote path forward slash to forward slash FILE underscore NAME dot ext single quote comma single quote w single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_252.wav",
+            "expectedOutput": "df dot groupby opening parenthesis opening bracket single quote col1 single quote comma single quote col2 single quote closing bracket closing parenthesis opening bracket single quote col3 single quote closing bracket dot nunique opening parenthesis closing parenthesis dot reset underscore index opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_253.wav",
+            "expectedOutput": "any opening parenthesis key dot startswith opening parenthesis single quote EMP dollar sign dollar sign single quote closing parenthesis for key in dict1 closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_254.wav",
+            "expectedOutput": "opening bracket value for key comma value in list opening parenthesis dict1 dot items opening parenthesis closing parenthesis closing parenthesis if key dot startswith opening parenthesis single quote EMP dollar sign dollar sign single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_255.wav",
+            "expectedOutput": "pd dot DataFrame opening parenthesis opening curly single quote email single quote colon sf dot index comma single quote list single quote colon sf dot values closing curly closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_256.wav",
+            "expectedOutput": "print opening parenthesis single quote backslash t single quote dot join opening parenthesis map opening parenthesis str comma list closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_257.wav",
+            "expectedOutput": "print opening parenthesis single quote backslash xd0 backslash xbf backslash xd1 backslash x80 backslash xd0 backslash xb8 single quote dot encode opening parenthesis single quote raw underscore unicode underscore escape single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_258.wav",
+            "expectedOutput": "single quote Sopet backslash xc3 backslash xb3n single quote dot encode opening parenthesis single quote latin minus one single quote closing parenthesis dot decode opening parenthesis single quote utf minus eight single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_259.wav",
+            "expectedOutput": "image equals image dot resize opening parenthesis opening parenthesis x comma y closing parenthesis comma Image dot ANTIALIAS closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_260.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote n opening parenthesis question mark opening angle equals opening bracket xor n closing bracket n closing parenthesis n plus opening parenthesis question mark equals opening bracket xor n closing bracket closing parenthesis opening parenthesis question mark i closing parenthesis single quote comma"
+        },
+        {
+            "name": "tts_conala_dataset_261.wav",
+            "expectedOutput": "print opening parenthesis single quote opening curly zero colon dot 0f closing curly percent single quote dot format opening parenthesis one dot zero forward slash three times one hundred closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_262.wav",
+            "expectedOutput": "mylist dot sort opening parenthesis key equals lambda x colon x opening bracket single quote title single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_263.wav",
+            "expectedOutput": "l dot sort opening parenthesis key equals lambda x colon x opening bracket single quote title single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_264.wav",
+            "expectedOutput": "l dot sort opening parenthesis key equals lambda x colon opening parenthesis x opening bracket single quote title single quote closing bracket comma x opening bracket single quote title underscore url single quote closing bracket comma x opening bracket single quote id single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_265.wav",
+            "expectedOutput": "heapq dot nlargest opening parenthesis ten comma range opening parenthesis len opening parenthesis l1 closing parenthesis closing parenthesis comma key equals lambda i colon abs opening parenthesis l1 opening bracket i closing bracket minus l2 opening bracket i closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_266.wav",
+            "expectedOutput": "soup dot find underscore all opening parenthesis single quote span single quote comma opening curly single quote class single quote colon single quote starGryB sp single quote closing curly closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_267.wav",
+            "expectedOutput": "df dot to underscore sql opening parenthesis single quote test single quote comma engine comma schema equals single quote a underscore schema single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_268.wav",
+            "expectedOutput": "brackets equals re dot sub opening parenthesis single quote opening bracket xor opening parenthesis closing parenthesis opening curly closing curly opening bracket backslash backslash closing bracket closing bracket single quote comma single quote single quote comma s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_269.wav",
+            "expectedOutput": "list opening parenthesis dict opening parenthesis opening parenthesis x opening bracket zero closing bracket comma x closing parenthesis for x in L closing parenthesis dot values opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_270.wav",
+            "expectedOutput": "opening bracket line dot rstrip opening parenthesis single quote backslash n single quote closing parenthesis for line in file closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_271.wav",
+            "expectedOutput": "opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_272.wav",
+            "expectedOutput": "opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_273.wav",
+            "expectedOutput": "for i in opening bracket i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing bracket colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_274.wav",
+            "expectedOutput": "for i in opening parenthesis i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing parenthesis colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_275.wav",
+            "expectedOutput": "gen equals opening parenthesis i for opening parenthesis i comma x closing parenthesis in enumerate opening parenthesis testlist closing parenthesis if opening parenthesis x equals equals one closing parenthesis closing parenthesis for i in gen colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_276.wav",
+            "expectedOutput": "print opening parenthesis testlist dot index opening parenthesis element closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_277.wav",
+            "expectedOutput": "try colon print opening parenthesis testlist dot index opening parenthesis element closing parenthesis closing parenthesis except ValueError colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_278.wav",
+            "expectedOutput": "max opening parenthesis lis comma key equals lambda item colon item opening bracket one closing bracket closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_279.wav",
+            "expectedOutput": "max opening parenthesis lis comma key equals itemgetter opening parenthesis one closing parenthesis closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_280.wav",
+            "expectedOutput": "time dot sleep opening parenthesis one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_281.wav",
+            "expectedOutput": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis single quote opening parenthesis single quote plus single quote comma single quote dot join opening parenthesis i closing parenthesis plus single quote closing parenthesis single quote for i in L closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_282.wav",
+            "expectedOutput": "b equals models dot CharField opening parenthesis max underscore length equals seven comma default equals single quote zero single quote comma editable equals False closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_283.wav",
+            "expectedOutput": "sorted opening parenthesis list5 comma lambda x colon opening parenthesis degree opening parenthesis x closing parenthesis comma x closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_284.wav",
+            "expectedOutput": "sorted opening parenthesis list5 comma key equals lambda vertex colon opening parenthesis degree opening parenthesis vertex closing parenthesis comma vertex closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_285.wav",
+            "expectedOutput": "opening parenthesis n for n in opening bracket one comma two comma three comma five closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_286.wav",
+            "expectedOutput": "newlist equals opening bracket v for i comma v in enumerate opening parenthesis oldlist closing parenthesis if i not in removelist closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_287.wav",
+            "expectedOutput": "f equals open opening parenthesis single quote yourfile dot txt single quote comma single quote w single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_288.wav",
+            "expectedOutput": "getattr opening parenthesis obj comma single quote attr single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_289.wav",
+            "expectedOutput": "from functools import reduce reduce opening parenthesis lambda a comma b colon a plus b comma opening parenthesis opening parenthesis single quote aa single quote comma closing parenthesis comma opening parenthesis single quote bb single quote comma closing parenthesis comma"
+        },
+        {
+            "name": "tts_conala_dataset_290.wav",
+            "expectedOutput": "map opening parenthesis lambda a colon a opening bracket zero closing bracket comma opening parenthesis opening parenthesis single quote aa single quote comma closing parenthesis comma opening parenthesis single quote bb single quote comma closing parenthesis comma opening parenthesis single quote cc single quote comma"
+        },
+        {
+            "name": "tts_conala_dataset_291.wav",
+            "expectedOutput": "df opening bracket single quote range single quote closing bracket dot replace opening parenthesis single quote comma single quote comma single quote minus single quote comma inplace equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_292.wav",
+            "expectedOutput": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "name": "tts_conala_dataset_293.wav",
+            "expectedOutput": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "name": "tts_conala_dataset_294.wav",
+            "expectedOutput": "result equals opening parenthesis opening bracket a for opening parenthesis a comma b closing parenthesis in original closing bracket comma opening bracket b for opening parenthesis a comma b closing parenthesis in original closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_295.wav",
+            "expectedOutput": "result equals opening parenthesis opening parenthesis a for opening parenthesis a comma b closing parenthesis in original closing parenthesis comma opening parenthesis b for opening parenthesis a comma b closing parenthesis in original closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_296.wav",
+            "expectedOutput": "zip opening parenthesis times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma opening parenthesis single quote"
+        },
+        {
+            "name": "tts_conala_dataset_297.wav",
+            "expectedOutput": "map opening parenthesis None comma times opening bracket opening parenthesis single quote a single quote comma one closing parenthesis comma opening parenthesis single quote b single quote comma two closing parenthesis comma opening parenthesis single quote c single quote comma three closing parenthesis comma"
+        },
+        {
+            "name": "tts_conala_dataset_298.wav",
+            "expectedOutput": "json dot dumps opening parenthesis Decimal opening parenthesis single quote three dot nine single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_299.wav",
+            "expectedOutput": "d opening bracket single quote mynewkey single quote closing bracket equals single quote mynewvalue single quote"
+        },
+        {
+            "name": "tts_conala_dataset_300.wav",
+            "expectedOutput": "data dot update opening parenthesis opening curly single quote a single quote colon one comma closing curly closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_301.wav",
+            "expectedOutput": "data dot update opening parenthesis dict opening parenthesis a equals one closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_302.wav",
+            "expectedOutput": "data dot update opening parenthesis a equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_303.wav",
+            "expectedOutput": "max opening parenthesis opening bracket max opening parenthesis i closing parenthesis for i in matrix closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_304.wav",
+            "expectedOutput": "answer equals str opening parenthesis round opening parenthesis answer comma two closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_305.wav",
+            "expectedOutput": "ip equals re dot findall opening parenthesis single quote opening bracket zero minus nine closing bracket plus opening parenthesis question mark colon backslash backslash dot opening bracket zero minus nine closing bracket plus closing parenthesis opening curly three closing curly single quote comma s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_306.wav",
+            "expectedOutput": "df dot groupby opening parenthesis single quote A single quote closing parenthesis dot filter opening parenthesis lambda x colon len opening parenthesis x closing parenthesis closing angle one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_307.wav",
+            "expectedOutput": "opening bracket x for x in myfile dot splitlines opening parenthesis closing parenthesis if x exclamation mark equals single quote single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_308.wav",
+            "expectedOutput": "lst equals map opening parenthesis int comma open opening parenthesis single quote filename dot txt single quote closing parenthesis dot readlines opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_309.wav",
+            "expectedOutput": "plt dot colorbar opening parenthesis mappable equals mappable comma cax equals ax3 closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_310.wav",
+            "expectedOutput": "Counter opening parenthesis single quote single quote dot join opening parenthesis df opening bracket single quote text single quote closing bracket closing parenthesis dot split opening parenthesis closing parenthesis closing parenthesis dot most underscore common opening parenthesis one hundred closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_311.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote opening parenthesis dot plus question mark closing parenthesis colon opening parenthesis dot plus question mark closing parenthesis backslash backslash b question mark single quote comma text closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_312.wav",
+            "expectedOutput": "list opening parenthesis itertools dot combinations opening parenthesis opening parenthesis one comma two comma three closing parenthesis comma two closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_313.wav",
+            "expectedOutput": "datetime dot now opening parenthesis pytz dot utc closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_314.wav",
+            "expectedOutput": "list2 equals opening bracket x for x in list1 if x exclamation mark equals opening bracket closing bracket closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_315.wav",
+            "expectedOutput": "list2 equals opening bracket x for x in list1 if x closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_316.wav",
+            "expectedOutput": "return HttpResponse opening parenthesis data comma mimetype equals single quote application forward slash json single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_317.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote opening parenthesis dot times question mark closing parenthesis backslash backslash opening bracket dot times question mark backslash backslash closing bracket single quote comma example underscore str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_318.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote opening parenthesis dot times question mark closing parenthesis opening parenthesis question mark colon backslash backslash opening bracket dot times question mark backslash backslash closing bracket or dollar sign closing parenthesis single quote comma example underscore str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_319.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis dot plus question mark backslash backslash closing parenthesis or backslash backslash w single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_320.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis opening parenthesis dot times question mark closing parenthesis backslash backslash closing parenthesis or opening parenthesis backslash backslash w closing parenthesis single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_321.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote backslash backslash opening parenthesis dot times question mark backslash backslash closing parenthesis or backslash backslash w single quote comma single quote opening parenthesis zyx closing parenthesis bc single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_322.wav",
+            "expectedOutput": "elements equals opening bracket single quote percent opening curly zero closing curly percent single quote dot format opening parenthesis element closing parenthesis for element in elements closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_323.wav",
+            "expectedOutput": "subprocess dot Popen opening parenthesis opening bracket single quote background minus process single quote comma single quote arguments single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_324.wav",
+            "expectedOutput": "opening bracket mydict opening bracket x closing bracket for x in mykeys closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_325.wav",
+            "expectedOutput": "dict opening parenthesis opening bracket opening parenthesis single quote Name single quote comma single quote Joe single quote closing parenthesis comma opening parenthesis single quote Age single quote comma twenty-two closing parenthesis closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_326.wav",
+            "expectedOutput": "data dot reshape opening parenthesis minus one comma j closing parenthesis dot mean opening parenthesis axis equals one closing parenthesis dot reshape opening parenthesis data dot shape opening bracket zero closing bracket comma minus one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_327.wav",
+            "expectedOutput": "print opening parenthesis s dot encode opening parenthesis single quote unicode minus escape single quote closing parenthesis dot replace opening parenthesis single quote double quote single quote comma single quote backslash backslash double quote single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_328.wav",
+            "expectedOutput": "re dot split opening parenthesis single quote opening parenthesis backslash backslash W plus closing parenthesis single quote comma s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_329.wav",
+            "expectedOutput": "df dot plot opening parenthesis kind equals single quote barh single quote comma stacked equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_330.wav",
+            "expectedOutput": "opening curly i opening bracket one closing bracket colon i opening bracket zero closing bracket for i in list opening parenthesis myDictionary dot items opening parenthesis closing parenthesis closing parenthesis closing curly"
+        },
+        {
+            "name": "tts_conala_dataset_331.wav",
+            "expectedOutput": "opening bracket i for i comma j in enumerate opening parenthesis myList closing parenthesis if single quote how single quote in j dot lower opening parenthesis closing parenthesis or single quote what single quote in j dot lower opening parenthesis closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_332.wav",
+            "expectedOutput": "isinstance opening parenthesis obj comma str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_333.wav",
+            "expectedOutput": "isinstance opening parenthesis o comma str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_334.wav",
+            "expectedOutput": "opening parenthesis type opening parenthesis o closing parenthesis is str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_335.wav",
+            "expectedOutput": "isinstance opening parenthesis o comma str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_336.wav",
+            "expectedOutput": "isinstance opening parenthesis obj underscore to underscore test comma str closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_337.wav",
+            "expectedOutput": "list2 dot extend opening parenthesis list1 closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_338.wav",
+            "expectedOutput": "list1 dot extend opening parenthesis mylog closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_339.wav",
+            "expectedOutput": "c dot extend opening parenthesis a closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_340.wav",
+            "expectedOutput": "for line in mylog colon list1 dot append opening parenthesis line closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_341.wav",
+            "expectedOutput": "b dot append opening parenthesis opening parenthesis a opening bracket zero closing bracket opening bracket zero closing bracket comma a opening bracket zero closing bracket opening bracket two closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_342.wav",
+            "expectedOutput": "app dot config opening bracket single quote SECRET underscore KEY single quote closing bracket equals single quote Your underscore secret underscore string single quote"
+        },
+        {
+            "name": "tts_conala_dataset_343.wav",
+            "expectedOutput": "pd dot DataFrame opening parenthesis out dot tolist opening parenthesis closing parenthesis comma columns equals opening bracket single quote out minus one single quote comma single quote out minus two single quote closing bracket comma index equals out dot index closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_344.wav",
+            "expectedOutput": "opening bracket x for x in range opening parenthesis len opening parenthesis stocks underscore list closing parenthesis closing parenthesis if stocks underscore list opening bracket x closing bracket equals equals single quote MSFT single quote closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_345.wav",
+            "expectedOutput": "ax dot set underscore xticklabels opening parenthesis labels comma rotation equals forty-five closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_346.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote opening bracket xor backslash backslash w closing bracket single quote comma single quote single quote comma s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_347.wav",
+            "expectedOutput": "os dot path dot basename opening parenthesis os dot path dot dirname opening parenthesis os dot path dot realpath opening parenthesis underscore underscore file underscore underscore closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_348.wav",
+            "expectedOutput": "print opening parenthesis re dot findall opening parenthesis double quote single quote backslash backslash backslash backslash opening bracket zero minus seven closing bracket opening curly one comma three closing curly single quote double quote comma str closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_349.wav",
+            "expectedOutput": "re dot split opening parenthesis single quote opening bracket closing bracket opening parenthesis question mark equals opening bracket A minus Z closing bracket plus backslash backslash b closing parenthesis single quote comma input closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_350.wav",
+            "expectedOutput": "re dot split opening parenthesis single quote opening bracket closing bracket opening parenthesis question mark equals opening bracket A minus Z closing bracket closing parenthesis single quote comma input closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_351.wav",
+            "expectedOutput": "r equals requests dot post opening parenthesis url comma files equals files comma headers equals headers comma data equals data closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_352.wav",
+            "expectedOutput": "open opening parenthesis single quote filename single quote comma single quote wb single quote closing parenthesis dot write opening parenthesis bytes underscore closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_353.wav",
+            "expectedOutput": "opening bracket dct opening bracket k closing bracket for k in lst closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_354.wav",
+            "expectedOutput": "x dot set underscore index opening parenthesis single quote name single quote closing parenthesis dot index dot get underscore duplicates opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_355.wav",
+            "expectedOutput": "round opening parenthesis one dot nine hundred and twenty-three billion, three hundred and twenty-eight million, four hundred and thirty-seven thousand, four hundred and fifty-two comma three closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_356.wav",
+            "expectedOutput": "sorted opening parenthesis li comma key equals lambda x colon datetime dot strptime opening parenthesis x opening bracket one closing bracket comma single quote percent d forward slash percent m forward slash percent Y single quote closing parenthesis comma reverse equals"
+        },
+        {
+            "name": "tts_conala_dataset_357.wav",
+            "expectedOutput": "ax dot set underscore rlabel underscore position opening parenthesis one hundred and thirty-five closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_358.wav",
+            "expectedOutput": "os dot path dot isabs opening parenthesis my underscore path closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_359.wav",
+            "expectedOutput": "len opening parenthesis list opening parenthesis yourdict dot keys opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_360.wav",
+            "expectedOutput": "len opening parenthesis set opening parenthesis open opening parenthesis yourdictfile closing parenthesis dot read opening parenthesis closing parenthesis dot split opening parenthesis closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_361.wav",
+            "expectedOutput": "df dot groupby opening parenthesis single quote id single quote closing parenthesis dot first opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_362.wav",
+            "expectedOutput": "pd dot concat opening parenthesis opening bracket df opening bracket zero closing bracket dot apply opening parenthesis pd dot Series closing parenthesis comma df opening bracket one closing bracket closing bracket comma axis equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_363.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote src equals double quote js forward slash opening parenthesis opening bracket xor double quote closing bracket times backslash backslash bjquery backslash backslash b opening bracket xor double quote closing bracket times closing parenthesis double quote single quote comma data"
+        },
+        {
+            "name": "tts_conala_dataset_364.wav",
+            "expectedOutput": "sum opening parenthesis int opening parenthesis float opening parenthesis item closing parenthesis closing parenthesis for item in opening bracket underscore f for underscore f in opening bracket single quote single quote comma single quote three dot four single quote comma single quote single quote comma"
+        },
+        {
+            "name": "tts_conala_dataset_365.wav",
+            "expectedOutput": "subprocess dot Popen opening parenthesis opening bracket single quote c colon backslash backslash Program Files backslash backslash VMware backslash backslash VMware Server backslash backslash vmware minus cmd dot bat single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_366.wav",
+            "expectedOutput": "q dot put opening parenthesis opening parenthesis minus n comma n closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_367.wav",
+            "expectedOutput": "df opening bracket single quote group single quote closing bracket dot plot opening parenthesis kind equals single quote bar single quote comma color equals opening bracket single quote r single quote comma single quote g single quote comma single quote b single quote comma single quote"
+        },
+        {
+            "name": "tts_conala_dataset_368.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote opening parenthesis opening bracket a minus fA minus F backslash backslash d closing bracket opening curly thirty-two closing curly closing parenthesis single quote comma data closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_369.wav",
+            "expectedOutput": "len opening parenthesis my underscore list closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_370.wav",
+            "expectedOutput": "len opening parenthesis l closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_371.wav",
+            "expectedOutput": "len opening parenthesis s closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_372.wav",
+            "expectedOutput": "len opening parenthesis my underscore tuple closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_373.wav",
+            "expectedOutput": "len opening parenthesis my underscore string closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_374.wav",
+            "expectedOutput": "double quote double quote double quote backslash backslash a double quote double quote double quote dot decode opening parenthesis single quote string underscore escape single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_375.wav",
+            "expectedOutput": "double quote double quote double quote obama double quote double quote double quote dot replace opening parenthesis single quote a single quote comma single quote percent temp percent single quote closing parenthesis dot replace opening parenthesis single quote b single quote comma single quote a single quote closing parenthesis dot replace"
+        },
+        {
+            "name": "tts_conala_dataset_376.wav",
+            "expectedOutput": "shutil dot rmtree opening parenthesis single quote forward slash folder underscore name single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_377.wav",
+            "expectedOutput": "data opening bracket single quote weekday single quote closing bracket equals data opening bracket single quote my underscore dt single quote closing bracket dot apply opening parenthesis lambda x colon x dot weekday opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_378.wav",
+            "expectedOutput": "sorted opening parenthesis x comma key equals x dot get comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_379.wav",
+            "expectedOutput": "sorted opening parenthesis list opening parenthesis x dot items opening parenthesis closing parenthesis closing parenthesis comma key equals lambda pair colon pair opening bracket one closing bracket comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_380.wav",
+            "expectedOutput": "np dot vstack opening parenthesis opening parenthesis a comma b closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_381.wav",
+            "expectedOutput": "print opening parenthesis concatenate opening parenthesis opening parenthesis a comma b closing parenthesis comma axis equals zero closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_382.wav",
+            "expectedOutput": "print opening parenthesis concatenate opening parenthesis opening parenthesis a comma b closing parenthesis comma axis equals one closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_383.wav",
+            "expectedOutput": "c equals np dot r underscore opening bracket opening parenthesis a opening bracket None comma colon closing bracket comma b opening bracket None comma colon closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_384.wav",
+            "expectedOutput": "np dot array opening parenthesis opening parenthesis a comma b closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_385.wav",
+            "expectedOutput": "print opening parenthesis socket dot getaddrinfo opening parenthesis single quote google dot com single quote comma eighty closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_386.wav",
+            "expectedOutput": "df dot xs opening parenthesis single quote sat single quote comma level equals single quote day single quote comma drop underscore level equals False closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_387.wav",
+            "expectedOutput": "return HttpResponse opening parenthesis single quote Unauthorized single quote comma status equals four hundred and one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_388.wav",
+            "expectedOutput": "Flask opening parenthesis underscore underscore name underscore underscore comma template underscore folder equals single quote wherever single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_389.wav",
+            "expectedOutput": "session dot execute opening parenthesis single quote INSERT INTO t1 opening parenthesis SELECT times FROM t2 closing parenthesis single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_390.wav",
+            "expectedOutput": "c2 dot sort opening parenthesis key equals lambda row colon row opening bracket two closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_391.wav",
+            "expectedOutput": "c2 dot sort opening parenthesis key equals lambda row colon opening parenthesis row opening bracket two closing bracket comma row opening bracket one closing bracket comma row opening bracket zero closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_392.wav",
+            "expectedOutput": "c2 dot sort opening parenthesis key equals lambda row colon opening parenthesis row opening bracket two closing bracket comma row opening bracket one closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_393.wav",
+            "expectedOutput": "matplotlib dot rc opening parenthesis single quote font single quote comma times times opening curly single quote sans minus serif single quote colon single quote Arial single quote comma single quote family single quote colon single quote sans minus serif single quote closing curly closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_394.wav",
+            "expectedOutput": "df opening bracket single quote date single quote closing bracket dot apply opening parenthesis lambda x colon x dot toordinal opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_395.wav",
+            "expectedOutput": "element dot get underscore attribute opening parenthesis single quote innerHTML single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_396.wav",
+            "expectedOutput": "df dot index dot get underscore loc opening parenthesis single quote bob single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_397.wav",
+            "expectedOutput": "os dot system opening parenthesis single quote gnome minus terminal minus e backslash single quote bash minus c double quote sudo apt minus get update semicolon exec bash double quote backslash single quote single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_398.wav",
+            "expectedOutput": "my underscore dict dot update opening parenthesis opening curly single quote third underscore key single quote colon one closing curly closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_399.wav",
+            "expectedOutput": "my underscore list equals opening bracket closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_400.wav",
+            "expectedOutput": "my underscore list dot append opening parenthesis twelve closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_401.wav",
+            "expectedOutput": "myList dot insert opening parenthesis zero comma single quote wuggah single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_402.wav",
+            "expectedOutput": "double quote double quote double quote backslash backslash xF3 backslash backslash xBE backslash backslash x80 backslash backslash x80 double quote double quote double quote dot replace opening parenthesis single quote backslash backslash x single quote comma single quote single quote closing parenthesis dot decode"
+        },
+        {
+            "name": "tts_conala_dataset_403.wav",
+            "expectedOutput": "df opening bracket df dot columns opening bracket minus one closing bracket closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_404.wav",
+            "expectedOutput": "df dot loc opening bracket df opening bracket single quote Letters single quote closing bracket equals equals single quote C single quote comma single quote Letters single quote closing bracket dot values opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_405.wav",
+            "expectedOutput": "np dot column underscore stack opening parenthesis opening parenthesis opening bracket one comma two comma three closing bracket comma opening bracket four comma five comma six closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_406.wav",
+            "expectedOutput": "type opening parenthesis i closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_407.wav",
+            "expectedOutput": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_408.wav",
+            "expectedOutput": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_409.wav",
+            "expectedOutput": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_410.wav",
+            "expectedOutput": "type opening parenthesis v closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_411.wav",
+            "expectedOutput": "print opening parenthesis type opening parenthesis variable underscore name closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_412.wav",
+            "expectedOutput": "next opening parenthesis itertools dot islice opening parenthesis range opening parenthesis ten closing parenthesis comma five comma five plus one closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_413.wav",
+            "expectedOutput": "print opening parenthesis single quote double quote opening curly closing curly double quote single quote dot format opening parenthesis word closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_414.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis list closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_415.wav",
+            "expectedOutput": "y equals opening bracket opening bracket closing bracket for n in range opening parenthesis two closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_416.wav",
+            "expectedOutput": "data equals opening bracket line dot strip opening parenthesis closing parenthesis for line in open opening parenthesis single quote C colon forward slash name forward slash MyDocuments forward slash numbers single quote comma single quote r single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_417.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket char for char in single quote it is icy single quote if char exclamation mark equals single quote i single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_418.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote i single quote comma single quote single quote comma single quote it is icy single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_419.wav",
+            "expectedOutput": "double quote double quote double quote it is icy double quote double quote double quote dot replace opening parenthesis single quote i single quote comma single quote single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_420.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket char for char in single quote it is icy single quote if char exclamation mark equals single quote i single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_421.wav",
+            "expectedOutput": "df dot dropna opening parenthesis subset equals opening bracket one closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_422.wav",
+            "expectedOutput": "opening bracket x for x in myList if x dot n equals equals thirty closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_423.wav",
+            "expectedOutput": "nums equals opening bracket int opening parenthesis x closing parenthesis for x in intstringlist closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_424.wav",
+            "expectedOutput": "map opening parenthesis int comma eval opening parenthesis input opening parenthesis single quote Enter the unfriendly numbers colon single quote closing parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_425.wav",
+            "expectedOutput": "sys dot stdout dot write opening parenthesis single quote dot single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_426.wav",
+            "expectedOutput": "int opening parenthesis round opening parenthesis two dot fifty-one times one hundred closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_427.wav",
+            "expectedOutput": "os dot chdir opening parenthesis single quote forward slash mydir single quote closing parenthesis for file in glob dot glob opening parenthesis single quote times dot txt single quote closing parenthesis colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_428.wav",
+            "expectedOutput": "for file in os dot listdir opening parenthesis single quote forward slash mydir single quote closing parenthesis colon if file dot endswith opening parenthesis single quote dot txt single quote closing parenthesis colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_429.wav",
+            "expectedOutput": "for opening parenthesis root comma dirs comma files closing parenthesis in os dot walk opening parenthesis single quote forward slash mydir single quote closing parenthesis colon for file in files colon if file dot endswith opening parenthesis single quote dot txt single quote closing parenthesis colon"
+        },
+        {
+            "name": "tts_conala_dataset_430.wav",
+            "expectedOutput": "df dot plot opening parenthesis legend equals False closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_431.wav",
+            "expectedOutput": "for i in range opening parenthesis two hundred and fifty-six closing parenthesis colon for j in range opening parenthesis two hundred and fifty-six closing parenthesis colon ip equals opening parenthesis single quote one hundred and ninety-two dot one hundred and sixty-eight dot percent d dot percent d single quote percent opening parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_432.wav",
+            "expectedOutput": "for opening parenthesis i comma j closing parenthesis in product opening parenthesis list opening parenthesis range opening parenthesis two hundred and fifty-six closing parenthesis closing parenthesis comma list opening parenthesis range opening parenthesis two hundred and fifty-six closing parenthesis closing parenthesis closing parenthesis colon pass"
+        },
+        {
+            "name": "tts_conala_dataset_433.wav",
+            "expectedOutput": "generator equals iter underscore iprange opening parenthesis single quote one hundred and ninety-two dot one hundred and sixty-eight dot one dot one single quote comma single quote one hundred and ninety-two dot one hundred and sixty-eight dot two hundred and fifty-five dot two hundred and fifty-five single quote comma step equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_434.wav",
+            "expectedOutput": "sum opening parenthesis one opening angle opening angle i for i comma b in enumerate opening parenthesis x closing parenthesis if b closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_435.wav",
+            "expectedOutput": "target dot write opening parenthesis single quote percent r backslash n percent r backslash n percent r backslash n single quote percent opening parenthesis line1 comma line2 comma line3 closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_436.wav",
+            "expectedOutput": "opening bracket y for x in data for y in opening parenthesis x if isinstance opening parenthesis x comma list closing parenthesis else opening bracket x closing bracket closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_437.wav",
+            "expectedOutput": "print opening parenthesis single quote foo backslash nbar single quote dot encode opening parenthesis single quote string underscore escape single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_438.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis s dot rsplit opening parenthesis single quote comma single quote comma one closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_439.wav",
+            "expectedOutput": "opening parenthesis x opening bracket one colon closing bracket plus x opening bracket colon minus one closing bracket closing parenthesis forward slash two"
+        },
+        {
+            "name": "tts_conala_dataset_440.wav",
+            "expectedOutput": "x opening bracket colon minus one closing bracket plus opening parenthesis x opening bracket one colon closing bracket minus x opening bracket colon minus one closing bracket closing parenthesis forward slash two"
+        },
+        {
+            "name": "tts_conala_dataset_441.wav",
+            "expectedOutput": "arr equals numpy dot fromiter opening parenthesis codecs dot open opening parenthesis single quote new dot txt single quote comma encoding equals single quote utf minus eight single quote closing parenthesis comma dtype equals single quote opening angle U2 single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_442.wav",
+            "expectedOutput": "l equals sorted opening parenthesis l comma key equals itemgetter opening parenthesis single quote time single quote closing parenthesis comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_443.wav",
+            "expectedOutput": "l equals sorted opening parenthesis l comma key equals lambda a colon a opening bracket single quote time single quote closing bracket comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_444.wav",
+            "expectedOutput": "df dot loc opening bracket df opening bracket zero closing bracket dot str dot contains opening parenthesis single quote opening parenthesis Hel or Just closing parenthesis single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_445.wav",
+            "expectedOutput": "re dot search opening parenthesis single quote backslash backslash opening bracket opening parenthesis dot times closing parenthesis backslash backslash closing bracket single quote comma your underscore string closing parenthesis dot group opening parenthesis one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_446.wav",
+            "expectedOutput": "opening bracket d dot strftime opening parenthesis single quote percent Y percent m percent d single quote closing parenthesis for d in pandas dot date underscore range opening parenthesis single quote twenty million, one hundred and thirty thousand, two hundred and twenty-six single quote comma single quote twenty million, one hundred and thirty thousand, three hundred and two single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_447.wav",
+            "expectedOutput": "double quote double quote double quote The big brown fox is brown double quote double quote double quote dot count opening parenthesis single quote brown single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_448.wav",
+            "expectedOutput": "json dot loads opening parenthesis request dot body closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_449.wav",
+            "expectedOutput": "urllib dot request dot urlretrieve opening parenthesis url comma file underscore name closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_450.wav",
+            "expectedOutput": "text dot split opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_451.wav",
+            "expectedOutput": "text dot split opening parenthesis single quote comma single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_452.wav",
+            "expectedOutput": "line dot split opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_453.wav",
+            "expectedOutput": "opening bracket re dot sub opening parenthesis single quote opening parenthesis question mark opening angle exclamation mark backslash backslash d closing parenthesis backslash backslash dot opening parenthesis question mark exclamation mark backslash backslash d closing parenthesis single quote comma single quote single quote comma i closing parenthesis for"
+        },
+        {
+            "name": "tts_conala_dataset_454.wav",
+            "expectedOutput": "sorted opening parenthesis list underscore of underscore strings comma key equals lambda s colon s dot split opening parenthesis single quote comma single quote closing parenthesis opening bracket one closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_455.wav",
+            "expectedOutput": "subprocess dot check underscore call opening parenthesis single quote vasp or tee tee underscore output single quote comma shell equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_456.wav",
+            "expectedOutput": "opening bracket element for element in lst if isinstance opening parenthesis element comma int closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_457.wav",
+            "expectedOutput": "opening bracket element for element in lst if not isinstance opening parenthesis element comma str closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_458.wav",
+            "expectedOutput": "newlist equals sorted opening parenthesis list underscore to underscore be underscore sorted comma key equals lambda k colon k opening bracket single quote name single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_459.wav",
+            "expectedOutput": "newlist equals sorted opening parenthesis l comma key equals itemgetter opening parenthesis single quote name single quote closing parenthesis comma reverse equals True closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_460.wav",
+            "expectedOutput": "list underscore of underscore dicts dot sort opening parenthesis key equals operator dot itemgetter opening parenthesis single quote name single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_461.wav",
+            "expectedOutput": "list underscore of underscore dicts dot sort opening parenthesis key equals operator dot itemgetter opening parenthesis single quote age single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_462.wav",
+            "expectedOutput": "df dot groupby opening parenthesis single quote prots single quote closing parenthesis dot sum opening parenthesis closing parenthesis dot sort opening parenthesis single quote scores single quote comma ascending equals False closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_463.wav",
+            "expectedOutput": "double quote double quote double quote comma double quote double quote double quote dot join opening parenthesis trans opening bracket single quote category single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_464.wav",
+            "expectedOutput": "double quote double quote double quote double quote double quote double quote dot join opening parenthesis opening bracket single quote A single quote comma single quote B single quote comma single quote C single quote comma single quote D single quote closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_465.wav",
+            "expectedOutput": "json dot load opening parenthesis urllib dot request dot urlopen opening parenthesis single quote url single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_466.wav",
+            "expectedOutput": "opening bracket x for x in sents if not x dot startswith opening parenthesis single quote at dollar sign backslash t single quote closing parenthesis and not x dot startswith opening parenthesis single quote single quote closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_467.wav",
+            "expectedOutput": "Entry dot objects dot filter opening parenthesis pub underscore date underscore underscore contains equals single quote eight colon zero single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_468.wav",
+            "expectedOutput": "list dot sort opening parenthesis key equals lambda item colon opening parenthesis item opening bracket single quote points single quote closing bracket comma item opening bracket single quote time single quote closing bracket closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_469.wav",
+            "expectedOutput": "opening parenthesis t minus datetime dot datetime opening parenthesis one thousand, nine hundred and seventy comma one comma one closing parenthesis closing parenthesis dot total underscore seconds opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_470.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote opening parenthesis backslash backslash underscore a closing parenthesis question mark backslash backslash dot opening parenthesis opening bracket xor backslash backslash dot closing bracket times closing parenthesis dollar sign single quote comma single quote underscore suff dot backslash"
+        },
+        {
+            "name": "tts_conala_dataset_471.wav",
+            "expectedOutput": "import imp imp dot reload opening parenthesis module closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_472.wav",
+            "expectedOutput": "struct dot unpack opening parenthesis single quote H single quote comma struct dot pack opening parenthesis single quote h single quote comma number closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_473.wav",
+            "expectedOutput": "numlist equals opening bracket float opening parenthesis x closing parenthesis for x in numlist closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_474.wav",
+            "expectedOutput": "df dot to underscore csv opening parenthesis filename comma index equals False closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_475.wav",
+            "expectedOutput": "json underscore data equals json dot loads opening parenthesis unescaped closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_476.wav",
+            "expectedOutput": "opening bracket chr opening parenthesis i closing parenthesis for i in range opening parenthesis one hundred and twenty-seven closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_477.wav",
+            "expectedOutput": "newFile dot write opening parenthesis struct dot pack opening parenthesis single quote 5B single quote comma times newFileBytes closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_478.wav",
+            "expectedOutput": "re dot sub opening parenthesis single quote xor opening bracket A minus Z0 minus nine closing bracket times opening parenthesis question mark exclamation mark opening bracket a minus z closing bracket closing parenthesis single quote comma single quote single quote comma string closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_479.wav",
+            "expectedOutput": "list opening parenthesis dict dot keys opening parenthesis closing parenthesis closing parenthesis opening bracket minus one closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_480.wav",
+            "expectedOutput": "print opening parenthesis single quote hi there single quote comma file equals f closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_481.wav",
+            "expectedOutput": "f equals open opening parenthesis single quote myfile single quote comma single quote w single quote closing parenthesis f dot write opening parenthesis single quote hi there backslash n single quote closing parenthesis f dot close opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_482.wav",
+            "expectedOutput": "with open opening parenthesis single quote somefile dot txt single quote comma single quote a single quote closing parenthesis as the underscore file colon the underscore file dot write opening parenthesis single quote Hello backslash n single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_483.wav",
+            "expectedOutput": "s dot encode opening parenthesis single quote iso minus eight thousand, eight hundred and fifty-nine minus fifteen single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_484.wav",
+            "expectedOutput": "AuthorizedEmail dot objects dot filter opening parenthesis group equals group closing parenthesis dot order underscore by opening parenthesis single quote minus added single quote closing parenthesis opening bracket zero closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_485.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote Test opening parenthesis opening bracket zero minus nine dot closing bracket times opening bracket zero minus nine closing bracket plus closing parenthesis single quote comma text closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_486.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote Test opening parenthesis opening bracket backslash backslash d dot closing bracket times backslash backslash d plus closing parenthesis single quote comma text closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_487.wav",
+            "expectedOutput": "os dot system opening parenthesis single quote powershell dot exe single quote comma single quote script dot ps1 single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_488.wav",
+            "expectedOutput": "b dot sort opening parenthesis key equals lambda x colon x opening bracket one closing bracket opening bracket two closing bracket closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_489.wav",
+            "expectedOutput": "list opening parenthesis cf dot get underscore range opening parenthesis closing parenthesis dot get underscore keys opening parenthesis closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_490.wav",
+            "expectedOutput": "datetime dot datetime dot now opening parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_491.wav",
+            "expectedOutput": "next opening parenthesis i for i comma x in enumerate opening parenthesis lst closing parenthesis if not isinstance opening parenthesis x comma bool closing parenthesis and x equals equals one closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_492.wav",
+            "expectedOutput": "a opening bracket colon closing bracket equals opening bracket opening parenthesis x minus thirteen closing parenthesis for x in a closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_493.wav",
+            "expectedOutput": "random dot choice opening parenthesis os dot listdir opening parenthesis single quote C colon backslash backslash single quote closing parenthesis closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_494.wav",
+            "expectedOutput": "max opening parenthesis x dot min opening parenthesis closing parenthesis comma x dot max opening parenthesis closing parenthesis comma key equals abs closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_495.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote double quote opening parenthesis http dot times question mark closing parenthesis double quote single quote comma s comma re dot MULTILINE or re dot DOTALL closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_496.wav",
+            "expectedOutput": "re dot findall opening parenthesis single quote http colon forward slash forward slash opening bracket xor t closing bracket opening bracket xor s double quote closing bracket plus backslash backslash dot html single quote comma document closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_497.wav",
+            "expectedOutput": "mystring dot replace opening parenthesis single quote single quote comma single quote exclamation mark exclamation mark single quote closing parenthesis dot split opening parenthesis single quote exclamation mark single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_498.wav",
+            "expectedOutput": "open opening parenthesis path comma single quote r single quote closing parenthesis"
+        },
+        {
+            "name": "tts_conala_dataset_499.wav",
+            "expectedOutput": "opening bracket opening bracket sum opening parenthesis item closing parenthesis for item in zip opening parenthesis times items closing parenthesis closing bracket for items in zip opening parenthesis times data closing parenthesis closing bracket"
+        },
+        {
+            "name": "tts_conala_dataset_500.wav",
+            "expectedOutput": "a opening bracket colon comma opening parenthesis np dot newaxis closing parenthesis closing bracket"
+        }
+    ]
+}
