@@ -61,6 +61,9 @@ from os.path import basename
 logger.info('Starting the experiment')
 results = []
 models = ["base.en", "small.en", "medium.en", "large-v1", "large-v2", "large-v3"]
+transcribe_settings = {
+    "language": "en"
+}
 for model_size in models:
     current_corpus = []
     logger.info(f'Running model: {model_size}')
@@ -76,7 +79,7 @@ for model_size in models:
         logger.info(f'Processing      {basename(data.file_path)}')
         
 
-        transcript, _ = model.transcribe(file_path)
+        transcript, _ = model.transcribe(file_path, **transcribe_settings)
         output = " ".join([segment.text for segment in transcript])
         logger.debug(f'Unfiltered      Expected: {expected}')
         logger.debug(f'Unfiltered      Output:   {output}')

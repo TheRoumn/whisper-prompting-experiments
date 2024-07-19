@@ -32,7 +32,7 @@ path_to_root = '../' #if in_dev else './'
 
 logger = utils.setupLogging(logging.INFO, logging.DEBUG, experiment_name, path_to_root)
 
-model_size = 'base.en' if just_test else 'large-v3'
+model_size = 'base.en' if just_test else 'large-v1'
 
 download_root =  path_to_root + './.cache/whisper_models/'
 
@@ -61,11 +61,9 @@ model = fw.WhisperModel(model_size_or_path=model_size,
 normalizer = utils.TextNormalizer()
 from os.path import basename
 
-# TODO finde better templates
-
-# logger.info(f'Running the experiment with {i} templates')
 transcribe_settings = {
-    "initial_prompt": "",
+    "initial_prompt": "the expected transcription output",
+    "language": "en"
 }
 
 results = []
@@ -113,7 +111,7 @@ logger.info(f'WER aggregated: {corpus_wer}')
 # Results saving
 json_dict = experiment_name_info | {"results": results, "corpus_wer": corpus_wer} | {"transcribe_settings": transcribe_settings}
 
-with open(f'./results/{experiment_name}_results.json', 'w') as f:
+with open(f'./results/{experiment_name}_{model_size}_results.json', 'w') as f:
     logger.info('Saving the results')
     json.dump(json_dict, f, indent=4)
 

@@ -5,6 +5,7 @@
 import json
 from os.path import join
 from collections import namedtuple
+from utils import getLogger
 
 # Record holding all the needed information about a dataset track.
 DatasetRecord = namedtuple('DatasetRecord', ['file_path', 'sample_rate', 'datatype', 'transcript'])
@@ -57,12 +58,13 @@ class DatasetLoader:
     def __init__(self, dataset_path, path_to_root = '../'):
         self.dataset_path = dataset_path
         self.path_to_root = path_to_root
+        self.logger = getLogger()
 
     def load(self, part : str = 'generated'):
         """Load the dataset info file from the given path and returns the Dataset."""
 
         file_path = join(self.path_to_root, self.dataset_path, part, 'info.json')
-        print('Loading dataset info from: ' + file_path)
+        self.logger.debug('Loading dataset info from: ' + file_path)
         info_file = open(file_path)
         dataset_info = json.load(info_file)
         info_file.close()

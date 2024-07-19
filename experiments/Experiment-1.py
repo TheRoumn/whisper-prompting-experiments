@@ -23,7 +23,7 @@ just_test = False
 
 # %%
 # experiment values
-experiment_name = 'Experiment_1-v2'
+experiment_name = 'Experiment_1'
 
 
 # %%
@@ -34,7 +34,7 @@ logger = utils.setupLogging(logging.INFO, logging.DEBUG, experiment_name, path_t
 
 just_test = False
 
-model_size = 'base.en' if just_test else 'large-v3'
+model_size = 'base.en' if just_test else 'large-v1'
 
 download_root =  path_to_root + './.cache/whisper_models/'
 
@@ -62,22 +62,13 @@ print('Model loaded')
 normalizer = utils.TextNormalizer()
 from os.path import basename
 
-use_intro_text = False
 separator = " "
 
-
-
 keywords_ordered = [ "def", "return", "if", "for", "in", "import", "else", "elif", "class", "True", "False", "while", "with", "try", "except", "finally", "as", "from", "pass", "and", "or", "not", "is", "raise", "lambda", "global", "continue", "break", "yield", "assert", "async", "await", "nonlocal", "del"]
-# brace_list = "opening parenthesis, closing parenthesis, opening bracket, closing bracket, opening brace, closing brace".split(", ")
 standard_libraries = [ "os", "sys", "math", "statistics", "random", "datetime", "time", "collections", "itertools", "functools", "re", "json", "csv", "os.path", "shutil", "subprocess", "unittest", "threading", "multiprocessing", "http.client", "urllib", "hashlib", "socket", "argparse", "logging"]
 popular_libraries = [ "NumPy", "Pandas", "Matplotlib", "Seaborn", "Scikit-learn", "TensorFlow", "Keras", "PyTorch", "NLTK (Natural Language Toolkit)", "SpaCy", "Scrapy", "BeautifulSoup", "Requests", "Flask", "Django", "SQLAlchemy", "Pillow (PIL)", "OpenCV", "Plotly", "Dash", "Bokeh", "PyTest", "Celery", "Paramiko", "Pygame"]
 library_names_list = standard_libraries + popular_libraries
 builtin_functions = [ "print", "len", "type", "int", "float", "str", "list", "dict", "set", "tuple", "sum", "min", "max", "abs", "round", "sorted", "zip", "map", "filter", "range", "enumerate", "all", "any", "open", "input"]
-
-keywords = ("The following text may contain Python keywords like: " if use_intro_text else "") + separator.join(keywords_ordered)
-# braces = ("The following text may contain braces like as words: " if use_intro_text else "") + separator.join(brace_list)
-libraries = ("The following text may contain library names like: " if use_intro_text else "") + separator.join(library_names_list)
-builtin = ("The following text may contain builtin functions like: " if use_intro_text else "") + separator.join(builtin_functions)
 
 # The round robin of the prompts
 prompt = []
@@ -87,9 +78,13 @@ prompt = separator.join(reversed(prompt))
 
 transcribe_settings = {
     "initial_prompt": prompt,
+    "language": "en",
 }
 
 logger.info(f'Starting the experiment - {experiment_name}')
+logger.debug(f'Using model:   {model_size}')
+logger.debug(f'Using dataset: {dataset_part}')
+logger.debug(f'Settings       {transcribe_settings}')
 results = []
 for data in dataset:
     file_path = data.file_path
@@ -133,7 +128,7 @@ logger.info(f'WER aggregated: {corpus_wer}')
 # Results saving
 json_dict = experiment_name_info | {"results": results, "corpus_wer": corpus_wer} | {"transcribe_settings": transcribe_settings}
 
-with open(f'./results/{experiment_name}_results.json', 'w') as f:
+with open(f'./results/{experiment_name}_{model_size}_results.json', 'w') as f:
     logger.info('Saving the results')
     json.dump(json_dict, f, indent=4)
 

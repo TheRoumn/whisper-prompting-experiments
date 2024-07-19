@@ -4,31 +4,31 @@
     "results": [
         {
             "model": "base.en",
-            "wer": 0.3295
+            "wer": 0.3247792907376926
         },
         {
             "model": "small.en",
-            "wer": 0.2776
+            "wer": 0.27614843633098907
         },
         {
             "model": "medium.en",
-            "wer": 0.3311
+            "wer": 0.3565763878497681
         },
         {
             "model": "large-v1",
-            "wer": 0.2879
+            "wer": 0.26948975011222503
         },
         {
             "model": "large-v2",
-            "wer": 0.3163
+            "wer": 0.3068232829567559
         },
         {
             "model": "large-v3",
-            "wer": 0.3053
+            "wer": 0.3027083645069579
         }
     ],
     "best": {
-        "model": "small.en",
-        "wer": 0.2776
+        "model": "large-v1",
+        "wer": 0.26948975011222503
     }
 }

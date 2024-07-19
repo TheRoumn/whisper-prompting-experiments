@@ -139,7 +139,7 @@ def main(args, logger : logging.Logger):
     # Creating the JSON file from the base dataset
     if 'json' in args.tasks:
         logger.info("Generating JSON file")
-        python_generator = CoNaLaDatasetGenerator().get_generator()
+        python_generator = CoNaLaDatasetGenerator(args.dataset_split).get_generator()
         tokenizer = MosesTokenizer()
         transformer = SnippetTransformer(args.max_tokens)
         filter = None

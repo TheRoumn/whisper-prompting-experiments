@@ -38,7 +38,9 @@ At this moment there are 4 experiments.
 
 There are 2 main directories:
 - `dataset` containing the derived dataset and the scripts used to achieve it.
-- `experiments` containing the scripts, logs and results of the experiments.
+- `experiments` containing the scripts, logs and results of the experiments. 
+    - `logs` contains all logs for the experments uncluding DEBUG messages.
+    - `results` contains saved results of the experiments.
 
 There are also 2 supporting folders:
 - `.devcontainer` containing the settings for creating the environments mentioned in previous two chapers.
@@ -48,13 +50,3 @@ There are also 2 supporting folders:
 
 ## Project status
 This repository sevred as base for experiments for improving the OpenAI's Whisper on the task of *code dication*, because the said ASR model was used in the Voice Coder as work for bachelor thesis. So any further development of this project has stopped for the time being. If somebody from the Charles University in Prague wanted to continue in, reuse or extend any part of this project they are welcome to.
-
-## Contributing
-Any contributions are welcomed.
-
-## Authors and acknowledgment
-This repository was last maintained by Roman Kaňa as student and Mgr. Peter Polák as superviser. I would like to thank Mr. Polák for his insights while we were developing these experiments.
-
-## License
-Currently unlicensed.
-

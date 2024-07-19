@@ -1,3 +1,7 @@
+def getLogger(name = None):
+    from logging import getLogger
+    return getLogger("experiments")
+
 
 def setupLogging(out_log_level, file_log_level, experiment_name, path_to_root):
     """This function sets up logging for the experiment to save all experiment logs to a file and to print them to the console."""
@@ -6,7 +10,7 @@ def setupLogging(out_log_level, file_log_level, experiment_name, path_to_root):
     from sys import stdout
     time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
 
-    logger = logging.getLogger('notebook')
+    logger = getLogger()
     logger.setLevel(min(out_log_level, file_log_level))
 
     formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
@@ -46,7 +50,7 @@ class TextNormalizer:
     def filter_punctuation(tokens: list[str]):
         return [token for token in tokens if token not in set(list('.,!?'))]
 
-    def __call__(self, text : str, transforms:list[str] = ['lower_tokens', 'filter_empty', 'filter_punctuation']):
+    def __call__(self, text : str, transforms:list[str] = ['lower_tokens', 'filter_empty', 'filter_punctuation']) -> str:
         tokens = self.tokenizer.tokenize(text)
         tokens = self.formatting_pipeline(tokens, transforms)
         result = self.detokenizer.detokenize(tokens)
