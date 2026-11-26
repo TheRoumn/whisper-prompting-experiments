@@ -1,6 +1,6 @@
 # Notes
 
-This file is for writing downs notes, thoughts and observations about the experiments.tsk
+This file is for writing downs notes, thoughts and observations about the experiments.
 
 ## Possible experiments
 
