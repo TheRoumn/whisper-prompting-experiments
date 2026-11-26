@@ -3,7 +3,7 @@ FROM linuxserver/faster-whisper@sha256:6348dd5d07533109e3046901b1af48e50462c000b
 
 # workarounds to use the faster-whisper with GPU
 RUN pip install --upgrade pip
-RUN pip install torch --index-url https://download.pytorch.org/whl/cu121
+RUN pip install torch==2.3.1 --index-url https://download.pytorch.org/whl/cu121
 
 # The following line sets the LD_LIBRARY_PATH to the correct paths for the libraries, The set value is the same as the in the commented line below
 ENV LD_LIBRARY_PATH=/lsiopy/lib/python3.10/site-packages/nvidia/cublas/lib:/lsiopy/lib/python3.10/site-packages/nvidia/cudnn/lib:/lsiopy/lib/python3.10/site-packages/torch/lib:$LD_LIBRARY_PATH
