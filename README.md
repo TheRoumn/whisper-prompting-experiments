@@ -10,8 +10,7 @@ In these experiments we use:
 - `Docker` to create reproducible environment for the experiments
 - `Visual Studio Code` for starting and accessing these reproducile interactive Docker environment
 
-The used python packages during the dataset creation and experiment evaluation are specified in `dataset_requirements.txt` and `experiments_requirements.txt`.
-The `experiments_requirements` also have a `wo_version` (without version) instance to create functioning environment, since some packages are already supplied in that used image.
+The required Python packages are listed in `dataset_requirements.txt` and `experiments_requirements.txt`.
 
 ## Dev Containers
 
