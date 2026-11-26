@@ -37,7 +37,7 @@ class Dataset:
         self.__load_records()
 
     def __load_records(self):
-        self.loaded_records = { item['name'] : DatasetRecord(self.path_to_root + self.dataset_info['location'] + item['name'], self.dataset_info['sampleRate'], self.dataset_info['sampleType'], item['expectedOutput']) for item in self.dataset_info['files']}
+        self.loaded_records = { item['name'] : DatasetRecord(join(self.path_to_root, self.dataset_info['location'], item['name']), self.dataset_info['sampleRate'], self.dataset_info['sampleType'], item['expectedOutput']) for item in self.dataset_info['files']}
 
     def __iter__(self):
         return DatasetIterator(list(self.loaded_records.values()))
