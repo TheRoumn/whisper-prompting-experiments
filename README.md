@@ -30,7 +30,7 @@ There are always 2 files describing the same experiment, since we were not able 
 
 At this moment there are 4 experiments.
 - `Experiment-base_run` specifies calculation of WER using empty prompt argument of the Whisper model.
-- `Experiment-1` - attempts to format incorrectly transcribed words due to phonecic similarity. There is also second version `-v2` that tries to iterate on the idea without loosing the original results.
+- `Experiment-1` - attempts to format incorrectly transcribed words due to phonecic similarity.
 - `Experiment-2` - attempts to improve the form of the transcribed code since programming languages follow strict syntax rules.
 - `Experiment-3` - attempts to determine how far the Whisper model can improve if an ideal template is supplied through the prompt argument.
 
