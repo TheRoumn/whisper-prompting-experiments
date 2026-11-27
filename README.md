@@ -105,7 +105,6 @@ experiments/
 ├── dataset_loader.py, utils.py   shared code
 ├── logs/                         logs of the runs, including DEBUG messages
 └── results/                      saved results
-notes_resources/                  notes taken while experimenting
 dataset_requirements.txt
 experiments_requirements.txt
 ```
@@ -121,6 +120,9 @@ experiments_requirements.txt
 
 ## Future work
 
+- **More context in the prompt:** include the K previous sentences.
+- **Thresholds:** find the best probability threshold for transcription.
+- **Combined approaches:** for example, a vocabulary list together with a template.
 - **Experiment runner:** a prototype that automates experiments defined in JSON, with interchangeable prompt updaters and result handlers. It is unfinished and has known bugs. The code is preserved in the git history at tag `experiment-runner-wip`.
 
 ## To-do before publishing
@@ -128,8 +130,8 @@ experiments_requirements.txt
 - [ ] Build both dev containers and run one experiment and the dataset generation on a GPU machine
 - [ ] Fix the `.gitignore` rule that ignores committed files in `dataset/`, when deciding where to keep the dataset
 - [ ] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
-- [ ] Clear the kernel crash output in `Experiment-2.ipynb`
-- [ ] Delete `notes_resources/resources.md`, whose only link is already in this README
+- [x] Clear the kernel crash output in `Experiment-2.ipynb`
+- [x] Delete the notes folder and move its open ideas to Future work
 - [ ] Add a license, a link to the thesis and possibly a WER chart
 - [ ] Remove this list, merge `cleanup` into `master`, publish with the `experiment-runner-wip` tag and link the tag under Future work
 
