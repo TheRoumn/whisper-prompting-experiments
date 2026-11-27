@@ -2,7 +2,7 @@
 
 Can a prompt make OpenAI's Whisper better at *code dictation*, without any fine-tuning? These experiments use Whisper's `initial_prompt` argument and measure the Word Error Rate (WER) on 500 spoken Python snippets.
 
-This repository was created as part of *The Voice Coder* bachelor thesis at the Faculty of Mathematics and Physics (MFF), Charles University in Prague.
+This repository was created as part of *The Voice Coder* bachelor thesis at the Faculty of Mathematics and Physics (MFF), Charles University in Prague, supervised by Mgr. Peter Polák, Ph.D.
 
 ## Results
 
