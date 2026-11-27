@@ -1,53 +1,137 @@
 # Whisper Prompting Experiments
 
-This repository serves as base for experimenting with OpenAI's Whisper using its prompt argument. This repository was created as part of The Voice Coder bachelor thesis at MFF at Charles University in Prague. Here we introduce several experiments exploring possibile improvements of Whisper's WER metric on *code dictation* task measured on dataset derived from CoNaLa dataset used to benchmark correctness of *code generation* tasks from natural language.
+Can a prompt make OpenAI's Whisper better at *code dictation*, without any fine-tuning? These experiments use Whisper's `initial_prompt` argument and measure the Word Error Rate (WER) on 500 spoken Python snippets.
 
-## Requirements
+This repository was created as part of *The Voice Coder* bachelor thesis at the Faculty of Mathematics and Physics (MFF), Charles University in Prague.
 
-In these experiments we use:
-- `Python 3.10` programming language
-- `faster-whisper` implementation of OpenAI's Whisper
-- `Docker` to create reproducible environment for the experiments
-- `Visual Studio Code` for starting and accessing these reproducile interactive Docker environment
+## Results
 
-The required Python packages are listed in `dataset_requirements.txt` and `experiments_requirements.txt`.
+WER with Whisper `large-v1` on 500 clips of synthetic, single-voice code dictation (lower is better):
 
-## Dev Containers
+| Run | Prompt | WER | Relative change |
+|---|---|---|---|
+| Baseline | none | 0.270 | n/a |
+| Experiment 1 | list of Python keywords, libraries and built-in functions | 0.318 | 18% worse |
+| Experiment 2 | most similar snippet from the CoNaLa `train` split | 0.227 | 16% better |
+| Experiment 3 (oracle, reference only) | the expected transcription | 0.182 | 32% better |
 
-A we already stated in [previous section](#requirements), we use Docker to keep reproducible environments for running the test accross different devices. To access these environments interactively, we utilize the Visual Studio Code's[DevConainer](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension for this, so you will need to have that installed, if you want to access them.
+In Experiment 2, 265 clips improved over its own first pass without a prompt, 203 stayed the same and 32 got worse. Part of the gain comes from output style, such as writing "dot" instead of `.`.
 
-## Dataset
+**Example** ([clip 93](dataset/tts_conala_dataset/tts_conala_dataset_93.wav), Experiment 2):
 
-For the experiments we use dataset derived form the [CoNaLa](https://huggingface.co/datasets/neulab/conala) Dataset using [SpeechT5](https://huggingface.co/microsoft/speecht5_tts) TTS model. This creates pairs of *audio* and their *expected transcriptions*. We then attempt to transcribe this audio using the Whisper and calulate Word Error Rate (WER). This metric is compared to a WER of transcription where no prompt was used to determine whether the experiment improves the performance of the ASR model or not.
+```text
+expected:        df dot astype opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis
+without prompt:  def.astipe opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis.
+with template:   df dot astype opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis
+```
 
-## Experiments
+### Model comparison without a prompt
 
-These experiments are kept in the `experiments` directory.
-There are always 2 files describing the same experiment, since we were not able to utilize the Nvidia GPU inside the Jupyter notebook. Therefore we had to convert those notebooks to classic python scripts to utilize the said GPU.
-- `.py` is used as final run of the experiment to take the advantage of GPU accelerated model inference.
-- `.ipynb` was use during the earky stages of experiement development to quickly test changes done to the experiment.
+| `base.en` | `small.en` | `medium.en` | `large-v1` | `large-v2` | `large-v3` |
+|---|---|---|---|---|---|
+| 0.325 | 0.276 | 0.357 | **0.270** | 0.307 | 0.303 |
 
-At this moment there are 4 experiments.
-- `Experiment-base_run` specifies calculation of WER using empty prompt argument of the Whisper model.
-- `Experiment-1` - attempts to format incorrectly transcribed words due to phonecic similarity.
-- `Experiment-2` - attempts to improve the form of the transcribed code since programming languages follow strict syntax rules.
-- `Experiment-3` - attempts to determine how far the Whisper model can improve if an ideal template is supplied through the prompt argument.
+`large-v1` scored best and was used for all experiments. The tables show single runs, and results vary between runs: an earlier comparison measured 0.288 for `large-v1`.
 
-## File Structure
+## How it works
 
-There are 2 main directories:
-- `dataset` containing the derived dataset and the scripts used to achieve it.
-- `experiments` containing the scripts, logs and results of the experiments. 
-    - `logs` contains all logs for the experments uncluding DEBUG messages.
-    - `results` contains saved results of the experiments.
+1. **Dataset.** 500 code snippets from the `test` split of [CoNaLa](https://huggingface.co/datasets/neulab/conala) are rewritten into their spoken form (`(` becomes "opening parenthesis") and synthesized with the [SpeechT5](https://huggingface.co/microsoft/speecht5_tts) text-to-speech model into 16 kHz audio. This gives pairs of *audio* and *expected transcription*.
+2. **Transcription.** [faster-whisper](https://github.com/SYSTRAN/faster-whisper) transcribes each clip, with or without a prompt.
+3. **Evaluation.** Both texts are lowercased, standalone punctuation is removed, and the WER over all clips is computed with [JiWER](https://github.com/jitsi/jiwer).
 
-There is also a supporting folder:
-- `.devcontainer` containing the settings for creating the environments mentioned in previous two chapers.
+### Experiments
 
-> Note: `.cache` directory will appear containing the cached NN models and datasets.
+| Script (in `experiments/`) | What it does |
+|---|---|
+| `Experiment-base_run_comparison.py` | Transcribes the dataset without a prompt using six Whisper models. Its `large-v1` result is the baseline. |
+| `Experiment-base_run.py` | An earlier run without a prompt using `large-v3`, with automatic language detection (WER 0.318). Not used as the baseline. |
+| `Experiment-1.py` | **Vocabulary prompt.** Passes a list of Python keywords, standard and popular libraries and built-in functions, aiming to fix words mistaken for similar-sounding ones. |
+| `Experiment-2.py` | **Template prompt.** Transcribes a clip without a prompt, finds the knowledge base snippet sharing the most words with that output, and transcribes again with the snippet as the prompt. The expected text is not used. |
+| `Experiment-3.py` | **Oracle prompt.** Passes the expected transcription itself, to see how far an ideal template could get. |
+
+The Experiment 2 knowledge base (`Experiment-2-knowledgebase.json`) holds 2,379 snippets from the CoNaLa `train` split in spoken form.
+
+The `.ipynb` notebooks were used in the early stages of development to try out changes quickly. The GPU could not be used inside them, so the final runs use the `.py` scripts. The notebooks may differ from the scripts.
+
+## Getting started
+
+### Requirements
+
+- An NVIDIA GPU with its driver. Both containers request the GPU and the experiments run Whisper on CUDA.
+- [Docker](https://docs.docker.com/get-docker/), on Linux with the [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+- [Visual Studio Code](https://code.visualstudio.com/) with the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension
+- An internet connection on the first run, to download images, packages and models
+
+The containers use Python 3.10 and install the packages listed in `experiments_requirements.txt` or `dataset_requirements.txt`.
+
+### Running the experiments
+
+1. Clone the repository and open it in Visual Studio Code.
+2. Run **Dev Containers: Reopen in Container** and choose **Experiments - Whisper Prompting**.
+3. In the container's terminal, run a script from the `experiments` directory:
+
+```bash
+cd experiments
+python3 Experiment-base_run_comparison.py   # baseline, six models
+python3 Experiment-1.py
+python3 Experiment-2.py
+python3 Experiment-3.py
+```
+
+Whisper models are downloaded to `.cache/`. Each run writes a new log to `experiments/logs/` and **overwrites** the matching file in `experiments/results/`.
+
+### Regenerating the dataset (optional)
+
+The audio is already included, so this is not needed to run the experiments. Open the repository in the **Dataset - Whisper Prompting** container and run:
+
+```bash
+cd dataset
+python3 tts_dataset_generation.py --tasks json dataset --transform
+```
+
+This **overwrites** the generation file and the audio. The new audio may not be identical to the included one.
+
+## File structure
+
+```text
+.devcontainer/                    settings of the two dev containers
+dataset/
+├── tts_dataset_generation.py     builds the dataset from CoNaLa
+├── tts_conala_generation.json    spoken-form texts used as TTS input
+└── tts_conala_dataset/           500 WAV files and info.json
+experiments/
+├── Experiment-*.py, *.ipynb      experiments (see above)
+├── Experiment-2-knowledgebase.json
+├── dataset_loader.py, utils.py   shared code
+├── logs/                         logs of the runs, including DEBUG messages
+└── results/                      saved results
+notes_resources/                  notes taken while experimenting
+dataset_requirements.txt
+experiments_requirements.txt
+```
+
+## Limitations
+
+- The speech is synthetic, in a single voice and without background noise. The results may not carry over to people dictating code.
+- Snippets are cut to 30 tokens, so some texts stop mid-expression (28 of 500 have unbalanced parentheses).
+- 5 of the 500 test texts also appear word for word in the Experiment 2 knowledge base.
+- Experiment 2 picks templates by simple word overlap, where frequent words such as "dot" count as much as identifiers.
+- In Experiment 1, the way the prompt is assembled leaves out 9 of the 34 listed keywords.
+- Experiment 3 relies on knowing the answer in advance, so it is only a reference point.
 
 ## Future work
+
 - **Experiment runner:** a prototype that automates experiments defined in JSON, with interchangeable prompt updaters and result handlers. It is unfinished and has known bugs. The code is preserved in the git history at tag `experiment-runner-wip`.
+
+## To-do before publishing
+
+- [ ] Build both dev containers and run one experiment and the dataset generation on a GPU machine
+- [ ] Fix the `.gitignore` rule that ignores committed files in `dataset/`, when deciding where to keep the dataset
+- [ ] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
+- [ ] Clear the kernel crash output in `Experiment-2.ipynb`
+- [ ] Delete `notes_resources/resources.md`, whose only link is already in this README
+- [ ] Add a license, a link to the thesis and possibly a WER chart
+- [ ] Remove this list, merge `cleanup` into `master`, publish with the `experiment-runner-wip` tag and link the tag under Future work
 
 ## Acknowledgements
 
@@ -74,4 +158,5 @@ Data derived from these sources, including the synthetic audio, the knowledge ba
 - [Whisper prompting guide](https://github.com/openai/openai-cookbook/blob/main/examples/Whisper_prompting_guide.ipynb) from the OpenAI Cookbook.
 
 ## Project status
-This repository sevred as base for experiments for improving the OpenAI's Whisper on the task of *code dication*, because the said ASR model was used in the Voice Coder as work for bachelor thesis. So any further development of this project has stopped for the time being. If somebody from the Charles University in Prague wanted to continue in, reuse or extend any part of this project they are welcome to.
+
+This project served as a base for experiments on improving Whisper at *code dictation* for the Voice Coder bachelor thesis. Development has stopped for the time being. Members of Charles University in Prague are welcome to continue, reuse or extend any part of it.
