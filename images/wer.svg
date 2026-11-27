@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="482" viewBox="0 0 760 482" role="img" aria-labelledby="t d">
+<title id="t">Word Error Rate by experiment and by Whisper model, lower is better</title>
+<desc id="d">Baseline: no prompt 0.269; Experiment 1: vocabulary 0.318; Experiment 2: template 0.227; Experiment 3: oracle 0.182. Models without a prompt: base.en 0.325, small.en 0.276, medium.en 0.357, large-v1 0.269, large-v2 0.307, large-v3 0.303.</desc>
+<style>
+  text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; }
+  .title { font-size: 17px; font-weight: 600; }
+  .heading { font-size: 14px; font-weight: 600; }
+  .surface { fill: #ffffff; stroke: #e7e7e7; }
+  .title, .heading, .label, .value { fill: #191919; }
+  .note { fill: #666666; }
+  .baseline { fill: #666666; }
+  .prompt { fill: #257de0; }
+  .oracle { fill: #84b9f3; }
+  .other { fill: #c2c2c2; }
+  .axis { stroke: #c2c2c2; stroke-width: 1; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; stroke: #303030; }
+    .title, .heading, .label, .value { fill: #efefef; }
+    .note { fill: #9c9c9c; }
+    .baseline { fill: #9c9c9c; }
+    .prompt { fill: #338ced; }
+    .oracle { fill: #1757ac; }
+    .other { fill: #525252; }
+    .axis { stroke: #474747; }
+  }
+</style>
+<rect class="surface" x="0.5" y="0.5" width="759" height="481" rx="8"/>
+<text x="24" y="34" class="title" text-anchor="start">Word Error Rate on 500 clips of synthetic code dictation</text>
+<text x="24" y="56" class="note" text-anchor="start">Lower is better</text>
+<rect class="baseline" x="24" y="72" width="12" height="12" rx="3"/>
+<text x="42" y="82.5" class="note" text-anchor="start">Baseline</text>
+<rect class="prompt" x="124" y="72" width="12" height="12" rx="3"/>
+<text x="142" y="82.5" class="note" text-anchor="start">With prompt</text>
+<rect class="oracle" x="244" y="72" width="12" height="12" rx="3"/>
+<text x="262" y="82.5" class="note" text-anchor="start">Oracle, reference only</text>
+<rect class="other" x="424" y="72" width="12" height="12" rx="3"/>
+<text x="442" y="82.5" class="note" text-anchor="start">Other models</text>
+<text x="24" y="118" class="heading" text-anchor="start">Prompting experiments with large-v1</text>
+<text x="210" y="150.0" class="label" text-anchor="end">Baseline: no prompt</text>
+<path class="baseline" d="M220 137.0h292.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="524.4" y="150.0" class="value" text-anchor="start">0.269</text>
+<text x="210" y="178.0" class="label" text-anchor="end">Experiment 1: vocabulary</text>
+<path class="prompt" d="M220 165.0h346.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="578.3" y="178.0" class="value" text-anchor="start">0.318<tspan class="note" dx="10">18% worse</tspan></text>
+<text x="210" y="206.0" class="label" text-anchor="end">Experiment 2: template</text>
+<path class="prompt" d="M220 193.0h245.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="477.3" y="206.0" class="value" text-anchor="start">0.227<tspan class="note" dx="10">16% better</tspan></text>
+<text x="210" y="234.0" class="label" text-anchor="end">Experiment 3: oracle</text>
+<path class="oracle" d="M220 221.0h196.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="428.3" y="234.0" class="value" text-anchor="start">0.182<tspan class="note" dx="10">32% better</tspan></text>
+<line class="axis" x1="219.5" y1="132" x2="219.5" y2="244"/>
+<text x="24" y="280" class="heading" text-anchor="start">Models without a prompt</text>
+<text x="210" y="312.0" class="label" text-anchor="end">base.en</text>
+<path class="other" d="M220 299.0h353.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="585.3" y="312.0" class="value" text-anchor="start">0.325</text>
+<text x="210" y="340.0" class="label" text-anchor="end">small.en</text>
+<path class="other" d="M220 327.0h299.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="531.8" y="340.0" class="value" text-anchor="start">0.276</text>
+<text x="210" y="368.0" class="label" text-anchor="end">medium.en</text>
+<path class="other" d="M220 355.0h388.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="620.2" y="368.0" class="value" text-anchor="start">0.357</text>
+<text x="210" y="396.0" class="label" text-anchor="end">large-v1</text>
+<path class="baseline" d="M220 383.0h292.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="524.4" y="396.0" class="value" text-anchor="start">0.269</text>
+<text x="210" y="424.0" class="label" text-anchor="end">large-v2</text>
+<path class="other" d="M220 411.0h333.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="565.5" y="424.0" class="value" text-anchor="start">0.307</text>
+<text x="210" y="452.0" class="label" text-anchor="end">large-v3</text>
+<path class="other" d="M220 439.0h329.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H220z"/>
+<text x="561.0" y="452.0" class="value" text-anchor="start">0.303</text>
+<line class="axis" x1="219.5" y1="294" x2="219.5" y2="462"/>
+</svg>

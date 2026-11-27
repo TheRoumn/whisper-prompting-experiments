@@ -6,11 +6,13 @@ This repository was created as part of *The Voice Coder* bachelor thesis at the 
 
 ## Results
 
+![Bar chart of Word Error Rate, lower is better. With large-v1: baseline 0.269, Experiment 1 0.318, Experiment 2 0.227, Experiment 3 (oracle) 0.182. Without a prompt, large-v1 scores best of the six models compared.](images/wer.svg)
+
 WER with Whisper `large-v1` on 500 clips of synthetic, single-voice code dictation (lower is better):
 
 | Run | Prompt | WER | Relative change |
 |---|---|---|---|
-| Baseline | none | 0.270 | n/a |
+| Baseline | none | 0.269 | n/a |
 | Experiment 1 | list of Python keywords, libraries and built-in functions | 0.318 | 18% worse |
 | Experiment 2 | most similar snippet from the CoNaLa `train` split | 0.227 | 16% better |
 | Experiment 3 (oracle, reference only) | the expected transcription | 0.182 | 32% better |
@@ -29,7 +31,7 @@ with template:   df dot astype opening parenthesis bool closing parenthesis dot 
 
 | `base.en` | `small.en` | `medium.en` | `large-v1` | `large-v2` | `large-v3` |
 |---|---|---|---|---|---|
-| 0.325 | 0.276 | 0.357 | **0.270** | 0.307 | 0.303 |
+| 0.325 | 0.276 | 0.357 | **0.269** | 0.307 | 0.303 |
 
 `large-v1` scored best and was used for all experiments. The tables show single runs, and results vary between runs: an earlier comparison measured 0.288 for `large-v1`.
 
@@ -107,6 +109,7 @@ experiments/
 └── results/                      saved results
 dataset_requirements.txt
 experiments_requirements.txt
+images/                           chart used in this README
 ```
 
 ## Limitations
@@ -132,7 +135,7 @@ experiments_requirements.txt
 - [x] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
 - [x] Clear the kernel crash output in `Experiment-2.ipynb`
 - [x] Delete the notes folder and move its open ideas to Future work
-- [ ] Add a license, a link to the thesis and possibly a WER chart
+- [ ] Add a license and a link to the thesis
 - [ ] Remove this list, merge `cleanup` into `master`, publish with the `experiment-runner-wip` tag and link the tag under Future work
 
 ## Acknowledgements
