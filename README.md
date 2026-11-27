@@ -129,7 +129,7 @@ experiments_requirements.txt
 
 - [ ] Build both dev containers and run one experiment and the dataset generation on a GPU machine
 - [ ] Fix the `.gitignore` rule that ignores committed files in `dataset/`, when deciding where to keep the dataset
-- [ ] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
+- [x] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
 - [x] Clear the kernel crash output in `Experiment-2.ipynb`
 - [x] Delete the notes folder and move its open ideas to Future work
 - [ ] Add a license, a link to the thesis and possibly a WER chart

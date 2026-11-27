@@ -6,12 +6,11 @@ from datasets import load_dataset
 import logging
 import json, os
 from collections import namedtuple
-import numpy as np
-from sacremoses import MosesTokenizer, MosesDetokenizer
+from sacremoses import MosesTokenizer
 from num2words import num2words
 import re
 
-# Run with: python tts_dataset_generation --tasks json dataset --transform
+# Run with: python tts_dataset_generation.py --tasks json dataset --transform
 
 TTSData = namedtuple("TTSData", ["name", "text", "id"])
 
@@ -83,10 +82,10 @@ class SnippetTransformer:
             return self.punctuation_to_words[text]
         # replace all punctuation with their respective words if the text is not a punctuation itself
         for key, value in self.punctuation_to_words.items():
-            text = " ".join(word for word in text.replace(key, " " + value + " ").strip().split(' ') if len(word) > 0) # TODO find a way to replace duble spaces with single spaces
+            text = " ".join(word for word in text.replace(key, " " + value + " ").strip().split(' ') if len(word) > 0) # TODO find a way to replace double spaces with single spaces
         # replace numbers with words
         # Find all numbers in the text
-        text = " ".join(num2words(word) if self.number_pattern.match(word) is not None else word for word in text.split(' ')) # TODO find a way transcribe floats to words
+        text = " ".join(num2words(word) if self.number_pattern.match(word) is not None else word for word in text.split(' ')) # TODO find a way to transcribe floats to words
         return text
         
 
@@ -124,7 +123,6 @@ class GenFileLoader:
 
 class TTSAudioGenerator:
     def __init__(self):
-        import torch
         self.embeddings_dataset = load_dataset("Matthijs/cmu-arctic-xvectors", split="validation")
         self.speaker_embedding = torch.tensor(self.embeddings_dataset[7306]['xvector']).unsqueeze(0).to(torch.float32)
         torch.cuda.is_available()

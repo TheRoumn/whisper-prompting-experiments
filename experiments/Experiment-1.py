@@ -1,7 +1,7 @@
 # %% [markdown]
 # # Experiment 1
 # 
-# This experiment is tring to figure out ways to improve the performance of the Whisper model using prompt-engineering techniques.
+# This experiment is trying to figure out ways to improve the performance of the Whisper model using prompt-engineering techniques.
 # Since we are trying to improve the text generation performance of the model for Python code dictation, we will use the following prompt-engineering techniques:
 # 1. Adding a prompt that describes commonly used Python keywords, functions, and libraries, shortly said, what should the Whisper model expect.
 
@@ -17,28 +17,21 @@ import json
 import utils
 
 # %%
-# default values
-in_dev = False
-just_test = False
-
-# %%
 # experiment values
 experiment_name = 'Experiment_1'
 
 
 # %%
 # Automatic settings generation
-path_to_root = '../' #if in_dev else './'
+path_to_root = '../'
 
 logger = utils.setupLogging(logging.INFO, logging.DEBUG, experiment_name, path_to_root)
 
-just_test = False
-
-model_size = 'base.en' if just_test else 'large-v1'
+model_size = 'large-v1'
 
 download_root =  path_to_root + './.cache/whisper_models/'
 
-dataset_part = 'test' if just_test else 'tts_conala_dataset'
+dataset_part = 'tts_conala_dataset'
 
 experiment_name_info = {
     'model_size': model_size,
@@ -131,12 +124,6 @@ json_dict = experiment_name_info | {"results": results, "corpus_wer": corpus_wer
 with open(f'./results/{experiment_name}_{model_size}_results.json', 'w') as f:
     logger.info('Saving the results')
     json.dump(json_dict, f, indent=4)
-
-# %%
-
-
-# %%
-# ploting results
 
 # %%
 # anti import measure

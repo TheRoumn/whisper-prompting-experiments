@@ -13,13 +13,7 @@ import faster_whisper as fw
 import logging
 import jiwer
 import json
-import datetime
 import utils
-
-# %%
-# default values
-in_dev = False
-just_test = False
 
 # %%
 # experiment values
@@ -28,17 +22,15 @@ experiment_name = 'Experiment_base_run'
 
 # %%
 # Automatic settings generation
-path_to_root = '../' #if in_dev else './'
+path_to_root = '../'
 
 logger = utils.setupLogging(logging.DEBUG, logging.DEBUG, experiment_name, path_to_root)
 
-just_test = False
-
-model_size = 'base.en' if just_test else 'large-v3'
+model_size = 'large-v3'
 
 download_root =  path_to_root + './.cache/whisper_models/'
 
-dataset_part = 'test' if just_test else 'tts_conala_dataset'
+dataset_part = 'tts_conala_dataset'
 
 experiment_name_info = {
     'model_size': model_size,

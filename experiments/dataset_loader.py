@@ -1,6 +1,6 @@
 
 
-# If files get too large, consider useing the ijson library to load the json files iteratively.
+# If files get too large, consider using the ijson library to load the json files iteratively.
 # https://github.com/ICRAR/ijson
 import json
 from os.path import join
@@ -10,7 +10,7 @@ from utils import getLogger
 # Record holding all the needed information about a dataset track.
 DatasetRecord = namedtuple('DatasetRecord', ['file_path', 'sample_rate', 'datatype', 'transcript'])
 
-# tuple holding all the needed information about a dataset loaded dataset.
+# tuple holding all the needed information about a loaded dataset.
 DatasetInfo = namedtuple('DatasetInfo', ['name', 'location', 'format', 'sampleRate', 'sampleType', 'length'])
 
 class DatasetIterator:

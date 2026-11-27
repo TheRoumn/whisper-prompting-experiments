@@ -3,7 +3,6 @@
 # Used by the dataset generation script
 datasets==2.19.1
 num2words==0.5.13
-numpy==1.26.4
 sacremoses==0.1.1
 soundfile==0.12.1
 torch==2.3.0
@@ -14,4 +13,5 @@ sentencepiece==0.2.0
 
 # Pinned to keep versions compatible with datasets and transformers
 huggingface-hub==0.23.0
+numpy==1.26.4
 pyarrow==16.1.0
