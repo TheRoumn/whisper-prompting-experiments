@@ -135,8 +135,7 @@ images/                           chart used in this README
 - [x] Clean up the code: `just_test` and `in_dev` switches, unused imports, empty plotting cells, typos in comments
 - [x] Clear the kernel crash output in `Experiment-2.ipynb`
 - [x] Delete the notes folder and move its open ideas to Future work
-- [ ] Add a license and a link to the thesis
-- [ ] Remove this list, merge `cleanup` into `master`, publish with the `experiment-runner-wip` tag and link the tag under Future work
+- [ ] Remove this list, merge `cleanup` into `master`, publish with the `experiment-runner-wip` tag, link the tag under Future work and add the thesis link to the Website field on GitHub
 
 ## Acknowledgements
 
