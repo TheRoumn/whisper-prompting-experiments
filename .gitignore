@@ -164,5 +164,4 @@ cython_debug/
 original_templates/
 utils/whisper_models/
 **/**_env
-/dataset/**
 !.devcontainer/**
