@@ -123,7 +123,7 @@ class GenFileLoader:
 
 class TTSAudioGenerator:
     def __init__(self):
-        self.embeddings_dataset = load_dataset("Matthijs/cmu-arctic-xvectors", split="validation")
+        self.embeddings_dataset = load_dataset("Matthijs/cmu-arctic-xvectors", revision="refs/convert/parquet", split="validation")
         self.speaker_embedding = torch.tensor(self.embeddings_dataset[7306]['xvector']).unsqueeze(0).to(torch.float32)
         torch.cuda.is_available()
         self.pipeline = transformers.pipeline("text-to-speech", model="microsoft/speecht5_tts", device=torch.device("cuda" if torch.cuda.is_available() else "cpu"))
