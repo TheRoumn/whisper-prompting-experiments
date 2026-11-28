@@ -19,7 +19,7 @@ WER with Whisper `large-v1` on 500 clips of synthetic, single-voice code dictati
 
 In Experiment 2, 265 clips improved over its own first pass without a prompt, 203 stayed the same and 32 got worse. Part of the gain comes from output style, such as writing "dot" instead of `.`.
 
-**Example** ([clip 93](dataset/tts_conala_dataset/tts_conala_dataset_93.wav), Experiment 2):
+**Example** ([download clip 93](dataset/tts_conala_dataset/tts_conala_dataset_93.wav), Experiment 2):
 
 ```text
 expected:        df dot astype opening parenthesis bool closing parenthesis dot sum opening parenthesis axis equals one closing parenthesis
