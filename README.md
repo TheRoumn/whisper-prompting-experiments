@@ -126,7 +126,7 @@ images/                           chart used in this README
 - **More context in the prompt:** include the K previous sentences.
 - **Thresholds:** find the best probability threshold for transcription.
 - **Combined approaches:** for example, a vocabulary list together with a template.
-- **Experiment runner:** a prototype that automates experiments defined in JSON, with interchangeable prompt updaters and result handlers. It is unfinished and has known bugs. The code is preserved in the git history at tag `experiment-runner-wip`.
+- **Experiment runner:** a prototype that automates experiments defined in JSON, with interchangeable prompt updaters and result handlers. It is unfinished and has known bugs. The code is preserved in the git history at tag [`experiment-runner-wip`](https://github.com/TheRoumn/whisper-prompting-experiments/tree/experiment-runner-wip).
 
 ## Acknowledgements
 
