@@ -109,7 +109,7 @@ experiments/
 └── results/                      saved results
 dataset_requirements.txt
 experiments_requirements.txt
-images/                           chart used in this README
+images/                           chart used in this README and the script that draws it
 ```
 
 ## Limitations
